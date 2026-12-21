@@ -1,0 +1,21 @@
+# Local caches and editors
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+node_modules/
+
+# Credentials, logs and personal learning backups
+.env
+.env.*
+!.env.example
+*.log
+*.pem
+*.key
+习思想-学习记录-*.json
+learning-records*.json
+playwright-report/
+test-results/

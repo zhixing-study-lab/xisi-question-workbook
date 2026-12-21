@@ -1,0 +1,53 @@
+{
+  "passed": 16,
+  "checks": [
+    "原压缩包 SHA-256 与整理前一致",
+    "压缩包全部非目录条目均已登记",
+    "全部50份阅读副本与压缩包字节一致；重点来源标记正确",
+    "两个参考网站已记录的6个核心文件未改动",
+    "稳定题目ID无重号",
+    "章节定义无重号",
+    "网站data.js与最终题库JSON一致",
+    "1438题题干、题型、选项标签及答案结构有效",
+    "所有习题出处、原题号及PDF页码均有效",
+    "答案引用有效，同题换序答案按选项内容一致",
+    "重点题与其他题互斥且覆盖全部题目，归类均来自原文件夹",
+    "同题键去重后无重复，近似题引用均有效",
+    "主观题和2道疑点客观题不参与自动判分",
+    "全部来源已分类，题量与可检索原文页数一致",
+    "完整同题、近似关系清单中的题目均可追溯",
+    "网站展示统计与逐题、逐来源重算结果完全一致"
+  ],
+  "stats": {
+    "occurrences": 2725,
+    "unique": 1438,
+    "priority": 365,
+    "supplementary": 1073,
+    "duplicateGroups": 512,
+    "duplicatesRemoved": 1287,
+    "relatedPairs": 362,
+    "sourceFiles": 50,
+    "questionFiles": 45,
+    "coloredAnswersRecovered": 47,
+    "pending": 0,
+    "review": 2,
+    "gradable": 1197,
+    "subjective": 163,
+    "fill": 76
+  },
+  "kinds": {
+    "single": 637,
+    "multiple": 363,
+    "boolean": 199,
+    "short": 146,
+    "fill": 76,
+    "essay": 17
+  },
+  "answerModes": {
+    "source": 1286,
+    "matched": 104,
+    "cross-reference": 1,
+    "source-color": 47
+  },
+  "warnings": []
+}

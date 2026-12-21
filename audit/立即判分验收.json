@@ -1,0 +1,22 @@
+{
+  "passed": 16,
+  "checks": [
+    "default enabled, new single choice needs no submit button",
+    "single answer immediately graded, locked and accessible focus retained",
+    "repeated events, keyboard and switches never double count a graded answer",
+    "immediate wrong answer enters review",
+    "boolean choice immediately graded",
+    "number shortcut works and two correct reviews still mark mastered",
+    "disabled mode allows changed selection, reload and explicit submission",
+    "both switch locations share settings, enabling never retroactively submits",
+    "multiple choices still require explicit submit while instant mode enabled",
+    "both questionable objective questions remain manual self-assessment",
+    "backup exports setting, merge retains local setting, replace restores backup",
+    "old backups preserve records and safely default setting to enabled",
+    "clearing learning records keeps setting and preferences-only backup can import",
+    "320px switch, question, feedback and settings do not overflow",
+    "375px switch, question, feedback and settings do not overflow",
+    "zero console and browser errors"
+  ],
+  "errors": []
+}
