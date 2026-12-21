@@ -1,0 +1,13 @@
+{
+  "checks": [
+    "changed key invalidates old green result, retains original selection",
+    "records, notes, bookmark, and old history preserved; revised question relearned",
+    "newly ungraded question cannot inherit old automatic result",
+    "unchanged questions keep old submitted state",
+    "new revision result survives reload without invalidating again",
+    "legacy cumulative scoring warning shown",
+    "old backup import applies same revision protection",
+    "four corrected keys and all 13 ambiguous questions have consistent scoring metadata"
+  ],
+  "passed": 8
+}

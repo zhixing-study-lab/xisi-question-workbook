@@ -1,0 +1,17 @@
+{
+  "fonts": [
+    {
+      "file": "study-kai.woff2",
+      "bytes": 385120,
+      "glyphCodepoints": 1861,
+      "source": "https://github.com/lxgw/LxgwWenKai/releases/download/v1.530/LXGWWenKai-Regular.ttf"
+    },
+    {
+      "file": "study-times.woff2",
+      "bytes": 12592,
+      "glyphCodepoints": 125,
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/tinos/Tinos-Regular.ttf"
+    }
+  ],
+  "systemFallback": []
+}

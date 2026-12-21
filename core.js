@@ -2,7 +2,7 @@
 (() => {
   const VERSION = 1;
   function emptyState() {
-    return {schemaVersion:VERSION,bankVersion:"1.0.0",records:{},session:null,
+    return {schemaVersion:VERSION,bankVersion:"1.1.0",records:{},session:null,
       preferences:{instantFeedback:true},updatedAt:0};
   }
   function sanitizePreferences(input) {
@@ -15,7 +15,7 @@
   function emptyRecord() {
     return {attempts:0,autoAttempts:0,correct:0,wrong:0,selfAttempts:0,streak:0,
       unresolved:false,mastered:false,bookmark:false,note:"",lastResult:"",lastAt:0,updatedAt:0,
-      reviewAt:0,history:[]};
+      reviewAt:0,history:[],scoringRevision:"",scoringOutdated:false,legacyScoring:false};
   }
   function grade(q, value) {
     if (!q.gradable || !Array.isArray(q.answer)) return null;
@@ -24,6 +24,7 @@
   }
   function recordAttempt(previous, outcome, mode, now = Date.now()) {
     const r = {...emptyRecord(), ...previous};
+    r.scoringOutdated = false;
     const good = outcome === "correct";
     r.attempts++;
     if (mode === "auto") {r.autoAttempts++; r[good ? "correct" : "wrong"]++;}
@@ -51,7 +52,8 @@
     for (const k of ["lastAt","updatedAt","reviewAt"]) {
       r[k] = Number.isFinite(input[k]) && input[k] >= 0 && input[k] < 4102444800000 ? input[k] : 0;
     }
-    for (const k of ["unresolved","mastered","bookmark"]) r[k] = input[k] === true;
+    for (const k of ["unresolved","mastered","bookmark","scoringOutdated","legacyScoring"]) r[k] = input[k] === true;
+    r.scoringRevision = typeof input.scoringRevision === "string" ? input.scoringRevision.slice(0,80) : "";
     if (r.unresolved) r.mastered = false;
     r.note = typeof input.note === "string" ? input.note.slice(0,5000) : "";
     if (["correct","wrong","self-correct","self-wrong"].includes(input.lastResult)) r.lastResult = input.lastResult;
@@ -60,7 +62,19 @@
       .slice(-30).map(h => ({at: h.at,result:h.result})) : [];
     return r;
   }
-  function importState(input, knownIds) {
+  function scoringRevision(q) {return q?.scoringRevision || "original";}
+  function reconcileRecord(r, q) {
+    if (!q) return r;
+    const revision = scoringRevision(q);
+    if (q.scoringRevision && r.attempts > 0 && r.scoringRevision !== revision) {
+      r.scoringOutdated = true;
+      r.legacyScoring = r.legacyScoring || r.autoAttempts > 0;
+      r.mastered = false; r.unresolved = true; r.streak = 0; r.reviewAt = 0;
+    }
+    r.scoringRevision = revision;
+    return r;
+  }
+  function importState(input, knownIds, questionMap) {
     if (!input || typeof input !== "object" || input.schemaVersion !== VERSION
       || !input.records || typeof input.records !== "object" || Array.isArray(input.records)) {
       throw new Error("这不是支持的学习记录备份（需要 schemaVersion: 1）。");
@@ -71,7 +85,7 @@
     for (const [id, value] of Object.entries(input.records)) {
       if (!knownIds.has(id)) {ignored++; continue;}
       const r = sanitizeRecord(value);
-      if (r) result.records[id] = r;
+      if (r) result.records[id] = reconcileRecord(r, questionMap?.get(id));
     }
     return {state:result,ignored,count:Object.keys(result.records).length};
   }
@@ -83,5 +97,5 @@
     return a;
   }
   window.QuizCore = {VERSION,emptyState,emptyRecord,grade,recordAttempt,sanitizeRecord,
-    sanitizePreferences,shouldGradeOnSelect,importState,shuffle};
+    sanitizePreferences,shouldGradeOnSelect,importState,shuffle,scoringRevision,reconcileRecord};
 })();

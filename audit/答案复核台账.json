@@ -1,0 +1,2782 @@
+{
+  "date": "2026-12-21",
+  "version": "1.1.0",
+  "scope": "逐题复读题干与现有答案，核对同包对应和疑点原页；对明确纠错使用公开原文，不等于全部题目逐项取得独立权威认证。",
+  "originalBankHash": "0f93c359c29911fb1340cb6c50c2ef0e396377343c6fec09c407f9f17a3d6585",
+  "originalQuestionCount": 1438,
+  "currentQuestionCount": 1439,
+  "stats": {
+    "occurrences": 2726,
+    "unique": 1439,
+    "priority": 365,
+    "supplementary": 1074,
+    "duplicateGroups": 512,
+    "duplicatesRemoved": 1287,
+    "relatedPairs": 363,
+    "sourceFiles": 50,
+    "questionFiles": 45,
+    "coloredAnswersRecovered": 47,
+    "pending": 0,
+    "review": 13,
+    "gradable": 1186,
+    "subjective": 164,
+    "fill": 76
+  },
+  "categories": {
+    "answer-corrected": 5,
+    "needs-confirmation": 13,
+    "display-cleanup": 1,
+    "answer-completed": 6,
+    "question-restored": 1,
+    "scope-note": 3,
+    "version-note": 2,
+    "confirmed": 1,
+    "typo": 15,
+    "equivalence-note": 4
+  },
+  "entries": [
+    {
+      "id": "qef35b09e4300",
+      "category": "answer-corrected",
+      "reason": "原资料标B“人民当家作主”；应为D“人民”。“人民是我们党执政的最深厚基础和最大底气”，不能把主体与制度概念混同。",
+      "evidence": [
+        {
+          "title": "学习问答：为什么说人民是我们党执政的最大底气",
+          "url": "https://www.12371.cn/2021/08/04/ARTI1628065489507292.shtml"
+        },
+        {
+          "title": "习近平：把握新发展阶段，贯彻新发展理念，构建新发展格局（2021）",
+          "url": "https://www.12371.cn/2021/04/30/ARTI1619767447400918.shtml"
+        }
+      ],
+      "scoringChanged": true,
+      "before": {
+        "stem": "()是党执政的最大底气,也是党执政最深厚的根基。",
+        "options": [
+          {
+            "label": "A",
+            "text": "民主"
+          },
+          {
+            "label": "B",
+            "text": "人民当家作主"
+          },
+          {
+            "label": "C",
+            "text": "全面依法治国"
+          },
+          {
+            "label": "D",
+            "text": "人民"
+          }
+        ],
+        "answer": [
+          "B"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "after": {
+        "stem": "()是党执政的最大底气,也是党执政最深厚的根基。",
+        "options": [
+          {
+            "label": "A",
+            "text": "民主"
+          },
+          {
+            "label": "B",
+            "text": "人民当家作主"
+          },
+          {
+            "label": "C",
+            "text": "全面依法治国"
+          },
+          {
+            "label": "D",
+            "text": "人民"
+          }
+        ],
+        "answer": [
+          "D"
+        ],
+        "answerMode": "reviewed",
+        "needsReview": false,
+        "gradable": true
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s22",
+          "page": 11,
+          "number": "7"
+        }
+      ]
+    },
+    {
+      "id": "qaca1a425fec5",
+      "category": "answer-corrected",
+      "reason": "原资料标C“公民”；应为B“人民”。原句为“坚持发展为了人民、发展依靠人民、发展成果由人民共享”。",
+      "evidence": [
+        {
+          "title": "习近平：把握新发展阶段，贯彻新发展理念，构建新发展格局（2021）",
+          "url": "https://www.12371.cn/2021/04/30/ARTI1619767447400918.shtml"
+        }
+      ],
+      "scoringChanged": true,
+      "before": {
+        "stem": "谋划“十四五”时期发展,要坚持发展为了()、发展成果由()共享。",
+        "options": [
+          {
+            "label": "A",
+            "text": "社会"
+          },
+          {
+            "label": "B",
+            "text": "人民"
+          },
+          {
+            "label": "C",
+            "text": "公民"
+          },
+          {
+            "label": "D",
+            "text": "个人"
+          }
+        ],
+        "answer": [
+          "C"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "after": {
+        "stem": "谋划“十四五”时期发展,要坚持发展为了()、发展成果由()共享。",
+        "options": [
+          {
+            "label": "A",
+            "text": "社会"
+          },
+          {
+            "label": "B",
+            "text": "人民"
+          },
+          {
+            "label": "C",
+            "text": "公民"
+          },
+          {
+            "label": "D",
+            "text": "个人"
+          }
+        ],
+        "answer": [
+          "B"
+        ],
+        "answerMode": "reviewed",
+        "needsReview": false,
+        "gradable": true
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s19",
+          "page": 1,
+          "number": "4"
+        }
+      ]
+    },
+    {
+      "id": "qa452f225f556",
+      "category": "answer-corrected",
+      "reason": "原配套答案漏选F。2020年联大讲话列举的是和平、发展、公平、正义、民主、自由六项，应选ABCDEF。",
+      "evidence": [
+        {
+          "title": "习近平在第七十五届联合国大会一般性辩论上的讲话（2020）",
+          "url": "https://www.gov.cn/xinwen/2020-09/22/content_5546168.htm"
+        }
+      ],
+      "scoringChanged": true,
+      "before": {
+        "stem": "习近平在第75届联合国大会一般性辩论上发表重要讲话,强调坚守()的全人类共同价值,推动构建新型国际关系,推动构建人类命运共同体,共同创造世界更加美好的未来。",
+        "options": [
+          {
+            "label": "A",
+            "text": "和平"
+          },
+          {
+            "label": "B",
+            "text": "发展"
+          },
+          {
+            "label": "C",
+            "text": "公平"
+          },
+          {
+            "label": "D",
+            "text": "正义"
+          },
+          {
+            "label": "E",
+            "text": "民主"
+          },
+          {
+            "label": "F",
+            "text": "自由"
+          }
+        ],
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "after": {
+        "stem": "习近平在第75届联合国大会一般性辩论上发表重要讲话,强调坚守()的全人类共同价值,推动构建新型国际关系,推动构建人类命运共同体,共同创造世界更加美好的未来。",
+        "options": [
+          {
+            "label": "A",
+            "text": "和平"
+          },
+          {
+            "label": "B",
+            "text": "发展"
+          },
+          {
+            "label": "C",
+            "text": "公平"
+          },
+          {
+            "label": "D",
+            "text": "正义"
+          },
+          {
+            "label": "E",
+            "text": "民主"
+          },
+          {
+            "label": "F",
+            "text": "自由"
+          }
+        ],
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "answerMode": "reviewed",
+        "needsReview": false,
+        "gradable": true
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s08",
+          "page": 1,
+          "number": "1"
+        }
+      ]
+    },
+    {
+      "id": "q5437169fd89d",
+      "category": "answer-corrected",
+      "reason": "原资料标ABCD。新发展阶段从全面建成小康社会、实现第一个百年奋斗目标之后开启；D“决胜全面小康社会的阶段”不应选。",
+      "evidence": [
+        {
+          "title": "习近平：把握新发展阶段，贯彻新发展理念，构建新发展格局（2021）",
+          "url": "https://www.12371.cn/2021/04/30/ARTI1619767447400918.shtml"
+        }
+      ],
+      "scoringChanged": true,
+      "before": {
+        "stem": "新发展阶段是()。",
+        "options": [
+          {
+            "label": "A",
+            "text": "我国社会主义初级阶段历史进程中的一个重要阶段"
+          },
+          {
+            "label": "B",
+            "text": "中国共产党带领人民迎来从站起来、富起来到强起来历史性跨越的新阶段"
+          },
+          {
+            "label": "C",
+            "text": "全面建设社会主义现代化国家、向第二个百年奋斗目标进军的重要阶段"
+          },
+          {
+            "label": "D",
+            "text": "决胜全面小康社会的阶段"
+          }
+        ],
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "after": {
+        "stem": "新发展阶段是()。",
+        "options": [
+          {
+            "label": "A",
+            "text": "我国社会主义初级阶段历史进程中的一个重要阶段"
+          },
+          {
+            "label": "B",
+            "text": "中国共产党带领人民迎来从站起来、富起来到强起来历史性跨越的新阶段"
+          },
+          {
+            "label": "C",
+            "text": "全面建设社会主义现代化国家、向第二个百年奋斗目标进军的重要阶段"
+          },
+          {
+            "label": "D",
+            "text": "决胜全面小康社会的阶段"
+          }
+        ],
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "answerMode": "reviewed",
+        "needsReview": false,
+        "gradable": true
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s32",
+          "page": 5,
+          "number": "1"
+        }
+      ]
+    },
+    {
+      "id": "q1bcff362dca7",
+      "category": "needs-confirmation",
+      "reason": "题干问开启改革开放的思想前提，通常对应“解放思想”；原四项却都是发展理念组合，疑似题干与选项错配。保留原D，但不自动判分。",
+      "evidence": [],
+      "scoringChanged": true,
+      "before": {
+        "stem": "(),是开启改革开放事业的思想前提,也是新时代全面深化改革开放的思想前提",
+        "options": [
+          {
+            "label": "A",
+            "text": "创新、合作、绿色、发展、共赢"
+          },
+          {
+            "label": "B",
+            "text": "创新、合作、绿色、发展、共享"
+          },
+          {
+            "label": "C",
+            "text": "创新、协调、合作、开放、共赢"
+          },
+          {
+            "label": "D",
+            "text": "创新、协调、绿色、开放、共享"
+          }
+        ],
+        "answer": [
+          "D"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "after": {
+        "stem": "(),是开启改革开放事业的思想前提,也是新时代全面深化改革开放的思想前提",
+        "options": [
+          {
+            "label": "A",
+            "text": "创新、合作、绿色、发展、共赢"
+          },
+          {
+            "label": "B",
+            "text": "创新、合作、绿色、发展、共享"
+          },
+          {
+            "label": "C",
+            "text": "创新、协调、合作、开放、共赢"
+          },
+          {
+            "label": "D",
+            "text": "创新、协调、绿色、开放、共享"
+          }
+        ],
+        "answer": [
+          "D"
+        ],
+        "answerMode": "source",
+        "needsReview": true,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s22",
+          "page": 17,
+          "number": "6"
+        }
+      ]
+    },
+    {
+      "id": "q5f3b3c281423",
+      "category": "needs-confirmation",
+      "reason": "“马克思主义政党第一位的能力”通常指政治能力；原选项没有该项，A“政治领导力”不能直接等同。保留原A，等待课程确认。",
+      "evidence": [],
+      "scoringChanged": true,
+      "before": {
+        "stem": "()是马克思主义政党第一位的能力",
+        "options": [
+          {
+            "label": "A",
+            "text": "政治领导力"
+          },
+          {
+            "label": "B",
+            "text": "思想引领力"
+          },
+          {
+            "label": "C",
+            "text": "群众组织力"
+          },
+          {
+            "label": "D",
+            "text": "社会号召力"
+          }
+        ],
+        "answer": [
+          "A"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "after": {
+        "stem": "()是马克思主义政党第一位的能力",
+        "options": [
+          {
+            "label": "A",
+            "text": "政治领导力"
+          },
+          {
+            "label": "B",
+            "text": "思想引领力"
+          },
+          {
+            "label": "C",
+            "text": "群众组织力"
+          },
+          {
+            "label": "D",
+            "text": "社会号召力"
+          }
+        ],
+        "answer": [
+          "A"
+        ],
+        "answerMode": "source",
+        "needsReview": true,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s22",
+          "page": 9,
+          "number": "5"
+        }
+      ]
+    },
+    {
+      "id": "qa06925e68380",
+      "category": "needs-confirmation",
+      "reason": "“中华民族的根和魂、中国特色社会主义植根的文化沃土”通常指中华优秀传统文化；四项均未给出。不能将D“中国特色社会主义文化”直接替代。",
+      "evidence": [],
+      "scoringChanged": true,
+      "before": {
+        "stem": "()是中华民族的根和魂,是中国特色社会主义植根的文化沃土。",
+        "options": [
+          {
+            "label": "A",
+            "text": "中国特色社会主义经济"
+          },
+          {
+            "label": "B",
+            "text": "中国特色社会主义政治"
+          },
+          {
+            "label": "C",
+            "text": "中国特色社会主义制度"
+          },
+          {
+            "label": "D",
+            "text": "中国特色社会主义文化"
+          }
+        ],
+        "answer": [
+          "D"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "after": {
+        "stem": "()是中华民族的根和魂,是中国特色社会主义植根的文化沃土。",
+        "options": [
+          {
+            "label": "A",
+            "text": "中国特色社会主义经济"
+          },
+          {
+            "label": "B",
+            "text": "中国特色社会主义政治"
+          },
+          {
+            "label": "C",
+            "text": "中国特色社会主义制度"
+          },
+          {
+            "label": "D",
+            "text": "中国特色社会主义文化"
+          }
+        ],
+        "answer": [
+          "D"
+        ],
+        "answerMode": "source",
+        "needsReview": true,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s14",
+          "page": 2,
+          "number": "9"
+        }
+      ]
+    },
+    {
+      "id": "q2828b1742e0d",
+      "category": "needs-confirmation",
+      "reason": "原题应核对“自然生态是一个系统整体”的表述，但选项给的是“自然生态观”；C“生态系统”也不能凭词义接近就擅自换键。保留原D待核。",
+      "evidence": [],
+      "scoringChanged": true,
+      "before": {
+        "stem": "()是一个系统整体,山水林田湖草沙构成相依共存、有机关联的生命共同体。",
+        "options": [
+          {
+            "label": "A",
+            "text": "生产力"
+          },
+          {
+            "label": "B",
+            "text": "生物多样性"
+          },
+          {
+            "label": "C",
+            "text": "生态系统"
+          },
+          {
+            "label": "D",
+            "text": "自然生态观"
+          }
+        ],
+        "answer": [
+          "D"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "after": {
+        "stem": "()是一个系统整体,山水林田湖草沙构成相依共存、有机关联的生命共同体。",
+        "options": [
+          {
+            "label": "A",
+            "text": "生产力"
+          },
+          {
+            "label": "B",
+            "text": "生物多样性"
+          },
+          {
+            "label": "C",
+            "text": "生态系统"
+          },
+          {
+            "label": "D",
+            "text": "自然生态观"
+          }
+        ],
+        "answer": [
+          "D"
+        ],
+        "answerMode": "source",
+        "needsReview": true,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s19",
+          "page": 2,
+          "number": "7"
+        }
+      ]
+    },
+    {
+      "id": "q35e625574730",
+      "category": "needs-confirmation",
+      "reason": "题干“人类经历了……，是工业文明发展到一定阶段的产物”缺少后半句主语，疑似两句话拼接；原ABCD无法仅据现有题干确认。",
+      "evidence": [],
+      "scoringChanged": true,
+      "before": {
+        "stem": "人类经历了(),是工业文明发展到一定阶段的产物,是实现人与自然和谐发展的新要求。",
+        "options": [
+          {
+            "label": "A",
+            "text": "原始文明"
+          },
+          {
+            "label": "B",
+            "text": "农业文明"
+          },
+          {
+            "label": "C",
+            "text": "工业文明"
+          },
+          {
+            "label": "D",
+            "text": "生态文明"
+          }
+        ],
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "after": {
+        "stem": "人类经历了(),是工业文明发展到一定阶段的产物,是实现人与自然和谐发展的新要求。",
+        "options": [
+          {
+            "label": "A",
+            "text": "原始文明"
+          },
+          {
+            "label": "B",
+            "text": "农业文明"
+          },
+          {
+            "label": "C",
+            "text": "工业文明"
+          },
+          {
+            "label": "D",
+            "text": "生态文明"
+          }
+        ],
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answerMode": "source",
+        "needsReview": true,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s11",
+          "page": 2,
+          "number": "2"
+        }
+      ]
+    },
+    {
+      "id": "qe01dc6f5fc93",
+      "category": "needs-confirmation",
+      "reason": "A尾部混入“一国两制”，C将作风建设语境接成“人民民主必须常抓不懈”，存在选项污染。保留原C供核对，不按猜测改写题干。",
+      "evidence": [],
+      "scoringChanged": true,
+      "before": {
+        "stem": "习近平总书记曾说:“泰山半腰有一段平路叫‘快活三里’,一些人爬累了,喜欢在此歇脚,然而,挑山工一般不在此久留,因为休息时间长了,腿就会‘发懒’,再上‘十八盘’就更困难了。”这对党的建设的启示是:()",
+        "options": [
+          {
+            "label": "A",
+            "text": "要以钉钉子精神担当尽责一国两制"
+          },
+          {
+            "label": "B",
+            "text": "要全面提高领导能力和执政水平"
+          },
+          {
+            "label": "C",
+            "text": "作风建设永远在路上,人民民主必须常抓不懈"
+          },
+          {
+            "label": "D",
+            "text": "应当以马克思主义科学理论武装头脑"
+          }
+        ],
+        "answer": [
+          "C"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "after": {
+        "stem": "习近平总书记曾说:“泰山半腰有一段平路叫‘快活三里’,一些人爬累了,喜欢在此歇脚,然而,挑山工一般不在此久留,因为休息时间长了,腿就会‘发懒’,再上‘十八盘’就更困难了。”这对党的建设的启示是:()",
+        "options": [
+          {
+            "label": "A",
+            "text": "要以钉钉子精神担当尽责一国两制"
+          },
+          {
+            "label": "B",
+            "text": "要全面提高领导能力和执政水平"
+          },
+          {
+            "label": "C",
+            "text": "作风建设永远在路上,人民民主必须常抓不懈"
+          },
+          {
+            "label": "D",
+            "text": "应当以马克思主义科学理论武装头脑"
+          }
+        ],
+        "answer": [
+          "C"
+        ],
+        "answerMode": "source",
+        "needsReview": true,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s07",
+          "page": 1,
+          "number": "12"
+        }
+      ]
+    },
+    {
+      "id": "q75507dba3f63",
+      "category": "needs-confirmation",
+      "reason": "原标错误；规范表达常为党的领导是发挥制度优势的根本保证，但“重要保障”在语义上不当然错误，不能仅因不是原句就机械判错。",
+      "evidence": [],
+      "scoringChanged": true,
+      "before": {
+        "stem": "党的领导是充分发挥中国特色社会主义制度优势的重要保障。",
+        "options": [
+          {
+            "label": "T",
+            "text": "正确"
+          },
+          {
+            "label": "F",
+            "text": "错误"
+          }
+        ],
+        "answer": [
+          "F"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "after": {
+        "stem": "党的领导是充分发挥中国特色社会主义制度优势的重要保障。",
+        "options": [
+          {
+            "label": "T",
+            "text": "正确"
+          },
+          {
+            "label": "F",
+            "text": "错误"
+          }
+        ],
+        "answer": [
+          "F"
+        ],
+        "answerMode": "source",
+        "needsReview": true,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s07",
+          "page": 1,
+          "number": "2"
+        }
+      ]
+    },
+    {
+      "id": "q114711343482",
+      "category": "needs-confirmation",
+      "reason": "题干缺少主语且数量依赖2022年7月的特定统计口径。上下文可能涉及共建“一带一路”，但仅凭相邻题不能确认181的对象和口径。",
+      "evidence": [],
+      "scoringChanged": true,
+      "before": {
+        "stem": "截至2022年7月,得到了全球()个国家和国际组织的积极支持和参与。",
+        "options": [
+          {
+            "label": "A",
+            "text": "151"
+          },
+          {
+            "label": "B",
+            "text": "181"
+          },
+          {
+            "label": "C",
+            "text": "162"
+          },
+          {
+            "label": "D",
+            "text": "172"
+          }
+        ],
+        "answer": [
+          "B"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "after": {
+        "stem": "截至2022年7月,得到了全球()个国家和国际组织的积极支持和参与。",
+        "options": [
+          {
+            "label": "A",
+            "text": "151"
+          },
+          {
+            "label": "B",
+            "text": "181"
+          },
+          {
+            "label": "C",
+            "text": "162"
+          },
+          {
+            "label": "D",
+            "text": "172"
+          }
+        ],
+        "answer": [
+          "B"
+        ],
+        "answerMode": "source",
+        "needsReview": true,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s17",
+          "page": 2,
+          "number": "8"
+        }
+      ]
+    },
+    {
+      "id": "q27b6ba513d79",
+      "category": "needs-confirmation",
+      "reason": "题干“非公有制经济的主要经济组织形式、中国式现代化的生力军”通常指民营企业；选项只有民营经济等概念，没有民营企业，保留原D待核。",
+      "evidence": [],
+      "scoringChanged": true,
+      "before": {
+        "stem": "()是非公有制经济的主要经济组织形式,是推进中国式现代化的生力军,是高质量发展的重要基础",
+        "options": [
+          {
+            "label": "A",
+            "text": "混合所有制经济"
+          },
+          {
+            "label": "B",
+            "text": "国营经济"
+          },
+          {
+            "label": "C",
+            "text": "外资经济"
+          },
+          {
+            "label": "D",
+            "text": "民营经济"
+          }
+        ],
+        "answer": [
+          "D"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "after": {
+        "stem": "()是非公有制经济的主要经济组织形式,是推进中国式现代化的生力军,是高质量发展的重要基础",
+        "options": [
+          {
+            "label": "A",
+            "text": "混合所有制经济"
+          },
+          {
+            "label": "B",
+            "text": "国营经济"
+          },
+          {
+            "label": "C",
+            "text": "外资经济"
+          },
+          {
+            "label": "D",
+            "text": "民营经济"
+          }
+        ],
+        "answer": [
+          "D"
+        ],
+        "answerMode": "source",
+        "needsReview": true,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s22",
+          "page": 18,
+          "number": "9"
+        }
+      ]
+    },
+    {
+      "id": "qf5ded4b2383f",
+      "category": "needs-confirmation",
+      "reason": "A将“依据宪法法律治国理政”和“依据党内法规管党治党”混写为共同依据治国理政；原ABCD与同包更完整同类题的措辞不同，暂停自动评分。",
+      "evidence": [],
+      "scoringChanged": true,
+      "before": {
+        "stem": "正确处理依法治国和依规治党的关系,要做到()。",
+        "options": [
+          {
+            "label": "A",
+            "text": "发挥依法治国和依规治党的互补性作用,确保党依据宪法法律和党内法规治国理政"
+          },
+          {
+            "label": "B",
+            "text": "正确处理党的政策和国家法律的关系,两者都是人民根本意志的反映"
+          },
+          {
+            "label": "C",
+            "text": "党的政策是国家法律的先导和指引"
+          },
+          {
+            "label": "D",
+            "text": "通过法律保障党的政策有效实施"
+          }
+        ],
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "after": {
+        "stem": "正确处理依法治国和依规治党的关系,要做到()。",
+        "options": [
+          {
+            "label": "A",
+            "text": "发挥依法治国和依规治党的互补性作用,确保党依据宪法法律和党内法规治国理政"
+          },
+          {
+            "label": "B",
+            "text": "正确处理党的政策和国家法律的关系,两者都是人民根本意志的反映"
+          },
+          {
+            "label": "C",
+            "text": "党的政策是国家法律的先导和指引"
+          },
+          {
+            "label": "D",
+            "text": "通过法律保障党的政策有效实施"
+          }
+        ],
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answerMode": "source",
+        "needsReview": true,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s20",
+          "page": 219,
+          "number": "14"
+        },
+        {
+          "sourceId": "s35",
+          "page": 9,
+          "number": "23"
+        }
+      ]
+    },
+    {
+      "id": "qc3eac5ef4f3d",
+      "category": "needs-confirmation",
+      "reason": "原PDF自身承认D选项为编者补入，而非原题可核实选项。现仅移走选项中的答案提示，保留原ABCD供参考，不当作已证实考题。",
+      "evidence": [],
+      "scoringChanged": true,
+      "before": {
+        "stem": "建设教育强国是()。",
+        "options": [
+          {
+            "label": "A",
+            "text": "全面建成社会主义现代化强国的战略先导"
+          },
+          {
+            "label": "B",
+            "text": "是实现高水平科技自立自强的重要支撑"
+          },
+          {
+            "label": "C",
+            "text": "是以中国式现代化全面推进中华民族伟大复兴的基础工程"
+          },
+          {
+            "label": "D",
+            "text": "是促进全体人民共同富裕的有效途径(注:原题选项可能缺失,但根据PDF答案含ABCD,此处按原答案)"
+          }
+        ],
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "after": {
+        "stem": "建设教育强国是()。",
+        "options": [
+          {
+            "label": "A",
+            "text": "全面建成社会主义现代化强国的战略先导"
+          },
+          {
+            "label": "B",
+            "text": "是实现高水平科技自立自强的重要支撑"
+          },
+          {
+            "label": "C",
+            "text": "是以中国式现代化全面推进中华民族伟大复兴的基础工程"
+          },
+          {
+            "label": "D",
+            "text": "是促进全体人民共同富裕的有效途径"
+          }
+        ],
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answerMode": "source",
+        "needsReview": true,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s26",
+          "page": 5,
+          "number": "7"
+        }
+      ]
+    },
+    {
+      "id": "q3b88a1d74e7c",
+      "category": "needs-confirmation",
+      "reason": "原有疑点保留：原标A“基本国策”，与通常使用的“科教兴国战略”及D“基本战略”之间存在命题措辞问题，未取得课程勘误前不强判。",
+      "evidence": [],
+      "scoringChanged": false,
+      "before": {
+        "stem": "科教兴国是我国的()。",
+        "options": [
+          {
+            "label": "A",
+            "text": "基本国策"
+          },
+          {
+            "label": "B",
+            "text": "基本政策"
+          },
+          {
+            "label": "C",
+            "text": "基本路线"
+          },
+          {
+            "label": "D",
+            "text": "基本战略"
+          }
+        ],
+        "answer": [
+          "A"
+        ],
+        "answerMode": "source",
+        "needsReview": true,
+        "gradable": false
+      },
+      "after": {
+        "stem": "科教兴国是我国的()。",
+        "options": [
+          {
+            "label": "A",
+            "text": "基本国策"
+          },
+          {
+            "label": "B",
+            "text": "基本政策"
+          },
+          {
+            "label": "C",
+            "text": "基本路线"
+          },
+          {
+            "label": "D",
+            "text": "基本战略"
+          }
+        ],
+        "answer": [
+          "A"
+        ],
+        "answerMode": "source",
+        "needsReview": true,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s42",
+          "page": 1,
+          "number": "4"
+        },
+        {
+          "sourceId": "s20",
+          "page": 170,
+          "number": "1"
+        },
+        {
+          "sourceId": "s26",
+          "page": 1,
+          "number": "4"
+        },
+        {
+          "sourceId": "s31",
+          "page": 3,
+          "number": "14"
+        }
+      ]
+    },
+    {
+      "id": "q1be018adce19",
+      "category": "needs-confirmation",
+      "reason": "原有疑点保留：原PDF标C“增进民生福祉”，同包s38第8页亦用此表述；二十大报告表述为“为民造福是立党为公、执政为民的本质要求”。二者不能仅因措辞不同就断言原C错误，等待课程口径。",
+      "evidence": [
+        {
+          "title": "党的二十大报告全文",
+          "url": "https://www.gov.cn/xinwen/2022-10/25/content_5721685.htm"
+        }
+      ],
+      "scoringChanged": false,
+      "before": {
+        "stem": "()是立党为公、执政为民的本质要求。",
+        "options": [
+          {
+            "label": "A",
+            "text": "贯彻新发展理念"
+          },
+          {
+            "label": "B",
+            "text": "实现高质量发展"
+          },
+          {
+            "label": "C",
+            "text": "增进民生福祉"
+          },
+          {
+            "label": "D",
+            "text": "政治立场"
+          }
+        ],
+        "answer": [
+          "C"
+        ],
+        "answerMode": "source-color",
+        "needsReview": true,
+        "gradable": false
+      },
+      "after": {
+        "stem": "()是立党为公、执政为民的本质要求。",
+        "options": [
+          {
+            "label": "A",
+            "text": "贯彻新发展理念"
+          },
+          {
+            "label": "B",
+            "text": "实现高质量发展"
+          },
+          {
+            "label": "C",
+            "text": "增进民生福祉"
+          },
+          {
+            "label": "D",
+            "text": "政治立场"
+          }
+        ],
+        "answer": [
+          "C"
+        ],
+        "answerMode": "source-color",
+        "needsReview": true,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s51",
+          "page": 1,
+          "number": "1"
+        }
+      ]
+    },
+    {
+      "id": "q09a96f458ae2",
+      "category": "display-cleanup",
+      "reason": "原B选项内含“此观点错误”的编者注，提前泄露答案；已移至本核对说明。原ACDE不变，原件和原始出处保留该注。",
+      "evidence": [],
+      "scoringChanged": false,
+      "before": {
+        "stem": "以下对于国有企业认识的观点,正确的是()。",
+        "options": [
+          {
+            "label": "A",
+            "text": "国有企业是中国特色社会主义的重要物质基础和政治基础"
+          },
+          {
+            "label": "B",
+            "text": "国有企业与民争利(注:此观点错误,但根据选项需保留)"
+          },
+          {
+            "label": "C",
+            "text": "要深化国有企业改革,坚持有利于国有资产保值增值"
+          },
+          {
+            "label": "D",
+            "text": "推动国有资本和国有企业做强做优做大"
+          },
+          {
+            "label": "E",
+            "text": "坚持党对国有企业的领导不动摇"
+          }
+        ],
+        "answer": [
+          "A",
+          "C",
+          "D",
+          "E"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "after": {
+        "stem": "以下对于国有企业认识的观点,正确的是()。",
+        "options": [
+          {
+            "label": "A",
+            "text": "国有企业是中国特色社会主义的重要物质基础和政治基础"
+          },
+          {
+            "label": "B",
+            "text": "国有企业与民争利"
+          },
+          {
+            "label": "C",
+            "text": "要深化国有企业改革,坚持有利于国有资产保值增值"
+          },
+          {
+            "label": "D",
+            "text": "推动国有资本和国有企业做强做优做大"
+          },
+          {
+            "label": "E",
+            "text": "坚持党对国有企业的领导不动摇"
+          }
+        ],
+        "answer": [
+          "A",
+          "C",
+          "D",
+          "E"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s20",
+          "page": 158,
+          "number": "11"
+        }
+      ]
+    },
+    {
+      "id": "qaaa7e97a8ed9",
+      "category": "answer-completed",
+      "reason": "整理时误将同页第02题及答案拼接进第01题，现拆为独立题；第01题第五点缺“日益走近世界舞台中央”，按十九大报告补齐。原提取记录不变。",
+      "evidence": [
+        {
+          "title": "党的十九大报告全文",
+          "url": "https://www.gov.cn/zhuanti/2017-10/27/content_5234876.htm"
+        }
+      ],
+      "scoringChanged": true,
+      "before": {
+        "stem": "新时代是什么样的时代?",
+        "options": [],
+        "answer": "新时代是承前启后、继往开来、在新的历史条件下继续夺取中国特色社会主义伟大胜利的时代。\n新时代是决胜全面建成小康社会、进而全面建设社会主义现代化强国的时代。\n新时代是全国各族人民团结奋斗、不断创造美好生活、逐步实现全体人民共同富裕的时代。\n新时代是全体中华儿女勠力同心、奋力实现中华民族伟大复兴中国梦的时代。\n新时代是我国不断为人类作出更大贡献的时代。\n02新时代坚持和发展中国特色社会主义的前进定力是什么?\n答:\n第一,坚持党的全面领导是坚持和发展中国特色社会主义的必由之路。\n第二,中国特色社会主义是实现中华民族伟大复兴的必由之路。\n第三,团结奋斗是中国人民创造历史伟业的必由之路。\n第四,贯彻新发展理念是新时代我国发展壮大的必由之路。\n第五,全面从严治党是党永葆生机活力、走好新的赶考之路的必由之路。",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "after": {
+        "stem": "新时代是什么样的时代?",
+        "options": [],
+        "answer": "（1）是承前启后、继往开来、在新的历史条件下继续夺取中国特色社会主义伟大胜利的时代。\n（2）是决胜全面建成小康社会、进而全面建设社会主义现代化强国的时代。\n（3）是全国各族人民团结奋斗、不断创造美好生活、逐步实现全体人民共同富裕的时代。\n（4）是全体中华儿女勠力同心、奋力实现中华民族伟大复兴中国梦的时代。\n（5）是我国日益走近世界舞台中央、不断为人类作出更大贡献的时代。",
+        "answerMode": "reviewed",
+        "needsReview": false,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s14",
+          "page": 4,
+          "number": "1"
+        }
+      ]
+    },
+    {
+      "id": "q5b0611a81e86",
+      "category": "answer-completed",
+      "reason": "原第4、5点重复且漏“勠力同心”和“日益走近世界舞台中央”；已按十九大报告的五项科学内涵修订。此处保留十九大提出时的历史表述，不以当下时点改写。",
+      "evidence": [
+        {
+          "title": "党的十九大报告全文",
+          "url": "https://www.gov.cn/zhuanti/2017-10/27/content_5234876.htm"
+        }
+      ],
+      "scoringChanged": true,
+      "before": {
+        "stem": "中国特色社会主义进入新时代的科学内涵?",
+        "options": [],
+        "answer": "(1)是承前启后、继往开来、在新的历史条件下继续夺取中国特色社会主义伟大胜利的时代\n(2)是决胜全面建成小康社会、进而全面建设社会主义现代化强国的时代\n(3)是全国各族人民团结奋斗、不断创造美好生活、逐步实现全体人民共同富裕的时代\n(4)是全体中华儿女奋力实现中华民族伟大复兴中国梦的时代,是我国不断为人类作出更大贡献的时代\n(5)是我国不断为人类作出更大贡献的时代",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "after": {
+        "stem": "中国特色社会主义进入新时代的科学内涵?",
+        "options": [],
+        "answer": "（1）是承前启后、继往开来、在新的历史条件下继续夺取中国特色社会主义伟大胜利的时代。\n（2）是决胜全面建成小康社会、进而全面建设社会主义现代化强国的时代。\n（3）是全国各族人民团结奋斗、不断创造美好生活、逐步实现全体人民共同富裕的时代。\n（4）是全体中华儿女勠力同心、奋力实现中华民族伟大复兴中国梦的时代。\n（5）是我国日益走近世界舞台中央、不断为人类作出更大贡献的时代。",
+        "answerMode": "reviewed",
+        "needsReview": false,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s41",
+          "page": 2,
+          "number": "1"
+        }
+      ]
+    },
+    {
+      "id": "qreview_s14_p4_02",
+      "category": "question-restored",
+      "reason": "从s14第4页明确编号02的原题独立恢复，原先被误拼到上一题的答案中。对应五个必由之路；不是新编或预测题。",
+      "evidence": [],
+      "scoringChanged": false,
+      "before": null,
+      "after": {
+        "stem": "新时代坚持和发展中国特色社会主义的前进定力是什么?",
+        "options": [],
+        "answer": "第一,坚持党的全面领导是坚持和发展中国特色社会主义的必由之路。\n第二,中国特色社会主义是实现中华民族伟大复兴的必由之路。\n第三,团结奋斗是中国人民创造历史伟业的必由之路。\n第四,贯彻新发展理念是新时代我国发展壮大的必由之路。\n第五,全面从严治党是党永葆生机活力、走好新的赶考之路的必由之路。",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s14",
+          "page": 4,
+          "number": "02"
+        }
+      ]
+    },
+    {
+      "id": "q6331f7295dfb",
+      "category": "answer-completed",
+      "reason": "原资料只列现代化经济体系前六项，缺第七项经济体制；按2018年中央政治局集体学习的公开报道补齐。",
+      "evidence": [
+        {
+          "title": "新华社：深刻认识建设现代化经济体系重要性（2018）",
+          "url": "https://news.12371.cn/2018/01/31/ARTI1517393066970480.shtml"
+        }
+      ],
+      "scoringChanged": true,
+      "before": {
+        "stem": "我国现代化经济体系的内容是什么?",
+        "options": [],
+        "answer": "1.创新引领、协同发展的产业体系。\n2.统一开放、竞争有序的市场体系。\n3.体现效率、促进公平的收入分配体系。\n4.彰显优势、协调联动的城乡区域发展体系。\n5.资源节约、环境友好的绿色发展体系。\n6.多元平衡、安全高效的全面开放体系。",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "after": {
+        "stem": "我国现代化经济体系的内容是什么?",
+        "options": [],
+        "answer": "1.创新引领、协同发展的产业体系。\n2.统一开放、竞争有序的市场体系。\n3.体现效率、促进公平的收入分配体系。\n4.彰显优势、协调联动的城乡区域发展体系。\n5.资源节约、环境友好的绿色发展体系。\n6.多元平衡、安全高效的全面开放体系。\n7.充分发挥市场作用、更好发挥政府作用的经济体制，实现市场机制有效、微观主体有活力、宏观调控有度。",
+        "answerMode": "reviewed",
+        "needsReview": false,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s17",
+          "page": 4,
+          "number": "1"
+        }
+      ]
+    },
+    {
+      "id": "q7f527a2e309f",
+      "category": "answer-completed",
+      "reason": "原第5点与第4点完全重复，“改善民政”为笔误。前四点保留；第5点以十九大报告“尽力而为、量力而行”补充复习要点，并非声称恢复了原作者缺失的第五点。",
+      "evidence": [
+        {
+          "title": "党的十九大报告全文",
+          "url": "https://www.gov.cn/zhuanti/2017-10/27/content_5234876.htm"
+        },
+        {
+          "title": "党的二十大报告全文",
+          "url": "https://www.gov.cn/xinwen/2022-10/25/content_5721685.htm"
+        }
+      ],
+      "scoringChanged": true,
+      "before": {
+        "stem": "简述如何在坚持发展过程中增进民生福祉。",
+        "options": [],
+        "answer": "(1)正确把握民生和发展的关系,是保障和改善民生的重要前提。发展是改善民生的物质基础,改善民生为经济发展创造更多有效需求。\n(2)坚守底线、突出重点、完善制度、引导预期是保障和改善民政的基本思路。\n(3)解决人民群众最关心最直接最现实的利益问题,是保障和改善民生的重中之重。\n(4)坚持人人尽责、人人享有,让所有劳动者在推动发展中分享发展成果,是保障和改善民生的重要原则。\n(5)坚持人人尽责、人人享有,让所有劳动者在推动发展中分享发展成果,是保障和改善民生的重要原则。",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "after": {
+        "stem": "简述如何在坚持发展过程中增进民生福祉。",
+        "options": [],
+        "answer": "(1)正确把握民生和发展的关系,是保障和改善民生的重要前提。发展是改善民生的物质基础,改善民生为经济发展创造更多有效需求。\n(2)坚守底线、突出重点、完善制度、引导预期是保障和改善民生的基本思路。\n(3)解决人民群众最关心最直接最现实的利益问题,是保障和改善民生的重中之重。\n(4)坚持人人尽责、人人享有,让所有劳动者在推动发展中分享发展成果,是保障和改善民生的重要原则。\n（5）尽力而为、量力而行，一件事情接着一件事情办，一年接着一年干。",
+        "answerMode": "reviewed",
+        "needsReview": false,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s49",
+          "page": 2,
+          "number": "1"
+        }
+      ]
+    },
+    {
+      "id": "qa1fb8423916e",
+      "category": "answer-completed",
+      "reason": "原答公有制部分仅列国有、集体，遗漏混合所有制中的国有和集体成分；参照同包公有制主体地位相关题补齐。非公有制部分仅调整分行，不改变原分类。",
+      "evidence": [],
+      "scoringChanged": true,
+      "before": {
+        "stem": "公有制经济包括哪些?非公有制经济?",
+        "options": [],
+        "answer": "公有制:国有经济和集体经济非公有制:个体经济、私营经济、港澳台投资经济、外商投资经济以及混合所有制经济中的非国有成分和非集体成分",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "after": {
+        "stem": "公有制经济包括哪些?非公有制经济?",
+        "options": [],
+        "answer": "公有制经济：国有经济、集体经济，以及混合所有制经济中的国有成分和集体成分。\n非公有制经济：个体经济、私营经济、港澳台投资经济、外商投资经济，以及混合所有制经济中的非国有、非集体成分。\n注意：混合所有制经济不能整体一律归为公有制或非公有制，应区分其中成分。",
+        "answerMode": "reviewed",
+        "needsReview": false,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s38",
+          "page": 6,
+          "number": "问答18"
+        }
+      ]
+    },
+    {
+      "id": "q4da1611f7960",
+      "category": "answer-corrected",
+      "reason": "原答“英勇奋斗”应为“英勇斗争”，按2021年七一讲话校正伟大建党精神的准确表述。",
+      "evidence": [
+        {
+          "title": "在庆祝中国共产党成立100周年大会上的讲话",
+          "url": "https://www.gov.cn/xinwen/2021-07/01/content_5621847.htm"
+        }
+      ],
+      "scoringChanged": true,
+      "before": {
+        "stem": "什么是伟大建党精神?",
+        "options": [],
+        "answer": "坚持真理、坚守理想,践行初心、担当使命,不怕牺牲、英勇奋斗,对党忠诚、不负人民的伟大建党精神",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "after": {
+        "stem": "什么是伟大建党精神?",
+        "options": [],
+        "answer": "坚持真理、坚守理想,践行初心、担当使命,不怕牺牲、英勇斗争,对党忠诚、不负人民的伟大建党精神",
+        "answerMode": "reviewed",
+        "needsReview": false,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s38",
+          "page": 8,
+          "number": "问答32"
+        }
+      ]
+    },
+    {
+      "id": "qa2ca5f056e35",
+      "category": "answer-completed",
+      "reason": "重大原则第4项原答漏“开放”，按二十大报告补为“坚持深化改革开放”；并修复两处标题粘连。",
+      "evidence": [
+        {
+          "title": "党的二十大报告全文",
+          "url": "https://www.gov.cn/xinwen/2022-10/25/content_5721685.htm"
+        }
+      ],
+      "scoringChanged": true,
+      "before": {
+        "stem": "第三节推进中国式现代化行稳致远(如何?小标题)",
+        "options": [],
+        "answer": "一、推进中国式现代化需要牢牢把握的重大原则\n1.坚持和加强党的全面领导\n2.坚持中国特色社会主义道路\n3.坚持以人民为中心的发展思想\n4.坚持深化改革\n5.坚持发扬斗争精神二、推进中国式现代化需要正确处理的重大关系\n1.正确处理顶层设计与实践探索的关系\n2.正确处理战略与策略的关系\n3.正确处理守正与创新的关系\n4.正确处理效率与公平的关系\n5.正确处理活力与秩序的关系\n6.正确处理自立自强与对外开放的关系三、推进中国式现代化必须坚持团结奋斗",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "after": {
+        "stem": "第三节推进中国式现代化行稳致远(如何?小标题)",
+        "options": [],
+        "answer": "一、推进中国式现代化需要牢牢把握的重大原则\n1.坚持和加强党的全面领导\n2.坚持中国特色社会主义道路\n3.坚持以人民为中心的发展思想\n4.坚持深化改革开放\n5.坚持发扬斗争精神\n\n二、推进中国式现代化需要正确处理的重大关系\n1.正确处理顶层设计与实践探索的关系\n2.正确处理战略与策略的关系\n3.正确处理守正与创新的关系\n4.正确处理效率与公平的关系\n5.正确处理活力与秩序的关系\n6.正确处理自立自强与对外开放的关系\n\n三、推进中国式现代化必须坚持团结奋斗",
+        "answerMode": "reviewed",
+        "needsReview": false,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s21",
+          "page": 5,
+          "number": "问答3"
+        }
+      ]
+    },
+    {
+      "id": "q654b02efac02",
+      "category": "scope-note",
+      "reason": "本题原资料只列强军思想前三条，是节选而非完整主要内容清单。复习完整内容须按本课程教材的版本核对，勿把这三条当成全部。",
+      "evidence": [],
+      "scoringChanged": false,
+      "before": {
+        "stem": "如何理解习近平强军思想的主要内容?",
+        "options": [],
+        "answer": "一是明确强国必须强军,巩固国防和强大人民军队是新时代坚持和发展中国特色社会主义、实现中华民族伟大复兴的战略支撑。\n二是明确党在新时代的强军目标是建设一支听党指挥、能打胜仗、作风优良的人民军队,必须同国家现代化进程相一致,力争到2035年基本实现国防和军队现代化,到本世纪中叶把人民军队全面建成世界一流军队。\n三是明确党对军队的绝对领导是人民军队建军之本、强军之魂,必须全面贯彻党领导军队的一系列根本原则和制度,确保部队绝对忠诚、绝对纯洁、绝对可靠。",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "after": {
+        "stem": "如何理解习近平强军思想的主要内容?",
+        "options": [],
+        "answer": "一是明确强国必须强军,巩固国防和强大人民军队是新时代坚持和发展中国特色社会主义、实现中华民族伟大复兴的战略支撑。\n二是明确党在新时代的强军目标是建设一支听党指挥、能打胜仗、作风优良的人民军队,必须同国家现代化进程相一致,力争到2035年基本实现国防和军队现代化,到本世纪中叶把人民军队全面建成世界一流军队。\n三是明确党对军队的绝对领导是人民军队建军之本、强军之魂,必须全面贯彻党领导军队的一系列根本原则和制度,确保部队绝对忠诚、绝对纯洁、绝对可靠。",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s11",
+          "page": 3,
+          "number": "01"
+        }
+      ]
+    },
+    {
+      "id": "qd06c09cace11",
+      "category": "version-note",
+      "reason": "按2021年正式发布的第一批名单核对，井冈山、遵义会议、抗疫精神均列入；该批未列漳州110精神，保留原D。未在第一批列入不等于否定其一般精神价值；本题按当时名单语境理解。",
+      "evidence": [
+        {
+          "title": "中国共产党人精神谱系第一批伟大精神正式发布（2021）",
+          "url": "https://www.12371.cn/2021/09/29/ARTI1632910890789151.shtml"
+        }
+      ],
+      "scoringChanged": false,
+      "before": {
+        "stem": "中国共产党人的精神谱系不包括()",
+        "options": [
+          {
+            "label": "A",
+            "text": "井冈山精神"
+          },
+          {
+            "label": "B",
+            "text": "遵义会议精神"
+          },
+          {
+            "label": "C",
+            "text": "伟大抗疫精神"
+          },
+          {
+            "label": "D",
+            "text": "漳州110精神"
+          }
+        ],
+        "answer": [
+          "D"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "after": {
+        "stem": "中国共产党人的精神谱系不包括()",
+        "options": [
+          {
+            "label": "A",
+            "text": "井冈山精神"
+          },
+          {
+            "label": "B",
+            "text": "遵义会议精神"
+          },
+          {
+            "label": "C",
+            "text": "伟大抗疫精神"
+          },
+          {
+            "label": "D",
+            "text": "漳州110精神"
+          }
+        ],
+        "answer": [
+          "D"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s08",
+          "page": 1,
+          "number": "5"
+        }
+      ]
+    },
+    {
+      "id": "q8799775adf80",
+      "category": "confirmed",
+      "reason": "“统一论者”看似拗口，但与2021年公开讲话原文一致，复核后保留，未误改为“阶段论者”。",
+      "evidence": [
+        {
+          "title": "习近平：把握新发展阶段，贯彻新发展理念，构建新发展格局（2021）",
+          "url": "https://www.12371.cn/2021/04/30/ARTI1619767447400918.shtml"
+        }
+      ],
+      "scoringChanged": false,
+      "before": {
+        "stem": "如何理解我国进入新发展阶段的基本依据?",
+        "options": [],
+        "answer": "一、理论依据:马克思主义是远大理想和现实目标相结合、历史必然性和发展阶段性相统一的统一论者,坚信人类社会必然走向共产主义,但实现这一崇高目标必然经历若干历史阶段。\n二、历史依据:新发展阶段是我们党带领人民迎来从站起来、富起来到强起来历史性跨越的新阶段。\n三、现实依据:我们已经拥有开启新征程、实现新的更高目标的雄厚物质基础。",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "after": {
+        "stem": "如何理解我国进入新发展阶段的基本依据?",
+        "options": [],
+        "answer": "一、理论依据:马克思主义是远大理想和现实目标相结合、历史必然性和发展阶段性相统一的统一论者,坚信人类社会必然走向共产主义,但实现这一崇高目标必然经历若干历史阶段。\n二、历史依据:新发展阶段是我们党带领人民迎来从站起来、富起来到强起来历史性跨越的新阶段。\n三、现实依据:我们已经拥有开启新征程、实现新的更高目标的雄厚物质基础。",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s16",
+          "page": 4,
+          "number": "02"
+        }
+      ]
+    },
+    {
+      "id": "q488b8487ea69",
+      "category": "version-note",
+      "reason": "题干采用十九大前后的旧版“四个全面”表述，含“全面建成小康社会”，答案仍为“全面深化改革”。新发展阶段表述改为“全面建设社会主义现代化国家”，注意年份，不混用。",
+      "evidence": [
+        {
+          "title": "党的十九大报告全文",
+          "url": "https://www.gov.cn/zhuanti/2017-10/27/content_5234876.htm"
+        },
+        {
+          "title": "习近平：把握新发展阶段，贯彻新发展理念，构建新发展格局（2021）",
+          "url": "https://www.12371.cn/2021/04/30/ARTI1619767447400918.shtml"
+        }
+      ],
+      "scoringChanged": false,
+      "before": {
+        "stem": "“四个全面”战略布局是________、全面依法治国、全面建成小康社会、全面从严治党。",
+        "options": [],
+        "answer": "全面深化改革",
+        "answerMode": "matched",
+        "needsReview": false,
+        "gradable": false
+      },
+      "after": {
+        "stem": "“四个全面”战略布局是________、全面依法治国、全面建成小康社会、全面从严治党。",
+        "options": [],
+        "answer": "全面深化改革",
+        "answerMode": "matched",
+        "needsReview": false,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s24",
+          "page": 8,
+          "number": "10"
+        },
+        {
+          "sourceId": "s25",
+          "page": 10,
+          "number": "10"
+        },
+        {
+          "sourceId": "s29",
+          "page": 9,
+          "number": "4"
+        },
+        {
+          "sourceId": "s37",
+          "page": 7,
+          "number": "4"
+        }
+      ]
+    },
+    {
+      "id": "q5edef96be0d8",
+      "category": "typo",
+      "reason": "校正明显笔误/编号：“国式现代化”→“中国式现代化”。原始出处不变；客观题选项标签与答案键不变。",
+      "evidence": [],
+      "scoringChanged": false,
+      "before": {
+        "stem": "国式现代化国家的重要特征是什么?",
+        "options": [],
+        "answer": "第一,中国式现代化是人口规模巨大的现代化。\n第二,中国式现代化是全体人民共同富裕的现代化。\n第三,中国式现代化是物质文明和精神文明相协调的现代化。\n第四,中国式现代化是人与自然和谐共生的现代化。\n第五,中国式现代化是走和平发展道路的现代化。",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "after": {
+        "stem": "中国式现代化国家的重要特征是什么?",
+        "options": [],
+        "answer": "第一,中中国式现代化是人口规模巨大的现代化。\n第二,中中国式现代化是全体人民共同富裕的现代化。\n第三,中中国式现代化是物质文明和精神文明相协调的现代化。\n第四,中中国式现代化是人与自然和谐共生的现代化。\n第五,中中国式现代化是走和平发展道路的现代化。",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s15",
+          "page": 3,
+          "number": "02"
+        }
+      ]
+    },
+    {
+      "id": "q6f81df73dcd6",
+      "category": "typo",
+      "reason": "校正明显笔误/编号：“最高共产党”→“中国共产党”。原始出处不变；客观题选项标签与答案键不变。",
+      "evidence": [],
+      "scoringChanged": false,
+      "before": {
+        "stem": "如何理解人民立场是最高共产党的根本政治立场",
+        "options": [],
+        "answer": "1.坚持人民立场,就要始终牢记党的初心和使命\n2.坚持人民立场,就要始终保持党同人民群众的血肉联系\n3.坚持人民立场,就要热爱人民、尊重人民、敬畏人民",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "after": {
+        "stem": "如何理解人民立场是中国共产党的根本政治立场",
+        "options": [],
+        "answer": "1.坚持人民立场,就要始终牢记党的初心和使命\n2.坚持人民立场,就要始终保持党同人民群众的血肉联系\n3.坚持人民立场,就要热爱人民、尊重人民、敬畏人民",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s23",
+          "page": 3,
+          "number": "提纲18"
+        }
+      ]
+    },
+    {
+      "id": "q54cd895529ec",
+      "category": "typo",
+      "reason": "校正明显笔误/编号：“中国国共产党”→“中国共产党”；“伟大复习”→“伟大复兴”。原始出处不变；客观题选项标签与答案键不变。",
+      "evidence": [],
+      "scoringChanged": false,
+      "before": {
+        "stem": "中国最大的国情就是中国国共产党的领导(如何理解?)",
+        "options": [],
+        "answer": "1.中国共产党是中国特色社会主义事业的坚强领导核心\n2.中国共产党的领导地位是在历史奋斗中形成的\n3.中国共产党领导是人民当家作主的可靠保障\n4.中国共产党领导关系中国特色社会主义的性质、方向和命运\n5.中国共产党领导是实现中华民族伟大复习的根本保证",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "after": {
+        "stem": "中国最大的国情就是中国共产党的领导(如何理解?)",
+        "options": [],
+        "answer": "1.中国共产党是中国特色社会主义事业的坚强领导核心\n2.中国共产党的领导地位是在历史奋斗中形成的\n3.中国共产党领导是人民当家作主的可靠保障\n4.中国共产党领导关系中国特色社会主义的性质、方向和命运\n5.中国共产党领导是实现中华民族伟大复兴的根本保证",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s21",
+          "page": 6,
+          "number": "问答4"
+        }
+      ]
+    },
+    {
+      "id": "q46938bb11946",
+      "category": "typo",
+      "reason": "校正明显笔误/编号：“科级”→“科技”。原始出处不变；客观题选项标签与答案键不变。",
+      "evidence": [],
+      "scoringChanged": false,
+      "before": {
+        "stem": "如何大力推动构建新发展格局?(四点)",
+        "options": [],
+        "answer": "着力推动实施扩大内需战略同深化供给侧结构性改革有机结合。\n着力发展实体经济着力加快科级自立自强着力推动产业链供应链优化升级",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "after": {
+        "stem": "如何大力推动构建新发展格局?(四点)",
+        "options": [],
+        "answer": "着力推动实施扩大内需战略同深化供给侧结构性改革有机结合。\n着力发展实体经济着力加快科技自立自强着力推动产业链供应链优化升级",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s38",
+          "page": 6,
+          "number": "问答22"
+        }
+      ]
+    },
+    {
+      "id": "q8c5d26d6ffa6",
+      "category": "typo",
+      "reason": "校正明显笔误/编号：“科级”→“科技”。原始出处不变；客观题选项标签与答案键不变。",
+      "evidence": [],
+      "scoringChanged": false,
+      "before": {
+        "stem": "为什么要实现高水平科级自立自强",
+        "options": [],
+        "answer": "~是国家强盛和民族复兴的战略基石~是应对风险挑战和维护国家利益的必然选择~是构建新发展格局、推动高质量发展、满足人民美好生活需要的内在要求",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "after": {
+        "stem": "为什么要实现高水平科技自立自强",
+        "options": [],
+        "answer": "~是国家强盛和民族复兴的战略基石~是应对风险挑战和维护国家利益的必然选择~是构建新发展格局、推动高质量发展、满足人民美好生活需要的内在要求",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s38",
+          "page": 7,
+          "number": "问答24"
+        }
+      ]
+    },
+    {
+      "id": "qc6804640128f",
+      "category": "typo",
+      "reason": "校正明显笔误/编号：“以规治党”→“依规治党”。原始出处不变；客观题选项标签与答案键不变。",
+      "evidence": [],
+      "scoringChanged": false,
+      "before": {
+        "stem": "统筹处理全面依法治国的重大关系",
+        "options": [],
+        "answer": "1.正确处理政治和法治的关系\n2.正确处理改革和法治的关系\n3.正确处理依法治国和以德治国的关系\n4.正确处理依法治国和以规治党的关系",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "after": {
+        "stem": "统筹处理全面依法治国的重大关系",
+        "options": [],
+        "answer": "1.正确处理政治和法治的关系\n2.正确处理改革和法治的关系\n3.正确处理依法治国和以德治国的关系\n4.正确处理依法治国和依规治党的关系",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s23",
+          "page": 4,
+          "number": "提纲33"
+        }
+      ]
+    },
+    {
+      "id": "q955a3bfb9be8",
+      "category": "typo",
+      "reason": "校正明显笔误/编号：“(2)坚持法律面前”→“(3)坚持法律面前”。原始出处不变；客观题选项标签与答案键不变。",
+      "evidence": [],
+      "scoringChanged": false,
+      "before": {
+        "stem": "简述坚持走中国特色社会主义法治道路必须遵循的原则",
+        "options": [],
+        "answer": "(1)坚持中国共产党的领导\n(2)坚持以人民为中心\n(2)坚持法律面前人人平等\n(4)坚持依法治国和以德治国相结合\n(5)坚持从中国实际出发",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "after": {
+        "stem": "简述坚持走中国特色社会主义法治道路必须遵循的原则",
+        "options": [],
+        "answer": "(1)坚持中国共产党的领导\n(2)坚持以人民为中心\n(3)坚持法律面前人人平等\n(4)坚持依法治国和以德治国相结合\n(5)坚持从中国实际出发",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s44",
+          "page": 3,
+          "number": "4"
+        }
+      ]
+    },
+    {
+      "id": "q81e2725fdac2",
+      "category": "typo",
+      "reason": "校正明显笔误/编号：“老板姓”→“老百姓”。原始出处不变；客观题选项标签与答案键不变。",
+      "evidence": [],
+      "scoringChanged": false,
+      "before": {
+        "stem": "()是我们一切工作的出发点和落脚点。",
+        "options": [
+          {
+            "label": "A",
+            "text": "构建新发展格局"
+          },
+          {
+            "label": "B",
+            "text": "让老板姓过上好日子"
+          },
+          {
+            "label": "C",
+            "text": "促进高质量发展"
+          },
+          {
+            "label": "D",
+            "text": "问题导向"
+          }
+        ],
+        "answer": [
+          "B"
+        ],
+        "answerMode": "source-color",
+        "needsReview": false,
+        "gradable": true
+      },
+      "after": {
+        "stem": "()是我们一切工作的出发点和落脚点。",
+        "options": [
+          {
+            "label": "A",
+            "text": "构建新发展格局"
+          },
+          {
+            "label": "B",
+            "text": "让老百姓过上好日子"
+          },
+          {
+            "label": "C",
+            "text": "促进高质量发展"
+          },
+          {
+            "label": "D",
+            "text": "问题导向"
+          }
+        ],
+        "answer": [
+          "B"
+        ],
+        "answerMode": "source-color",
+        "needsReview": false,
+        "gradable": true
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s51",
+          "page": 2,
+          "number": "18"
+        }
+      ]
+    },
+    {
+      "id": "q9e4a8bed2f02",
+      "category": "typo",
+      "reason": "校正明显笔误/编号：“培养入才”→“培养人才”。原始出处不变；客观题选项标签与答案键不变。",
+      "evidence": [],
+      "scoringChanged": false,
+      "before": {
+        "stem": "培养入才是国家和民族长远发展大计。",
+        "options": [
+          {
+            "label": "T",
+            "text": "正确"
+          },
+          {
+            "label": "F",
+            "text": "错误"
+          }
+        ],
+        "answer": [
+          "T"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "after": {
+        "stem": "培养人才是国家和民族长远发展大计。",
+        "options": [
+          {
+            "label": "T",
+            "text": "正确"
+          },
+          {
+            "label": "F",
+            "text": "错误"
+          }
+        ],
+        "answer": [
+          "T"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s42",
+          "page": 2,
+          "number": "5"
+        }
+      ]
+    },
+    {
+      "id": "qc003de0ed82c",
+      "category": "typo",
+      "reason": "校正明显笔误/编号：“基本疗”→“基本医疗”。原始出处不变；客观题选项标签与答案键不变。",
+      "evidence": [],
+      "scoringChanged": false,
+      "before": {
+        "stem": "“两不愁,三保障”中的“三保障”指的是()",
+        "options": [
+          {
+            "label": "A",
+            "text": "义务教育"
+          },
+          {
+            "label": "B",
+            "text": "基本疗"
+          },
+          {
+            "label": "C",
+            "text": "住房安全"
+          },
+          {
+            "label": "D",
+            "text": "学前教育"
+          }
+        ],
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "after": {
+        "stem": "“两不愁,三保障”中的“三保障”指的是()",
+        "options": [
+          {
+            "label": "A",
+            "text": "义务教育"
+          },
+          {
+            "label": "B",
+            "text": "基本医疗"
+          },
+          {
+            "label": "C",
+            "text": "住房安全"
+          },
+          {
+            "label": "D",
+            "text": "学前教育"
+          }
+        ],
+        "answer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s08",
+          "page": 1,
+          "number": "4"
+        }
+      ]
+    },
+    {
+      "id": "qe6b1e6766037",
+      "category": "typo",
+      "reason": "校正明显笔误/编号：“人人尽则”→“人人尽责”。原始出处不变；客观题选项标签与答案键不变。",
+      "evidence": [],
+      "scoringChanged": false,
+      "before": {
+        "stem": "推进社会治理现代化的目标是建设人人有责、人人尽则、人人享有的社会治理共同体。",
+        "options": [
+          {
+            "label": "T",
+            "text": "正确"
+          },
+          {
+            "label": "F",
+            "text": "错误"
+          }
+        ],
+        "answer": [
+          "T"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "after": {
+        "stem": "推进社会治理现代化的目标是建设人人有责、人人尽责、人人享有的社会治理共同体。",
+        "options": [
+          {
+            "label": "T",
+            "text": "正确"
+          },
+          {
+            "label": "F",
+            "text": "错误"
+          }
+        ],
+        "answer": [
+          "T"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s49",
+          "page": 2,
+          "number": "6"
+        }
+      ]
+    },
+    {
+      "id": "q9fcb464c3f89",
+      "category": "typo",
+      "reason": "校正明显笔误/编号：“世界多级化”→“世界多极化”。原始出处不变；客观题选项标签与答案键不变。",
+      "evidence": [],
+      "scoringChanged": false,
+      "before": {
+        "stem": "()深入发展,全球治理体系和国际秩序变革加速推进,各国相互联系和依存日益加深。",
+        "options": [
+          {
+            "label": "A",
+            "text": "世界多级化"
+          },
+          {
+            "label": "B",
+            "text": "经济全球化"
+          },
+          {
+            "label": "C",
+            "text": "文化多样化"
+          },
+          {
+            "label": "D",
+            "text": "社会信息化"
+          }
+        ],
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "after": {
+        "stem": "()深入发展,全球治理体系和国际秩序变革加速推进,各国相互联系和依存日益加深。",
+        "options": [
+          {
+            "label": "A",
+            "text": "世界多极化"
+          },
+          {
+            "label": "B",
+            "text": "经济全球化"
+          },
+          {
+            "label": "C",
+            "text": "文化多样化"
+          },
+          {
+            "label": "D",
+            "text": "社会信息化"
+          }
+        ],
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s13",
+          "page": 3,
+          "number": "3"
+        }
+      ]
+    },
+    {
+      "id": "qb6ff857df73d",
+      "category": "typo",
+      "reason": "校正明显笔误/编号：“江山就人民”→“江山就是人民”。原始出处不变；客观题选项标签与答案键不变。",
+      "evidence": [],
+      "scoringChanged": false,
+      "before": {
+        "stem": "如何理解打江山、守江山,守的是人民的心",
+        "options": [],
+        "answer": "1.民心是最大的政治,决定事业兴衰成败\n2.人民在一个国家的地位是由这个国家的政权性质决定的\n3.江山就人民,人民就是江山,这是由我们党的性质、宗旨决定的",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "after": {
+        "stem": "如何理解打江山、守江山,守的是人民的心",
+        "options": [],
+        "answer": "1.民心是最大的政治,决定事业兴衰成败\n2.人民在一个国家的地位是由这个国家的政权性质决定的\n3.江山就是人民,人民就是江山,这是由我们党的性质、宗旨决定的",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s23",
+          "page": 2,
+          "number": "提纲17"
+        }
+      ]
+    },
+    {
+      "id": "q409f2de19c6c",
+      "category": "typo",
+      "reason": "校正明显笔误/编号：“设计多个领域”→“涉及多个领域”。原始出处不变；客观题选项标签与答案键不变。",
+      "evidence": [],
+      "scoringChanged": false,
+      "before": {
+        "stem": "全面深化改革的全面性体现在哪些方面?",
+        "options": [],
+        "answer": "(1)改革目标的总体性。全面深化改革的总目标是完善和发展中国特色社会主义制度,推进国家治理体系和治理能力现代化。\n(2)改革领域的全面性。设计多个领域,如国有企业改革、科技体制、农村土地制度、生态文明体制、党的建设制度、司法体制等多个领域。\n(3)改革机制的系统性。全面深化改革是系统工程,各项改革系统集成,才能形成合力。",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "after": {
+        "stem": "全面深化改革的全面性体现在哪些方面?",
+        "options": [],
+        "answer": "(1)改革目标的总体性。全面深化改革的总目标是完善和发展中国特色社会主义制度,推进国家治理体系和治理能力现代化。\n(2)改革领域的全面性。涉及多个领域,如国有企业改革、科技体制、农村土地制度、生态文明体制、党的建设制度、司法体制等多个领域。\n(3)改革机制的系统性。全面深化改革是系统工程,各项改革系统集成,才能形成合力。",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s03",
+          "page": 1,
+          "number": "1"
+        },
+        {
+          "sourceId": "s04",
+          "page": 1,
+          "number": "1"
+        },
+        {
+          "sourceId": "s07",
+          "page": 1,
+          "number": "1"
+        }
+      ]
+    },
+    {
+      "id": "q52b6ba520ac2",
+      "category": "typo",
+      "reason": "校正明显笔误/编号：“国土空间开放布局”→“国土空间开发布局”。原始出处不变；客观题选项标签与答案键不变。",
+      "evidence": [],
+      "scoringChanged": false,
+      "before": {
+        "stem": "优化国土空间开放布局,严守生态保护红线、环境质量底线、资源利用上线三条红线,以国家重点生态功能区为支撑,实施全国重要生态系统保护和修复重大工程,筑牢国家生态安全屏障。",
+        "options": [
+          {
+            "label": "T",
+            "text": "正确"
+          },
+          {
+            "label": "F",
+            "text": "错误"
+          }
+        ],
+        "answer": [
+          "T"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "after": {
+        "stem": "优化国土空间开发布局,严守生态保护红线、环境质量底线、资源利用上线三条红线,以国家重点生态功能区为支撑,实施全国重要生态系统保护和修复重大工程,筑牢国家生态安全屏障。",
+        "options": [
+          {
+            "label": "T",
+            "text": "正确"
+          },
+          {
+            "label": "F",
+            "text": "错误"
+          }
+        ],
+        "answer": [
+          "T"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s50",
+          "page": 2,
+          "number": "7"
+        }
+      ]
+    },
+    {
+      "id": "q652abe4a5672",
+      "category": "scope-note",
+      "reason": "原答“坚持和改善党的全面领导”与常见“坚持和加强党的全面领导”措辞不同；本轮仅提示核对课程教材，不仅凭近似术语静默替换。",
+      "evidence": [],
+      "scoringChanged": false,
+      "before": {
+        "stem": "如何牢牢把握全面深化改革的正确方向?",
+        "options": [],
+        "answer": "(1)必须坚持和改善党的全面领导、坚持和完善中国特色社会主义制度。\n(2)必须坚持以人民为中心,促进社会公平正义、增进人民福祉。\n(3)必须有利于进一步解放思想、进一步解放和发展社会生产力、进一步解放和增强社会活力。",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "after": {
+        "stem": "如何牢牢把握全面深化改革的正确方向?",
+        "options": [],
+        "answer": "(1)必须坚持和改善党的全面领导、坚持和完善中国特色社会主义制度。\n(2)必须坚持以人民为中心,促进社会公平正义、增进人民福祉。\n(3)必须有利于进一步解放思想、进一步解放和发展社会生产力、进一步解放和增强社会活力。",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s46",
+          "page": 4,
+          "number": "2"
+        }
+      ]
+    },
+    {
+      "id": "q91125b4fec61",
+      "category": "scope-note",
+      "reason": "原答“坚持和改善党的全面领导”与常见“坚持和加强党的全面领导”措辞不同；本轮仅提示核对课程教材，不仅凭近似术语静默替换。",
+      "evidence": [],
+      "scoringChanged": false,
+      "before": {
+        "stem": "如何坚持全面深化改革开放的正确方向",
+        "options": [],
+        "answer": "1.必须坚持和改善党的全面领导、坚持和完善中国特色社会主义制度\n2.必须坚持以人民为中心,促进社会公平正义、增进人民福祉\n3.必须有利于进一步解放思想、进一步解放和发展生产力、进一步解放和增强社会活力",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "after": {
+        "stem": "如何坚持全面深化改革开放的正确方向",
+        "options": [],
+        "answer": "1.必须坚持和改善党的全面领导、坚持和完善中国特色社会主义制度\n2.必须坚持以人民为中心,促进社会公平正义、增进人民福祉\n3.必须有利于进一步解放思想、进一步解放和发展生产力、进一步解放和增强社会活力",
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": false
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s23",
+          "page": 3,
+          "number": "提纲19"
+        }
+      ]
+    },
+    {
+      "id": "qe6b1e6766037",
+      "category": "equivalence-note",
+      "reason": "本轮修正错字/移除泄答注后，与题目qe9500e53b6c3的题干、选项及答案一致。为不破坏既有学习记录，两ID暂保留，并标明修订后等价关系；新增整理时可统一复习，勿当不同知识点重复背诵。",
+      "evidence": [],
+      "scoringChanged": false,
+      "before": {
+        "stem": "推进社会治理现代化的目标是建设人人有责、人人尽则、人人享有的社会治理共同体。",
+        "options": [
+          {
+            "label": "T",
+            "text": "正确"
+          },
+          {
+            "label": "F",
+            "text": "错误"
+          }
+        ],
+        "answer": [
+          "T"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "after": {
+        "stem": "推进社会治理现代化的目标是建设人人有责、人人尽责、人人享有的社会治理共同体。",
+        "options": [
+          {
+            "label": "T",
+            "text": "正确"
+          },
+          {
+            "label": "F",
+            "text": "错误"
+          }
+        ],
+        "answer": [
+          "T"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s49",
+          "page": 2,
+          "number": "6"
+        }
+      ]
+    },
+    {
+      "id": "q09a96f458ae2",
+      "category": "equivalence-note",
+      "reason": "本轮修正错字/移除泄答注后，与题目qd2d8389bb9fc的题干、选项及答案一致。为不破坏既有学习记录，两ID暂保留，并标明修订后等价关系；新增整理时可统一复习，勿当不同知识点重复背诵。",
+      "evidence": [],
+      "scoringChanged": false,
+      "before": {
+        "stem": "以下对于国有企业认识的观点,正确的是()。",
+        "options": [
+          {
+            "label": "A",
+            "text": "国有企业是中国特色社会主义的重要物质基础和政治基础"
+          },
+          {
+            "label": "B",
+            "text": "国有企业与民争利(注:此观点错误,但根据选项需保留)"
+          },
+          {
+            "label": "C",
+            "text": "要深化国有企业改革,坚持有利于国有资产保值增值"
+          },
+          {
+            "label": "D",
+            "text": "推动国有资本和国有企业做强做优做大"
+          },
+          {
+            "label": "E",
+            "text": "坚持党对国有企业的领导不动摇"
+          }
+        ],
+        "answer": [
+          "A",
+          "C",
+          "D",
+          "E"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "after": {
+        "stem": "以下对于国有企业认识的观点,正确的是()。",
+        "options": [
+          {
+            "label": "A",
+            "text": "国有企业是中国特色社会主义的重要物质基础和政治基础"
+          },
+          {
+            "label": "B",
+            "text": "国有企业与民争利"
+          },
+          {
+            "label": "C",
+            "text": "要深化国有企业改革,坚持有利于国有资产保值增值"
+          },
+          {
+            "label": "D",
+            "text": "推动国有资本和国有企业做强做优做大"
+          },
+          {
+            "label": "E",
+            "text": "坚持党对国有企业的领导不动摇"
+          }
+        ],
+        "answer": [
+          "A",
+          "C",
+          "D",
+          "E"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s20",
+          "page": 158,
+          "number": "11"
+        }
+      ]
+    },
+    {
+      "id": "q9e4a8bed2f02",
+      "category": "equivalence-note",
+      "reason": "本轮修正错字/移除泄答注后，与题目q7732af54edcc的题干、选项及答案一致。为不破坏既有学习记录，两ID暂保留，并标明修订后等价关系；新增整理时可统一复习，勿当不同知识点重复背诵。",
+      "evidence": [],
+      "scoringChanged": false,
+      "before": {
+        "stem": "培养入才是国家和民族长远发展大计。",
+        "options": [
+          {
+            "label": "T",
+            "text": "正确"
+          },
+          {
+            "label": "F",
+            "text": "错误"
+          }
+        ],
+        "answer": [
+          "T"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "after": {
+        "stem": "培养人才是国家和民族长远发展大计。",
+        "options": [
+          {
+            "label": "T",
+            "text": "正确"
+          },
+          {
+            "label": "F",
+            "text": "错误"
+          }
+        ],
+        "answer": [
+          "T"
+        ],
+        "answerMode": "source",
+        "needsReview": false,
+        "gradable": true
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s42",
+          "page": 2,
+          "number": "5"
+        }
+      ]
+    },
+    {
+      "id": "q81e2725fdac2",
+      "category": "equivalence-note",
+      "reason": "本轮修正错字/移除泄答注后，与题目q1c8ebacb1347的题干、选项及答案一致。为不破坏既有学习记录，两ID暂保留，并标明修订后等价关系；新增整理时可统一复习，勿当不同知识点重复背诵。",
+      "evidence": [],
+      "scoringChanged": false,
+      "before": {
+        "stem": "()是我们一切工作的出发点和落脚点。",
+        "options": [
+          {
+            "label": "A",
+            "text": "构建新发展格局"
+          },
+          {
+            "label": "B",
+            "text": "让老板姓过上好日子"
+          },
+          {
+            "label": "C",
+            "text": "促进高质量发展"
+          },
+          {
+            "label": "D",
+            "text": "问题导向"
+          }
+        ],
+        "answer": [
+          "B"
+        ],
+        "answerMode": "source-color",
+        "needsReview": false,
+        "gradable": true
+      },
+      "after": {
+        "stem": "()是我们一切工作的出发点和落脚点。",
+        "options": [
+          {
+            "label": "A",
+            "text": "构建新发展格局"
+          },
+          {
+            "label": "B",
+            "text": "让老百姓过上好日子"
+          },
+          {
+            "label": "C",
+            "text": "促进高质量发展"
+          },
+          {
+            "label": "D",
+            "text": "问题导向"
+          }
+        ],
+        "answer": [
+          "B"
+        ],
+        "answerMode": "source-color",
+        "needsReview": false,
+        "gradable": true
+      },
+      "sourcePositions": [
+        {
+          "sourceId": "s51",
+          "page": 2,
+          "number": "18"
+        }
+      ]
+    }
+  ],
+  "unchangedOriginalOccurrences": true
+}

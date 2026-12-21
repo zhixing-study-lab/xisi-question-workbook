@@ -50,4 +50,43 @@ check("disabled preference and unverified questions never auto-submit",()=>{
   assert.equal(c.shouldGradeOnSelect({kind:"single",gradable:true},{instantFeedback:false}),false);
   assert.equal(c.shouldGradeOnSelect({kind:"boolean",gradable:false},{instantFeedback:true}),false);
 });
+const revised={id:"changed",scoringRevision:"1.1.0",gradable:true,answer:["D"]};
+let old=c.sanitizeRecord({attempts:4,autoAttempts:4,correct:4,streak:4,mastered:true,
+  bookmark:true,note:"我的旧笔记",history:[{at:100,result:"correct"}]});
+old=c.reconcileRecord(old,revised);
+check("revised key resets mastery and requests review",()=>{
+  assert(old.scoringOutdated&&old.unresolved&&!old.mastered&&old.streak===0);
+  assert.equal(old.scoringRevision,"1.1.0");
+});
+check("revision preserves notes, bookmarks, counts and history",()=>{
+  assert.equal(old.note,"我的旧笔记");assert(old.bookmark);
+  assert.equal(old.attempts,4);assert.equal(old.correct,4);assert.equal(old.history.length,1);
+  assert(old.legacyScoring);
+});
+check("unattempted revised question is not falsely marked wrong",()=>{
+  assert(!c.reconcileRecord(c.emptyRecord(),revised).scoringOutdated);
+});
+check("unchanged question does not lose mastery",()=>{
+  const r=c.reconcileRecord(c.sanitizeRecord({attempts:4,mastered:true,streak:4}),{id:"same"});
+  assert(r.mastered&&!r.unresolved);assert.equal(r.streak,4);
+});
+check("current revision is not reset on every reload",()=>{
+  const r=c.reconcileRecord(c.sanitizeRecord({attempts:5,scoringRevision:"1.1.0",streak:1,unresolved:true}),revised);
+  assert.equal(r.streak,1);assert(!r.scoringOutdated);
+});
+check("new attempt clears stale marker but retains legacy warning",()=>{
+  const r=c.recordAttempt(old,"correct","auto",900);
+  assert(!r.scoringOutdated&&r.legacyScoring&&r.unresolved);assert.equal(r.streak,1);
+});
+check("old backup import applies question revision mapping",()=>{
+  const qmap=new Map([["changed",revised]]);
+  const x=c.importState({schemaVersion:1,records:{changed:{attempts:2,autoAttempts:2,mastered:true,note:"保留"}}},
+    new Set(["changed"]),qmap).state.records.changed;
+  assert(x.scoringOutdated&&x.unresolved&&!x.mastered&&x.legacyScoring);
+  assert.equal(x.note,"保留");
+});
+check("pending question always rejects automatic scoring",()=>{
+  assert.equal(c.grade({...revised,gradable:false},"D"),null);
+  assert.equal(c.shouldGradeOnSelect({...revised,kind:"single",gradable:false},{instantFeedback:true}),false);
+});
 console.log(JSON.stringify({checks,passed:checks},null,2));
