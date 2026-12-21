@@ -1,0 +1,351 @@
+{
+  "organization": "https://github.com/zhixing-study-lab",
+  "repository": "https://github.com/zhixing-study-lab/xisi-question-workbook",
+  "visibility": "public",
+  "site": "https://zhixing-study-lab.github.io/xisi-question-workbook/",
+  "branch": "codex/initial-release",
+  "buildPath": "/",
+  "testedCommit": "8ff56c1522b71455260d10231390209a00256c63",
+  "verifiedAssetSha256": {
+    "index.html": "19f8cecce80dc5d4b0294204a2a8138d59c411854c564ccc863c500b823a37e3",
+    "app.js": "4e6e39a3d0f6f240baf687f951ebf154303c315df0b3d3ac401cce7eb8938933",
+    "core.js": "965bb692b0fe04f29c6656a9f4cba7e5acc6137b021193478e715700165fed9b",
+    "data.js": "97a52b4752f719e59b6a2fbd0ef96350fb877fd62e2982b3c96d3e11c90192db",
+    "styles.css": "74fa1a1eac2977418f738b505c8242f9250ac1ed33c707377204e48c9e64f76e"
+  },
+  "instantFeedback": {
+    "site": "https://zhixing-study-lab.github.io/xisi-question-workbook/",
+    "testedCommit": "8ff56c1522b71455260d10231390209a00256c63",
+    "isolatedBrowser": true,
+    "passed": 16,
+    "checks": [
+      "default enabled, new single choice needs no submit button",
+      "single answer immediately graded, locked and accessible focus retained",
+      "repeated events, keyboard and switches never double count a graded answer",
+      "immediate wrong answer enters review",
+      "boolean choice immediately graded",
+      "number shortcut works and two correct reviews still mark mastered",
+      "disabled mode allows changed selection, reload and explicit submission",
+      "both switch locations share settings, enabling never retroactively submits",
+      "multiple choices still require explicit submit while instant mode enabled",
+      "both questionable objective questions remain manual self-assessment",
+      "backup exports setting, merge retains local setting, replace restores backup",
+      "old backups preserve records and safely default setting to enabled",
+      "clearing learning records keeps setting and preferences-only backup can import",
+      "320px switch, question, feedback and settings do not overflow",
+      "375px switch, question, feedback and settings do not overflow",
+      "zero console and browser errors"
+    ],
+    "errors": []
+  },
+  "sourceLinks": {
+    "site": "https://zhixing-study-lab.github.io/xisi-question-workbook/",
+    "sources": 50,
+    "excludedMetadata": 1,
+    "passed": 50,
+    "checks": [
+      {
+        "id": "s01",
+        "file": "assets/sources/s01.png",
+        "status": 200,
+        "bytes": "173970"
+      },
+      {
+        "id": "s02",
+        "file": "assets/sources/s02.docx",
+        "status": 200,
+        "bytes": "37092"
+      },
+      {
+        "id": "s03",
+        "file": "assets/sources/s03.docx",
+        "status": 200,
+        "bytes": "20028"
+      },
+      {
+        "id": "s04",
+        "file": "assets/sources/s04.docx",
+        "status": 200,
+        "bytes": "20028"
+      },
+      {
+        "id": "s05",
+        "file": "assets/sources/s05.docx",
+        "status": 200,
+        "bytes": "18119"
+      },
+      {
+        "id": "s06",
+        "file": "assets/sources/s06.docx",
+        "status": 200,
+        "bytes": "20132"
+      },
+      {
+        "id": "s07",
+        "file": "assets/sources/s07.docx",
+        "status": 200,
+        "bytes": "56407"
+      },
+      {
+        "id": "s08",
+        "file": "assets/sources/s08.docx",
+        "status": 200,
+        "bytes": "75705"
+      },
+      {
+        "id": "s10",
+        "file": "assets/sources/s10.pdf",
+        "status": 200,
+        "bytes": "152268"
+      },
+      {
+        "id": "s11",
+        "file": "assets/sources/s11.pdf",
+        "status": 200,
+        "bytes": "169028"
+      },
+      {
+        "id": "s12",
+        "file": "assets/sources/s12.pdf",
+        "status": 200,
+        "bytes": "163099"
+      },
+      {
+        "id": "s13",
+        "file": "assets/sources/s13.pdf",
+        "status": 200,
+        "bytes": "169048"
+      },
+      {
+        "id": "s14",
+        "file": "assets/sources/s14.pdf",
+        "status": 200,
+        "bytes": "161774"
+      },
+      {
+        "id": "s15",
+        "file": "assets/sources/s15.pdf",
+        "status": 200,
+        "bytes": "175178"
+      },
+      {
+        "id": "s16",
+        "file": "assets/sources/s16.pdf",
+        "status": 200,
+        "bytes": "153836"
+      },
+      {
+        "id": "s17",
+        "file": "assets/sources/s17.pdf",
+        "status": 200,
+        "bytes": "151683"
+      },
+      {
+        "id": "s18",
+        "file": "assets/sources/s18.pdf",
+        "status": 200,
+        "bytes": "166398"
+      },
+      {
+        "id": "s19",
+        "file": "assets/sources/s19.pdf",
+        "status": 200,
+        "bytes": "162110"
+      },
+      {
+        "id": "s20",
+        "file": "assets/sources/s20.pdf",
+        "status": 200,
+        "bytes": "3204608"
+      },
+      {
+        "id": "s21",
+        "file": "assets/sources/s21.pdf",
+        "status": 200,
+        "bytes": "18388815"
+      },
+      {
+        "id": "s22",
+        "file": "assets/sources/s22.pdf",
+        "status": 200,
+        "bytes": "1435574",
+        "transientRetry": true
+      },
+      {
+        "id": "s23",
+        "file": "assets/sources/s23.pdf",
+        "status": 200,
+        "bytes": "12810506"
+      },
+      {
+        "id": "s24",
+        "file": "assets/sources/s24.pdf",
+        "status": 200,
+        "bytes": "251362"
+      },
+      {
+        "id": "s25",
+        "file": "assets/sources/s25.pdf",
+        "status": 200,
+        "bytes": "282850"
+      },
+      {
+        "id": "s26",
+        "file": "assets/sources/s26.pdf",
+        "status": 200,
+        "bytes": "254006"
+      },
+      {
+        "id": "s27",
+        "file": "assets/sources/s27.pdf",
+        "status": 200,
+        "bytes": "242417"
+      },
+      {
+        "id": "s28",
+        "file": "assets/sources/s28.pdf",
+        "status": 200,
+        "bytes": "245502"
+      },
+      {
+        "id": "s29",
+        "file": "assets/sources/s29.pdf",
+        "status": 200,
+        "bytes": "255768"
+      },
+      {
+        "id": "s30",
+        "file": "assets/sources/s30.pdf",
+        "status": 200,
+        "bytes": "350347"
+      },
+      {
+        "id": "s31",
+        "file": "assets/sources/s31.pdf",
+        "status": 200,
+        "bytes": "261966"
+      },
+      {
+        "id": "s32",
+        "file": "assets/sources/s32.pdf",
+        "status": 200,
+        "bytes": "279130"
+      },
+      {
+        "id": "s33",
+        "file": "assets/sources/s33.pdf",
+        "status": 200,
+        "bytes": "255150"
+      },
+      {
+        "id": "s34",
+        "file": "assets/sources/s34.pdf",
+        "status": 200,
+        "bytes": "236725"
+      },
+      {
+        "id": "s35",
+        "file": "assets/sources/s35.pdf",
+        "status": 200,
+        "bytes": "275410"
+      },
+      {
+        "id": "s36",
+        "file": "assets/sources/s36.pdf",
+        "status": 200,
+        "bytes": "233021"
+      },
+      {
+        "id": "s37",
+        "file": "assets/sources/s37.pdf",
+        "status": 200,
+        "bytes": "244093"
+      },
+      {
+        "id": "s38",
+        "file": "assets/sources/s38.pdf",
+        "status": 200,
+        "bytes": "446359"
+      },
+      {
+        "id": "s39",
+        "file": "assets/sources/s39.pdf",
+        "status": 200,
+        "bytes": "184385"
+      },
+      {
+        "id": "s40",
+        "file": "assets/sources/s40.pdf",
+        "status": 200,
+        "bytes": "729150"
+      },
+      {
+        "id": "s41",
+        "file": "assets/sources/s41.pdf",
+        "status": 200,
+        "bytes": "195530"
+      },
+      {
+        "id": "s42",
+        "file": "assets/sources/s42.pdf",
+        "status": 200,
+        "bytes": "152487"
+      },
+      {
+        "id": "s43",
+        "file": "assets/sources/s43.pdf",
+        "status": 200,
+        "bytes": "158229"
+      },
+      {
+        "id": "s44",
+        "file": "assets/sources/s44.pdf",
+        "status": 200,
+        "bytes": "243484"
+      },
+      {
+        "id": "s45",
+        "file": "assets/sources/s45.pdf",
+        "status": 200,
+        "bytes": "202008"
+      },
+      {
+        "id": "s46",
+        "file": "assets/sources/s46.pdf",
+        "status": 200,
+        "bytes": "185925"
+      },
+      {
+        "id": "s47",
+        "file": "assets/sources/s47.pdf",
+        "status": 200,
+        "bytes": "185051"
+      },
+      {
+        "id": "s48",
+        "file": "assets/sources/s48.pdf",
+        "status": 200,
+        "bytes": "194008"
+      },
+      {
+        "id": "s49",
+        "file": "assets/sources/s49.pdf",
+        "status": 200,
+        "bytes": "195142"
+      },
+      {
+        "id": "s50",
+        "file": "assets/sources/s50.pdf",
+        "status": 200,
+        "bytes": "182302"
+      },
+      {
+        "id": "s51",
+        "file": "assets/sources/s51.pdf",
+        "status": 200,
+        "bytes": "170428"
+      }
+    ]
+  },
+  "note": "Online interaction tests used an isolated temporary browser. No personal learning records or authentication credentials are included."
+}
