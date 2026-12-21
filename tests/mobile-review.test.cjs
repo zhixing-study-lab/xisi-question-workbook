@@ -128,9 +128,13 @@ async function fontReport(p,ctx,width){
         await shot(p,"review-mobile-text200");
         await go(p,"home");await go(p,"practice");
       }
-      await jump(p,4);await p.locator('[data-action="reveal"]').click();
-      await overflow(p,width+" pending question");
-      await p.locator('[data-action="self-wrong"]').click();await go(p,"review");
+      await jump(p,4);await p.locator('[data-choice="'+queue[4].id+'"]').first().check();
+      await p.locator('[data-action="submit"]').click();
+      assert(await p.locator(".answer-box.wrong .provisional-warning").isVisible());
+      assert.equal(await p.locator(".provisional-warning").evaluate(el=>getComputedStyle(el).fontSize),"16px");
+      await overflow(p,width+" provisional warning and reason");
+      if(width===320||width===390)await shot(p,"provisional-mobile-"+width);
+      await go(p,"review");
       assert(await p.locator(".question-row").count()>0);await overflow(p,width+" populated review");
       await p.locator("#menu-button").click();assert.equal(await p.locator("#menu-button").getAttribute("aria-expanded"),"true");
       await p.waitForFunction(()=>document.querySelector(".sidebar").getBoundingClientRect().x>=-1);
@@ -181,6 +185,7 @@ async function fontReport(p,ctx,width){
               if(await p.locator('[data-action="submit"]').count())await p.locator('[data-action="submit"]').click();
             }else await p.locator('[data-action="reveal"]').click();
             await p.locator(".answer-box").waitFor();await overflow(p,"WebKit "+width+" question "+i);
+            if(queue[i].provisionalScoring)assert(await p.locator(".provisional-warning").isVisible());
           }
           await p.locator("#menu-button").click();
           await p.waitForFunction(()=>document.querySelector(".sidebar").getBoundingClientRect().x>=-1);

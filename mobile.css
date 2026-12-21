@@ -93,3 +93,19 @@ body {
 .review-details ul { padding-left: 1.4em; margin: 8px 0; }
 .review-details a, .audit-notice a, .mono { overflow-wrap: anywhere; }
 .audit-notice p { margin: 8px 0 0; }
+
+/* Persistent, non-blocking feedback: show on both correct and wrong attempts. */
+.provisional-warning {
+  margin: 14px 0;
+  padding: 14px 16px;
+  border: 1px solid #c9a36a;
+  border-left: 4px solid #9a6225;
+  border-radius: 8px;
+  background: #fff7e9;
+  color: #634019;
+  font-size: 16px;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+.provisional-warning strong { display: block; }
+.provisional-warning p { margin: 6px 0 0; }

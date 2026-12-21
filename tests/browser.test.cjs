@@ -149,12 +149,14 @@ async function noOverflow(p,label) {
     }
     for(const q of bank.questions.filter(q=>q.needsReview)) {
       await start(p,q.id);
-      assert.equal(await p.locator('[data-action="submit"]').count(),0);
-      assert.match(await p.locator(".question-card").innerText(),/不自动判分/);
-      await p.locator('[data-action="reveal"]').click();
-      assert(await p.locator('[data-action="self-correct"]').isVisible());
+      assert.match(await p.locator(".question-card").innerText(),/暂按原资料答案判分/);
+      await answer(p,q.answer);
+      assert(await p.locator(".answer-box.correct").isVisible());
+      assert.match(await p.locator(".provisional-warning").innerText(),/不代表答案已核实/);
+      assert.equal(await p.locator('[data-action="self-correct"]').count(),0);
+      assert.equal((await record(p,q.id)).autoAttempts,1);
     }
-    pass("both questionable keys excluded from auto scoring");
+    pass("all 13 questionable keys provisionally source-graded with visible uncertainty");
 
     await go(p,"matches");
     await p.locator('[data-match="bank"]').selectOption("priority");

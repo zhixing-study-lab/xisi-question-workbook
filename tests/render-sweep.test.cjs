@@ -29,7 +29,10 @@ const bank = require("./test-env.cjs").bank;
         const answer=document.querySelector(".answer-text");
         if(!answer||!answer.textContent.trim())throw Error("参考答案缺失："+q.id);
         if(document.querySelectorAll(".choice").length!==q.options.length)throw Error("选项缺失："+q.id);
-        if(q.needsReview&&document.querySelector('[data-action="submit"]'))throw Error("疑点自动判分："+q.id);
+        if(q.provisionalScoring){
+          if(!q.needsReview||!q.gradable||!document.querySelector(".provisional-warning"))throw Error("存疑题未标记原答暂判："+q.id);
+          if(document.querySelector('[data-action="self-correct"]'))throw Error("存疑题误用自评："+q.id);
+        }else if(q.needsReview&&q.gradable)throw Error("未说明存疑评分口径："+q.id);
         count++;
         document.querySelector('[data-action="next"]').click();
       }

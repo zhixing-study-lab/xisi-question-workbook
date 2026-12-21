@@ -31,10 +31,14 @@ const pass=n=>{checks.push(n);console.log("PASS",n);};
   assert.equal(r.legacyScoring,true);assert.equal(r.unresolved,true);assert.equal(r.mastered,false);
   assert.equal(r.history.length,2);pass("records, notes, bookmark, and old history preserved; revised question relearned");
   await p.locator('[data-action="next"]').click();assert.equal(await p.locator(".answer-box").count(),0);
-  assert.equal(await p.locator('[data-action="submit"]').count(),0);
-  await p.locator('[value="D"]').check();assert.equal(await p.locator(".answer-box").count(),0);
-  await p.locator('[data-action="reveal"]').click();assert(await p.locator('[data-action="self-wrong"]').count());
-  pass("newly ungraded question cannot inherit old automatic result");
+  assert.equal(await p.locator('[value="D"]').isChecked(),true);
+  await p.locator('[data-action="submit"]').click();
+  assert(await p.locator(".answer-box.correct").isVisible());
+  assert.match(await p.locator(".provisional-warning").innerText(),/不代表答案已核实/);
+  state=await p.evaluate(k=>JSON.parse(localStorage.getItem(k)),KEY);
+  assert.equal(state.records[pending].scoringRevision,"1.1.1");
+  assert.equal(state.records[pending].autoAttempts,4);
+  pass("old result invalidated; retained original selection submitted under temporary source scoring with warning");
   await p.locator('[data-action="next"]').click();assert(await p.locator(".answer-box.correct").count());
   pass("unchanged questions keep old submitted state");
   await p.reload();await p.locator("#question-stem").waitFor();await p.locator('[data-action="previous"]').click();await p.locator('[data-action="previous"]').click();
@@ -55,7 +59,7 @@ const pass=n=>{checks.push(n);console.log("PASS",n);};
    const q=bank.questions.find(q=>q.id===id);assert(q.gradable&&q.scoringRevision&&q.answerMode==="reviewed");
   }
   assert.equal(bank.questions.filter(q=>q.needsReview).length,13);
-  assert(bank.questions.filter(q=>q.needsReview).every(q=>!q.gradable));
+  assert(bank.questions.filter(q=>q.needsReview).every(q=>q.gradable&&q.provisionalScoring&&q.scoringRevision==="1.1.1"));
   pass("four corrected keys and all 13 ambiguous questions have consistent scoring metadata");
   fs.writeFileSync(WORK+"/review-migration-results.json",JSON.stringify({checks,passed:checks.length},null,2));
  }finally{await browser.close();}

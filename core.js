@@ -2,7 +2,7 @@
 (() => {
   const VERSION = 1;
   function emptyState() {
-    return {schemaVersion:VERSION,bankVersion:"1.1.0",records:{},session:null,
+    return {schemaVersion:VERSION,bankVersion:"1.1.1",records:{},session:null,
       preferences:{instantFeedback:true},updatedAt:0};
   }
   function sanitizePreferences(input) {

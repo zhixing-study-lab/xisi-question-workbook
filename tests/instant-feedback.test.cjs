@@ -106,13 +106,17 @@ async function upload(p,obj,mode){
     pass("multiple choices still require explicit submit while instant mode enabled");
     for(const q of bank.questions.filter(q=>q.needsReview)){
       await start(p,q);
-      if(q.options.length)await choose(p,q.options[0].label);
-      assert.equal(await p.locator(".answer-box").count(),0);
-      assert.equal(await record(p,q),undefined);
-      await p.locator('[data-action="reveal"]').click();
-      assert(await p.locator('[data-action="self-correct"]').isVisible());
+      for(const label of q.answer)await choose(p,label);
+      if(q.kind==="multiple"){
+        assert.equal(await p.locator(".answer-box").count(),0);
+        assert.equal(await record(p,q),undefined);
+        await p.locator('[data-action="submit"]').click();
+      }
+      assert(await p.locator(".answer-box.correct").isVisible());
+      assert.match(await p.locator(".provisional-warning").innerText(),/不代表答案已核实/);
+      assert.equal((await record(p,q)).autoAttempts,1);
     }
-    pass("all "+bank.questions.filter(q=>q.needsReview).length+" questionable objective questions remain manual self-assessment");
+    pass("all 13 questionable questions retain source keys; singles/boolean instant, multiples submit with warning");
     await go(p,"settings");await set(p,false);
     const dp=p.waitForEvent("download");await p.locator('[data-action="export"]').click();
     const download=await dp;

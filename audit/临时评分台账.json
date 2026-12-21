@@ -1,0 +1,3190 @@
+{
+  "version": "1.1.1",
+  "date": "2026-12-21",
+  "basis": "资料提供者要求暂按原答案判分，并在提交后提示疑点。此要求不是答案正确性确认。",
+  "previousReview": "答案复核台账.json",
+  "entries": [
+    {
+      "id": "q3b88a1d74e7c",
+      "sourceAnswer": [
+        "A"
+      ],
+      "before": {
+        "sourceId": "s42",
+        "chapter": "c07",
+        "originalChapter": "第七章社会主义现代化建设的教育、科技、人才战略 练习题",
+        "kind": "single",
+        "number": "4",
+        "stem": "科教兴国是我国的()。",
+        "options": [
+          {
+            "label": "A",
+            "text": "基本国策"
+          },
+          {
+            "label": "B",
+            "text": "基本政策"
+          },
+          {
+            "label": "C",
+            "text": "基本路线"
+          },
+          {
+            "label": "D",
+            "text": "基本战略"
+          }
+        ],
+        "answer": [
+          "A"
+        ],
+        "explanation": "科教兴国是我国长期坚持的基本国策,体现教育科技的战略地位。\n知识点:\n深入实施科教兴国战略、人才强国战略、创新驱动发展战略AI讲解",
+        "answerMode": "source",
+        "answerRef": {
+          "sourceId": "s42",
+          "page": 1
+        },
+        "page": 1,
+        "endPage": 1,
+        "priority": true,
+        "notes": [
+          "原资料标A“基本国策”，与常见“科教兴国战略”表述存在措辞差异；保留原答案，列入待核对，不自动判分。"
+        ],
+        "originHint": null,
+        "id": "q3b88a1d74e7c",
+        "occurrences": [
+          {
+            "sourceId": "s42",
+            "chapter": "c07",
+            "originalChapter": "第七章社会主义现代化建设的教育、科技、人才战略 练习题",
+            "kind": "single",
+            "number": "4",
+            "stem": "科教兴国是我国的()。",
+            "options": [
+              {
+                "label": "A",
+                "text": "基本国策"
+              },
+              {
+                "label": "B",
+                "text": "基本政策"
+              },
+              {
+                "label": "C",
+                "text": "基本路线"
+              },
+              {
+                "label": "D",
+                "text": "基本战略"
+              }
+            ],
+            "answer": [
+              "A"
+            ],
+            "explanation": "",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s42",
+              "page": 1
+            },
+            "page": 1,
+            "endPage": 1,
+            "priority": true,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "第七章社会主义现代化建设的教育、科技、人才战略 练习题"
+          },
+          {
+            "sourceId": "s20",
+            "chapter": "c07",
+            "originalChapter": "深入实施科教兴国战略、人才强国战略、创新驱动发展战略",
+            "kind": "single",
+            "number": "1",
+            "stem": "科教兴国是我国的()。",
+            "options": [
+              {
+                "label": "A",
+                "text": "基本国策"
+              },
+              {
+                "label": "B",
+                "text": "基本政策"
+              },
+              {
+                "label": "C",
+                "text": "基本路线"
+              },
+              {
+                "label": "D",
+                "text": "基本战略"
+              }
+            ],
+            "answer": [
+              "A"
+            ],
+            "explanation": "科教兴国是我国长期坚持的基本国策,体现教育科技的战略地位。\n知识点:\n 深入实施科教兴国战略、人才强国战略、创新驱动发展战略\nAI讲解",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s20",
+              "page": 170
+            },
+            "page": 170,
+            "endPage": 170,
+            "priority": false,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "深入实施科教兴国战略、人才强国战略、创新驱动发展战略"
+          },
+          {
+            "sourceId": "s26",
+            "chapter": "c07",
+            "originalChapter": "习思第七章题库",
+            "kind": "single",
+            "number": "4",
+            "stem": "科教兴国是我国的()。",
+            "options": [
+              {
+                "label": "A",
+                "text": "基本国策"
+              },
+              {
+                "label": "B",
+                "text": "基本政策"
+              },
+              {
+                "label": "C",
+                "text": "基本路线"
+              },
+              {
+                "label": "D",
+                "text": "基本战略"
+              }
+            ],
+            "answer": [
+              "A"
+            ],
+            "explanation": "无",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s26",
+              "page": 1
+            },
+            "page": 1,
+            "endPage": 1,
+            "priority": false,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "习思第七章题库"
+          },
+          {
+            "sourceId": "s31",
+            "chapter": "c08",
+            "originalChapter": "习思第八章题库",
+            "kind": "single",
+            "number": "14",
+            "stem": "科教兴国是我国的()。",
+            "options": [
+              {
+                "label": "A",
+                "text": "基本国策"
+              },
+              {
+                "label": "B",
+                "text": "基本政策"
+              },
+              {
+                "label": "C",
+                "text": "基本路线"
+              },
+              {
+                "label": "D",
+                "text": "基本战略"
+              }
+            ],
+            "answer": [
+              "A"
+            ],
+            "explanation": "深入实施科教兴国战略、人才强国战略、创新驱动发展战略",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s31",
+              "page": 3
+            },
+            "page": 3,
+            "endPage": 3,
+            "priority": false,
+            "notes": [],
+            "originHint": "(学习通8.1)",
+            "sourceChapter": "习思第八章题库"
+          }
+        ],
+        "chapters": [
+          "c07"
+        ],
+        "conflict": false,
+        "needsReview": true,
+        "gradable": false,
+        "status": "review",
+        "related": [],
+        "matchStatus": "exact",
+        "reviewAudit": [
+          {
+            "date": "2026-12-21",
+            "category": "needs-confirmation",
+            "reason": "原有疑点保留：原标A“基本国策”，与通常使用的“科教兴国战略”及D“基本战略”之间存在命题措辞问题，未取得课程勘误前不强判。",
+            "evidence": []
+          }
+        ]
+      },
+      "after": {
+        "sourceId": "s42",
+        "chapter": "c07",
+        "originalChapter": "第七章社会主义现代化建设的教育、科技、人才战略 练习题",
+        "kind": "single",
+        "number": "4",
+        "stem": "科教兴国是我国的()。",
+        "options": [
+          {
+            "label": "A",
+            "text": "基本国策"
+          },
+          {
+            "label": "B",
+            "text": "基本政策"
+          },
+          {
+            "label": "C",
+            "text": "基本路线"
+          },
+          {
+            "label": "D",
+            "text": "基本战略"
+          }
+        ],
+        "answer": [
+          "A"
+        ],
+        "explanation": "科教兴国是我国长期坚持的基本国策,体现教育科技的战略地位。\n知识点:\n深入实施科教兴国战略、人才强国战略、创新驱动发展战略AI讲解",
+        "answerMode": "source",
+        "answerRef": {
+          "sourceId": "s42",
+          "page": 1
+        },
+        "page": 1,
+        "endPage": 1,
+        "priority": true,
+        "notes": [
+          "原资料标A“基本国策”，与常见“科教兴国战略”表述存在措辞差异；保留原答案，仍列入待核对；当前仅按原资料答案暂时判分，不代表答案已确认。"
+        ],
+        "originHint": null,
+        "id": "q3b88a1d74e7c",
+        "occurrences": [
+          {
+            "sourceId": "s42",
+            "chapter": "c07",
+            "originalChapter": "第七章社会主义现代化建设的教育、科技、人才战略 练习题",
+            "kind": "single",
+            "number": "4",
+            "stem": "科教兴国是我国的()。",
+            "options": [
+              {
+                "label": "A",
+                "text": "基本国策"
+              },
+              {
+                "label": "B",
+                "text": "基本政策"
+              },
+              {
+                "label": "C",
+                "text": "基本路线"
+              },
+              {
+                "label": "D",
+                "text": "基本战略"
+              }
+            ],
+            "answer": [
+              "A"
+            ],
+            "explanation": "",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s42",
+              "page": 1
+            },
+            "page": 1,
+            "endPage": 1,
+            "priority": true,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "第七章社会主义现代化建设的教育、科技、人才战略 练习题"
+          },
+          {
+            "sourceId": "s20",
+            "chapter": "c07",
+            "originalChapter": "深入实施科教兴国战略、人才强国战略、创新驱动发展战略",
+            "kind": "single",
+            "number": "1",
+            "stem": "科教兴国是我国的()。",
+            "options": [
+              {
+                "label": "A",
+                "text": "基本国策"
+              },
+              {
+                "label": "B",
+                "text": "基本政策"
+              },
+              {
+                "label": "C",
+                "text": "基本路线"
+              },
+              {
+                "label": "D",
+                "text": "基本战略"
+              }
+            ],
+            "answer": [
+              "A"
+            ],
+            "explanation": "科教兴国是我国长期坚持的基本国策,体现教育科技的战略地位。\n知识点:\n 深入实施科教兴国战略、人才强国战略、创新驱动发展战略\nAI讲解",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s20",
+              "page": 170
+            },
+            "page": 170,
+            "endPage": 170,
+            "priority": false,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "深入实施科教兴国战略、人才强国战略、创新驱动发展战略"
+          },
+          {
+            "sourceId": "s26",
+            "chapter": "c07",
+            "originalChapter": "习思第七章题库",
+            "kind": "single",
+            "number": "4",
+            "stem": "科教兴国是我国的()。",
+            "options": [
+              {
+                "label": "A",
+                "text": "基本国策"
+              },
+              {
+                "label": "B",
+                "text": "基本政策"
+              },
+              {
+                "label": "C",
+                "text": "基本路线"
+              },
+              {
+                "label": "D",
+                "text": "基本战略"
+              }
+            ],
+            "answer": [
+              "A"
+            ],
+            "explanation": "无",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s26",
+              "page": 1
+            },
+            "page": 1,
+            "endPage": 1,
+            "priority": false,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "习思第七章题库"
+          },
+          {
+            "sourceId": "s31",
+            "chapter": "c08",
+            "originalChapter": "习思第八章题库",
+            "kind": "single",
+            "number": "14",
+            "stem": "科教兴国是我国的()。",
+            "options": [
+              {
+                "label": "A",
+                "text": "基本国策"
+              },
+              {
+                "label": "B",
+                "text": "基本政策"
+              },
+              {
+                "label": "C",
+                "text": "基本路线"
+              },
+              {
+                "label": "D",
+                "text": "基本战略"
+              }
+            ],
+            "answer": [
+              "A"
+            ],
+            "explanation": "深入实施科教兴国战略、人才强国战略、创新驱动发展战略",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s31",
+              "page": 3
+            },
+            "page": 3,
+            "endPage": 3,
+            "priority": false,
+            "notes": [],
+            "originHint": "(学习通8.1)",
+            "sourceChapter": "习思第八章题库"
+          }
+        ],
+        "chapters": [
+          "c07"
+        ],
+        "conflict": false,
+        "needsReview": true,
+        "gradable": true,
+        "status": "review",
+        "related": [],
+        "matchStatus": "exact",
+        "reviewAudit": [
+          {
+            "date": "2026-12-21",
+            "category": "needs-confirmation",
+            "reason": "原有疑点保留：原标A“基本国策”，与通常使用的“科教兴国战略”及D“基本战略”之间存在命题措辞问题，仍待课程勘误确认。",
+            "evidence": []
+          }
+        ],
+        "provisionalScoring": true,
+        "scoringRevision": "1.1.1"
+      }
+    },
+    {
+      "id": "q1be018adce19",
+      "sourceAnswer": [
+        "C"
+      ],
+      "before": {
+        "sourceId": "s51",
+        "chapter": "c04",
+        "originalChapter": "第四章坚持以人民为中心",
+        "kind": "single",
+        "number": "1",
+        "stem": "()是立党为公、执政为民的本质要求。",
+        "options": [
+          {
+            "label": "A",
+            "text": "贯彻新发展理念"
+          },
+          {
+            "label": "B",
+            "text": "实现高质量发展"
+          },
+          {
+            "label": "C",
+            "text": "增进民生福祉"
+          },
+          {
+            "label": "D",
+            "text": "政治立场"
+          }
+        ],
+        "answer": [
+          "C"
+        ],
+        "explanation": "",
+        "answerMode": "source-color",
+        "answerRef": {
+          "sourceId": "s51",
+          "page": 1
+        },
+        "page": 1,
+        "endPage": 1,
+        "priority": true,
+        "notes": [
+          "本题原PDF红色标注C“增进民生福祉”。其他资料相近表述使用“为民造福”，本题不据此替换原选项；列入待核对，不自动判分。"
+        ],
+        "originHint": null,
+        "id": "q1be018adce19",
+        "occurrences": [
+          {
+            "sourceId": "s51",
+            "chapter": "c04",
+            "originalChapter": "第四章坚持以人民为中心",
+            "kind": "single",
+            "number": "1",
+            "stem": "()是立党为公、执政为民的本质要求。",
+            "options": [
+              {
+                "label": "A",
+                "text": "贯彻新发展理念"
+              },
+              {
+                "label": "B",
+                "text": "实现高质量发展"
+              },
+              {
+                "label": "C",
+                "text": "增进民生福祉"
+              },
+              {
+                "label": "D",
+                "text": "政治立场"
+              }
+            ],
+            "answer": [
+              "C"
+            ],
+            "explanation": "",
+            "answerMode": "source-color",
+            "answerRef": {
+              "sourceId": "s51",
+              "page": 1
+            },
+            "page": 1,
+            "endPage": 1,
+            "priority": true,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "第四章坚持以人民为中心"
+          }
+        ],
+        "chapters": [
+          "c04"
+        ],
+        "conflict": false,
+        "needsReview": true,
+        "gradable": false,
+        "status": "review",
+        "related": [
+          {
+            "id": "q027b881044a2",
+            "score": 1.0,
+            "type": "same-stem"
+          },
+          {
+            "id": "q6fd45b1d6f49",
+            "score": 1.0,
+            "type": "same-stem"
+          },
+          {
+            "id": "qf6237fd41ae2",
+            "score": 0.933,
+            "type": "similar"
+          },
+          {
+            "id": "q095ff91cfec2",
+            "score": 0.875,
+            "type": "similar"
+          }
+        ],
+        "matchStatus": "related",
+        "reviewAudit": [
+          {
+            "date": "2026-12-21",
+            "category": "needs-confirmation",
+            "reason": "原有疑点保留：原PDF标C“增进民生福祉”，同包s38第8页亦用此表述；二十大报告表述为“为民造福是立党为公、执政为民的本质要求”。二者不能仅因措辞不同就断言原C错误，等待课程口径。",
+            "evidence": [
+              {
+                "title": "党的二十大报告全文",
+                "url": "https://www.gov.cn/xinwen/2022-10/25/content_5721685.htm"
+              }
+            ]
+          }
+        ]
+      },
+      "after": {
+        "sourceId": "s51",
+        "chapter": "c04",
+        "originalChapter": "第四章坚持以人民为中心",
+        "kind": "single",
+        "number": "1",
+        "stem": "()是立党为公、执政为民的本质要求。",
+        "options": [
+          {
+            "label": "A",
+            "text": "贯彻新发展理念"
+          },
+          {
+            "label": "B",
+            "text": "实现高质量发展"
+          },
+          {
+            "label": "C",
+            "text": "增进民生福祉"
+          },
+          {
+            "label": "D",
+            "text": "政治立场"
+          }
+        ],
+        "answer": [
+          "C"
+        ],
+        "explanation": "",
+        "answerMode": "source-color",
+        "answerRef": {
+          "sourceId": "s51",
+          "page": 1
+        },
+        "page": 1,
+        "endPage": 1,
+        "priority": true,
+        "notes": [
+          "本题原PDF红色标注C“增进民生福祉”。其他资料相近表述使用“为民造福”，本题不据此替换原选项；仍列入待核对；当前仅按原资料答案暂时判分，不代表答案已确认。"
+        ],
+        "originHint": null,
+        "id": "q1be018adce19",
+        "occurrences": [
+          {
+            "sourceId": "s51",
+            "chapter": "c04",
+            "originalChapter": "第四章坚持以人民为中心",
+            "kind": "single",
+            "number": "1",
+            "stem": "()是立党为公、执政为民的本质要求。",
+            "options": [
+              {
+                "label": "A",
+                "text": "贯彻新发展理念"
+              },
+              {
+                "label": "B",
+                "text": "实现高质量发展"
+              },
+              {
+                "label": "C",
+                "text": "增进民生福祉"
+              },
+              {
+                "label": "D",
+                "text": "政治立场"
+              }
+            ],
+            "answer": [
+              "C"
+            ],
+            "explanation": "",
+            "answerMode": "source-color",
+            "answerRef": {
+              "sourceId": "s51",
+              "page": 1
+            },
+            "page": 1,
+            "endPage": 1,
+            "priority": true,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "第四章坚持以人民为中心"
+          }
+        ],
+        "chapters": [
+          "c04"
+        ],
+        "conflict": false,
+        "needsReview": true,
+        "gradable": true,
+        "status": "review",
+        "related": [
+          {
+            "id": "q027b881044a2",
+            "score": 1.0,
+            "type": "same-stem"
+          },
+          {
+            "id": "q6fd45b1d6f49",
+            "score": 1.0,
+            "type": "same-stem"
+          },
+          {
+            "id": "qf6237fd41ae2",
+            "score": 0.933,
+            "type": "similar"
+          },
+          {
+            "id": "q095ff91cfec2",
+            "score": 0.875,
+            "type": "similar"
+          }
+        ],
+        "matchStatus": "related",
+        "reviewAudit": [
+          {
+            "date": "2026-12-21",
+            "category": "needs-confirmation",
+            "reason": "原有疑点保留：原PDF标C“增进民生福祉”，同包s38第8页亦用此表述；二十大报告表述为“为民造福是立党为公、执政为民的本质要求”。二者不能仅因措辞不同就断言原C错误，等待课程口径。",
+            "evidence": [
+              {
+                "title": "党的二十大报告全文",
+                "url": "https://www.gov.cn/xinwen/2022-10/25/content_5721685.htm"
+              }
+            ]
+          }
+        ],
+        "provisionalScoring": true,
+        "scoringRevision": "1.1.1"
+      }
+    },
+    {
+      "id": "q5f3b3c281423",
+      "sourceAnswer": [
+        "A"
+      ],
+      "before": {
+        "sourceId": "s22",
+        "chapter": "c03",
+        "originalChapter": "第三章 坚持党的全面领导",
+        "kind": "single",
+        "number": "5",
+        "stem": "()是马克思主义政党第一位的能力",
+        "options": [
+          {
+            "label": "A",
+            "text": "政治领导力"
+          },
+          {
+            "label": "B",
+            "text": "思想引领力"
+          },
+          {
+            "label": "C",
+            "text": "群众组织力"
+          },
+          {
+            "label": "D",
+            "text": "社会号召力"
+          }
+        ],
+        "answer": [
+          "A"
+        ],
+        "explanation": "",
+        "answerMode": "source",
+        "answerRef": {
+          "sourceId": "s22",
+          "page": 9
+        },
+        "page": 9,
+        "endPage": 9,
+        "priority": false,
+        "notes": [],
+        "originHint": null,
+        "id": "q5f3b3c281423",
+        "occurrences": [
+          {
+            "sourceId": "s22",
+            "chapter": "c03",
+            "originalChapter": "第三章 坚持党的全面领导",
+            "kind": "single",
+            "number": "5",
+            "stem": "()是马克思主义政党第一位的能力",
+            "options": [
+              {
+                "label": "A",
+                "text": "政治领导力"
+              },
+              {
+                "label": "B",
+                "text": "思想引领力"
+              },
+              {
+                "label": "C",
+                "text": "群众组织力"
+              },
+              {
+                "label": "D",
+                "text": "社会号召力"
+              }
+            ],
+            "answer": [
+              "A"
+            ],
+            "explanation": "",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s22",
+              "page": 9
+            },
+            "page": 9,
+            "endPage": 9,
+            "priority": false,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "第三章 坚持党的全面领导"
+          }
+        ],
+        "chapters": [
+          "c03"
+        ],
+        "conflict": false,
+        "needsReview": true,
+        "gradable": false,
+        "status": "review",
+        "related": [],
+        "matchStatus": "unique",
+        "reviewAudit": [
+          {
+            "date": "2026-12-21",
+            "category": "needs-confirmation",
+            "reason": "“马克思主义政党第一位的能力”通常指政治能力；原选项没有该项，A“政治领导力”不能直接等同。保留原A，等待课程确认。",
+            "evidence": []
+          }
+        ],
+        "scoringRevision": "1.1.0"
+      },
+      "after": {
+        "sourceId": "s22",
+        "chapter": "c03",
+        "originalChapter": "第三章 坚持党的全面领导",
+        "kind": "single",
+        "number": "5",
+        "stem": "()是马克思主义政党第一位的能力",
+        "options": [
+          {
+            "label": "A",
+            "text": "政治领导力"
+          },
+          {
+            "label": "B",
+            "text": "思想引领力"
+          },
+          {
+            "label": "C",
+            "text": "群众组织力"
+          },
+          {
+            "label": "D",
+            "text": "社会号召力"
+          }
+        ],
+        "answer": [
+          "A"
+        ],
+        "explanation": "",
+        "answerMode": "source",
+        "answerRef": {
+          "sourceId": "s22",
+          "page": 9
+        },
+        "page": 9,
+        "endPage": 9,
+        "priority": false,
+        "notes": [],
+        "originHint": null,
+        "id": "q5f3b3c281423",
+        "occurrences": [
+          {
+            "sourceId": "s22",
+            "chapter": "c03",
+            "originalChapter": "第三章 坚持党的全面领导",
+            "kind": "single",
+            "number": "5",
+            "stem": "()是马克思主义政党第一位的能力",
+            "options": [
+              {
+                "label": "A",
+                "text": "政治领导力"
+              },
+              {
+                "label": "B",
+                "text": "思想引领力"
+              },
+              {
+                "label": "C",
+                "text": "群众组织力"
+              },
+              {
+                "label": "D",
+                "text": "社会号召力"
+              }
+            ],
+            "answer": [
+              "A"
+            ],
+            "explanation": "",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s22",
+              "page": 9
+            },
+            "page": 9,
+            "endPage": 9,
+            "priority": false,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "第三章 坚持党的全面领导"
+          }
+        ],
+        "chapters": [
+          "c03"
+        ],
+        "conflict": false,
+        "needsReview": true,
+        "gradable": true,
+        "status": "review",
+        "related": [],
+        "matchStatus": "unique",
+        "reviewAudit": [
+          {
+            "date": "2026-12-21",
+            "category": "needs-confirmation",
+            "reason": "“马克思主义政党第一位的能力”通常指政治能力；原选项没有该项，A“政治领导力”不能直接等同。保留原A，等待课程确认。",
+            "evidence": []
+          }
+        ],
+        "scoringRevision": "1.1.1",
+        "provisionalScoring": true
+      }
+    },
+    {
+      "id": "q1bcff362dca7",
+      "sourceAnswer": [
+        "D"
+      ],
+      "before": {
+        "sourceId": "s22",
+        "chapter": "c06",
+        "originalChapter": "第六章 推动高质量发展",
+        "kind": "single",
+        "number": "6",
+        "stem": "(),是开启改革开放事业的思想前提,也是新时代全面深化改革开放的思想前提",
+        "options": [
+          {
+            "label": "A",
+            "text": "创新、合作、绿色、发展、共赢"
+          },
+          {
+            "label": "B",
+            "text": "创新、合作、绿色、发展、共享"
+          },
+          {
+            "label": "C",
+            "text": "创新、协调、合作、开放、共赢"
+          },
+          {
+            "label": "D",
+            "text": "创新、协调、绿色、开放、共享"
+          }
+        ],
+        "answer": [
+          "D"
+        ],
+        "explanation": "",
+        "answerMode": "source",
+        "answerRef": {
+          "sourceId": "s22",
+          "page": 17
+        },
+        "page": 17,
+        "endPage": 17,
+        "priority": false,
+        "notes": [],
+        "originHint": null,
+        "id": "q1bcff362dca7",
+        "occurrences": [
+          {
+            "sourceId": "s22",
+            "chapter": "c06",
+            "originalChapter": "第六章 推动高质量发展",
+            "kind": "single",
+            "number": "6",
+            "stem": "(),是开启改革开放事业的思想前提,也是新时代全面深化改革开放的思想前提",
+            "options": [
+              {
+                "label": "A",
+                "text": "创新、合作、绿色、发展、共赢"
+              },
+              {
+                "label": "B",
+                "text": "创新、合作、绿色、发展、共享"
+              },
+              {
+                "label": "C",
+                "text": "创新、协调、合作、开放、共赢"
+              },
+              {
+                "label": "D",
+                "text": "创新、协调、绿色、开放、共享"
+              }
+            ],
+            "answer": [
+              "D"
+            ],
+            "explanation": "",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s22",
+              "page": 17
+            },
+            "page": 17,
+            "endPage": 17,
+            "priority": false,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "第六章 推动高质量发展"
+          }
+        ],
+        "chapters": [
+          "c06"
+        ],
+        "conflict": false,
+        "needsReview": true,
+        "gradable": false,
+        "status": "review",
+        "related": [
+          {
+            "id": "qa41c6870eea6",
+            "score": 1.0,
+            "type": "same-stem"
+          },
+          {
+            "id": "q52e0901ee2f5",
+            "score": 0.694,
+            "type": "similar"
+          }
+        ],
+        "matchStatus": "related",
+        "reviewAudit": [
+          {
+            "date": "2026-12-21",
+            "category": "needs-confirmation",
+            "reason": "题干问开启改革开放的思想前提，通常对应“解放思想”；原四项却都是发展理念组合，疑似题干与选项错配。保留原D，但不自动判分。",
+            "evidence": []
+          }
+        ],
+        "scoringRevision": "1.1.0"
+      },
+      "after": {
+        "sourceId": "s22",
+        "chapter": "c06",
+        "originalChapter": "第六章 推动高质量发展",
+        "kind": "single",
+        "number": "6",
+        "stem": "(),是开启改革开放事业的思想前提,也是新时代全面深化改革开放的思想前提",
+        "options": [
+          {
+            "label": "A",
+            "text": "创新、合作、绿色、发展、共赢"
+          },
+          {
+            "label": "B",
+            "text": "创新、合作、绿色、发展、共享"
+          },
+          {
+            "label": "C",
+            "text": "创新、协调、合作、开放、共赢"
+          },
+          {
+            "label": "D",
+            "text": "创新、协调、绿色、开放、共享"
+          }
+        ],
+        "answer": [
+          "D"
+        ],
+        "explanation": "",
+        "answerMode": "source",
+        "answerRef": {
+          "sourceId": "s22",
+          "page": 17
+        },
+        "page": 17,
+        "endPage": 17,
+        "priority": false,
+        "notes": [],
+        "originHint": null,
+        "id": "q1bcff362dca7",
+        "occurrences": [
+          {
+            "sourceId": "s22",
+            "chapter": "c06",
+            "originalChapter": "第六章 推动高质量发展",
+            "kind": "single",
+            "number": "6",
+            "stem": "(),是开启改革开放事业的思想前提,也是新时代全面深化改革开放的思想前提",
+            "options": [
+              {
+                "label": "A",
+                "text": "创新、合作、绿色、发展、共赢"
+              },
+              {
+                "label": "B",
+                "text": "创新、合作、绿色、发展、共享"
+              },
+              {
+                "label": "C",
+                "text": "创新、协调、合作、开放、共赢"
+              },
+              {
+                "label": "D",
+                "text": "创新、协调、绿色、开放、共享"
+              }
+            ],
+            "answer": [
+              "D"
+            ],
+            "explanation": "",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s22",
+              "page": 17
+            },
+            "page": 17,
+            "endPage": 17,
+            "priority": false,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "第六章 推动高质量发展"
+          }
+        ],
+        "chapters": [
+          "c06"
+        ],
+        "conflict": false,
+        "needsReview": true,
+        "gradable": true,
+        "status": "review",
+        "related": [
+          {
+            "id": "qa41c6870eea6",
+            "score": 1.0,
+            "type": "same-stem"
+          },
+          {
+            "id": "q52e0901ee2f5",
+            "score": 0.694,
+            "type": "similar"
+          }
+        ],
+        "matchStatus": "related",
+        "reviewAudit": [
+          {
+            "date": "2026-12-21",
+            "category": "needs-confirmation",
+            "reason": "题干问开启改革开放的思想前提，通常对应“解放思想”；原四项却都是发展理念组合，疑似题干与选项错配。保留原D供课程核对，原答案尚未确认。",
+            "evidence": []
+          }
+        ],
+        "scoringRevision": "1.1.1",
+        "provisionalScoring": true
+      }
+    },
+    {
+      "id": "qa06925e68380",
+      "sourceAnswer": [
+        "D"
+      ],
+      "before": {
+        "sourceId": "s14",
+        "chapter": "c10",
+        "originalChapter": "2022期末自测题1《习近平新时代中国特色社会主义思想概论》（一）",
+        "kind": "single",
+        "number": "9",
+        "stem": "()是中华民族的根和魂,是中国特色社会主义植根的文化沃土。",
+        "options": [
+          {
+            "label": "A",
+            "text": "中国特色社会主义经济"
+          },
+          {
+            "label": "B",
+            "text": "中国特色社会主义政治"
+          },
+          {
+            "label": "C",
+            "text": "中国特色社会主义制度"
+          },
+          {
+            "label": "D",
+            "text": "中国特色社会主义文化"
+          }
+        ],
+        "answer": [
+          "D"
+        ],
+        "explanation": "",
+        "answerMode": "source",
+        "answerRef": {
+          "sourceId": "s14",
+          "page": 2
+        },
+        "page": 2,
+        "endPage": 2,
+        "priority": false,
+        "notes": [],
+        "originHint": null,
+        "id": "qa06925e68380",
+        "occurrences": [
+          {
+            "sourceId": "s14",
+            "chapter": "intro",
+            "originalChapter": "2022期末自测题1《习近平新时代中国特色社会主义思想概论》（一）",
+            "kind": "single",
+            "number": "9",
+            "stem": "()是中华民族的根和魂,是中国特色社会主义植根的文化沃土。",
+            "options": [
+              {
+                "label": "A",
+                "text": "中国特色社会主义经济"
+              },
+              {
+                "label": "B",
+                "text": "中国特色社会主义政治"
+              },
+              {
+                "label": "C",
+                "text": "中国特色社会主义制度"
+              },
+              {
+                "label": "D",
+                "text": "中国特色社会主义文化"
+              }
+            ],
+            "answer": [
+              "D"
+            ],
+            "explanation": "",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s14",
+              "page": 2
+            },
+            "page": 2,
+            "endPage": 2,
+            "priority": false,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "2022期末自测题1《习近平新时代中国特色社会主义思想概论》（一）"
+          }
+        ],
+        "chapters": [
+          "c10"
+        ],
+        "conflict": false,
+        "needsReview": true,
+        "gradable": false,
+        "status": "review",
+        "related": [],
+        "matchStatus": "unique",
+        "reviewAudit": [
+          {
+            "date": "2026-12-21",
+            "category": "needs-confirmation",
+            "reason": "“中华民族的根和魂、中国特色社会主义植根的文化沃土”通常指中华优秀传统文化；四项均未给出。不能将D“中国特色社会主义文化”直接替代。",
+            "evidence": []
+          }
+        ],
+        "scoringRevision": "1.1.0"
+      },
+      "after": {
+        "sourceId": "s14",
+        "chapter": "c10",
+        "originalChapter": "2022期末自测题1《习近平新时代中国特色社会主义思想概论》（一）",
+        "kind": "single",
+        "number": "9",
+        "stem": "()是中华民族的根和魂,是中国特色社会主义植根的文化沃土。",
+        "options": [
+          {
+            "label": "A",
+            "text": "中国特色社会主义经济"
+          },
+          {
+            "label": "B",
+            "text": "中国特色社会主义政治"
+          },
+          {
+            "label": "C",
+            "text": "中国特色社会主义制度"
+          },
+          {
+            "label": "D",
+            "text": "中国特色社会主义文化"
+          }
+        ],
+        "answer": [
+          "D"
+        ],
+        "explanation": "",
+        "answerMode": "source",
+        "answerRef": {
+          "sourceId": "s14",
+          "page": 2
+        },
+        "page": 2,
+        "endPage": 2,
+        "priority": false,
+        "notes": [],
+        "originHint": null,
+        "id": "qa06925e68380",
+        "occurrences": [
+          {
+            "sourceId": "s14",
+            "chapter": "intro",
+            "originalChapter": "2022期末自测题1《习近平新时代中国特色社会主义思想概论》（一）",
+            "kind": "single",
+            "number": "9",
+            "stem": "()是中华民族的根和魂,是中国特色社会主义植根的文化沃土。",
+            "options": [
+              {
+                "label": "A",
+                "text": "中国特色社会主义经济"
+              },
+              {
+                "label": "B",
+                "text": "中国特色社会主义政治"
+              },
+              {
+                "label": "C",
+                "text": "中国特色社会主义制度"
+              },
+              {
+                "label": "D",
+                "text": "中国特色社会主义文化"
+              }
+            ],
+            "answer": [
+              "D"
+            ],
+            "explanation": "",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s14",
+              "page": 2
+            },
+            "page": 2,
+            "endPage": 2,
+            "priority": false,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "2022期末自测题1《习近平新时代中国特色社会主义思想概论》（一）"
+          }
+        ],
+        "chapters": [
+          "c10"
+        ],
+        "conflict": false,
+        "needsReview": true,
+        "gradable": true,
+        "status": "review",
+        "related": [],
+        "matchStatus": "unique",
+        "reviewAudit": [
+          {
+            "date": "2026-12-21",
+            "category": "needs-confirmation",
+            "reason": "“中华民族的根和魂、中国特色社会主义植根的文化沃土”通常指中华优秀传统文化；四项均未给出。不能将D“中国特色社会主义文化”直接替代。",
+            "evidence": []
+          }
+        ],
+        "scoringRevision": "1.1.1",
+        "provisionalScoring": true
+      }
+    },
+    {
+      "id": "q2828b1742e0d",
+      "sourceAnswer": [
+        "D"
+      ],
+      "before": {
+        "sourceId": "s19",
+        "chapter": "c12",
+        "originalChapter": "2022期末自测题9《习近平新时代中国特色社会主义思想概论》（九）",
+        "kind": "single",
+        "number": "7",
+        "stem": "()是一个系统整体,山水林田湖草沙构成相依共存、有机关联的生命共同体。",
+        "options": [
+          {
+            "label": "A",
+            "text": "生产力"
+          },
+          {
+            "label": "B",
+            "text": "生物多样性"
+          },
+          {
+            "label": "C",
+            "text": "生态系统"
+          },
+          {
+            "label": "D",
+            "text": "自然生态观"
+          }
+        ],
+        "answer": [
+          "D"
+        ],
+        "explanation": "",
+        "answerMode": "source",
+        "answerRef": {
+          "sourceId": "s19",
+          "page": 2
+        },
+        "page": 2,
+        "endPage": 2,
+        "priority": false,
+        "notes": [],
+        "originHint": null,
+        "id": "q2828b1742e0d",
+        "occurrences": [
+          {
+            "sourceId": "s19",
+            "chapter": "intro",
+            "originalChapter": "2022期末自测题9《习近平新时代中国特色社会主义思想概论》（九）",
+            "kind": "single",
+            "number": "7",
+            "stem": "()是一个系统整体,山水林田湖草沙构成相依共存、有机关联的生命共同体。",
+            "options": [
+              {
+                "label": "A",
+                "text": "生产力"
+              },
+              {
+                "label": "B",
+                "text": "生物多样性"
+              },
+              {
+                "label": "C",
+                "text": "生态系统"
+              },
+              {
+                "label": "D",
+                "text": "自然生态观"
+              }
+            ],
+            "answer": [
+              "D"
+            ],
+            "explanation": "",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s19",
+              "page": 2
+            },
+            "page": 2,
+            "endPage": 2,
+            "priority": false,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "2022期末自测题9《习近平新时代中国特色社会主义思想概论》（九）"
+          }
+        ],
+        "chapters": [
+          "c12"
+        ],
+        "conflict": false,
+        "needsReview": true,
+        "gradable": false,
+        "status": "review",
+        "related": [],
+        "matchStatus": "unique",
+        "reviewAudit": [
+          {
+            "date": "2026-12-21",
+            "category": "needs-confirmation",
+            "reason": "原题应核对“自然生态是一个系统整体”的表述，但选项给的是“自然生态观”；C“生态系统”也不能凭词义接近就擅自换键。保留原D待核。",
+            "evidence": []
+          }
+        ],
+        "scoringRevision": "1.1.0"
+      },
+      "after": {
+        "sourceId": "s19",
+        "chapter": "c12",
+        "originalChapter": "2022期末自测题9《习近平新时代中国特色社会主义思想概论》（九）",
+        "kind": "single",
+        "number": "7",
+        "stem": "()是一个系统整体,山水林田湖草沙构成相依共存、有机关联的生命共同体。",
+        "options": [
+          {
+            "label": "A",
+            "text": "生产力"
+          },
+          {
+            "label": "B",
+            "text": "生物多样性"
+          },
+          {
+            "label": "C",
+            "text": "生态系统"
+          },
+          {
+            "label": "D",
+            "text": "自然生态观"
+          }
+        ],
+        "answer": [
+          "D"
+        ],
+        "explanation": "",
+        "answerMode": "source",
+        "answerRef": {
+          "sourceId": "s19",
+          "page": 2
+        },
+        "page": 2,
+        "endPage": 2,
+        "priority": false,
+        "notes": [],
+        "originHint": null,
+        "id": "q2828b1742e0d",
+        "occurrences": [
+          {
+            "sourceId": "s19",
+            "chapter": "intro",
+            "originalChapter": "2022期末自测题9《习近平新时代中国特色社会主义思想概论》（九）",
+            "kind": "single",
+            "number": "7",
+            "stem": "()是一个系统整体,山水林田湖草沙构成相依共存、有机关联的生命共同体。",
+            "options": [
+              {
+                "label": "A",
+                "text": "生产力"
+              },
+              {
+                "label": "B",
+                "text": "生物多样性"
+              },
+              {
+                "label": "C",
+                "text": "生态系统"
+              },
+              {
+                "label": "D",
+                "text": "自然生态观"
+              }
+            ],
+            "answer": [
+              "D"
+            ],
+            "explanation": "",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s19",
+              "page": 2
+            },
+            "page": 2,
+            "endPage": 2,
+            "priority": false,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "2022期末自测题9《习近平新时代中国特色社会主义思想概论》（九）"
+          }
+        ],
+        "chapters": [
+          "c12"
+        ],
+        "conflict": false,
+        "needsReview": true,
+        "gradable": true,
+        "status": "review",
+        "related": [],
+        "matchStatus": "unique",
+        "reviewAudit": [
+          {
+            "date": "2026-12-21",
+            "category": "needs-confirmation",
+            "reason": "原题应核对“自然生态是一个系统整体”的表述，但选项给的是“自然生态观”；C“生态系统”也不能凭词义接近就擅自换键。保留原D待核。",
+            "evidence": []
+          }
+        ],
+        "scoringRevision": "1.1.1",
+        "provisionalScoring": true
+      }
+    },
+    {
+      "id": "q35e625574730",
+      "sourceAnswer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "before": {
+        "sourceId": "s11",
+        "chapter": "c12",
+        "originalChapter": "2022期末自测题10《习近平新时代中国特色社会主义思想概论》（十）",
+        "kind": "multiple",
+        "number": "2",
+        "stem": "人类经历了(),是工业文明发展到一定阶段的产物,是实现人与自然和谐发展的新要求。",
+        "options": [
+          {
+            "label": "A",
+            "text": "原始文明"
+          },
+          {
+            "label": "B",
+            "text": "农业文明"
+          },
+          {
+            "label": "C",
+            "text": "工业文明"
+          },
+          {
+            "label": "D",
+            "text": "生态文明"
+          }
+        ],
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "explanation": "",
+        "answerMode": "source",
+        "answerRef": {
+          "sourceId": "s11",
+          "page": 2
+        },
+        "page": 2,
+        "endPage": 2,
+        "priority": false,
+        "notes": [],
+        "originHint": null,
+        "id": "q35e625574730",
+        "occurrences": [
+          {
+            "sourceId": "s11",
+            "chapter": "intro",
+            "originalChapter": "2022期末自测题10《习近平新时代中国特色社会主义思想概论》（十）",
+            "kind": "multiple",
+            "number": "2",
+            "stem": "人类经历了(),是工业文明发展到一定阶段的产物,是实现人与自然和谐发展的新要求。",
+            "options": [
+              {
+                "label": "A",
+                "text": "原始文明"
+              },
+              {
+                "label": "B",
+                "text": "农业文明"
+              },
+              {
+                "label": "C",
+                "text": "工业文明"
+              },
+              {
+                "label": "D",
+                "text": "生态文明"
+              }
+            ],
+            "answer": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ],
+            "explanation": "",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s11",
+              "page": 2
+            },
+            "page": 2,
+            "endPage": 2,
+            "priority": false,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "2022期末自测题10《习近平新时代中国特色社会主义思想概论》（十）"
+          }
+        ],
+        "chapters": [
+          "c12"
+        ],
+        "conflict": false,
+        "needsReview": true,
+        "gradable": false,
+        "status": "review",
+        "related": [],
+        "matchStatus": "unique",
+        "reviewAudit": [
+          {
+            "date": "2026-12-21",
+            "category": "needs-confirmation",
+            "reason": "题干“人类经历了……，是工业文明发展到一定阶段的产物”缺少后半句主语，疑似两句话拼接；原ABCD无法仅据现有题干确认。",
+            "evidence": []
+          }
+        ],
+        "scoringRevision": "1.1.0"
+      },
+      "after": {
+        "sourceId": "s11",
+        "chapter": "c12",
+        "originalChapter": "2022期末自测题10《习近平新时代中国特色社会主义思想概论》（十）",
+        "kind": "multiple",
+        "number": "2",
+        "stem": "人类经历了(),是工业文明发展到一定阶段的产物,是实现人与自然和谐发展的新要求。",
+        "options": [
+          {
+            "label": "A",
+            "text": "原始文明"
+          },
+          {
+            "label": "B",
+            "text": "农业文明"
+          },
+          {
+            "label": "C",
+            "text": "工业文明"
+          },
+          {
+            "label": "D",
+            "text": "生态文明"
+          }
+        ],
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "explanation": "",
+        "answerMode": "source",
+        "answerRef": {
+          "sourceId": "s11",
+          "page": 2
+        },
+        "page": 2,
+        "endPage": 2,
+        "priority": false,
+        "notes": [],
+        "originHint": null,
+        "id": "q35e625574730",
+        "occurrences": [
+          {
+            "sourceId": "s11",
+            "chapter": "intro",
+            "originalChapter": "2022期末自测题10《习近平新时代中国特色社会主义思想概论》（十）",
+            "kind": "multiple",
+            "number": "2",
+            "stem": "人类经历了(),是工业文明发展到一定阶段的产物,是实现人与自然和谐发展的新要求。",
+            "options": [
+              {
+                "label": "A",
+                "text": "原始文明"
+              },
+              {
+                "label": "B",
+                "text": "农业文明"
+              },
+              {
+                "label": "C",
+                "text": "工业文明"
+              },
+              {
+                "label": "D",
+                "text": "生态文明"
+              }
+            ],
+            "answer": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ],
+            "explanation": "",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s11",
+              "page": 2
+            },
+            "page": 2,
+            "endPage": 2,
+            "priority": false,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "2022期末自测题10《习近平新时代中国特色社会主义思想概论》（十）"
+          }
+        ],
+        "chapters": [
+          "c12"
+        ],
+        "conflict": false,
+        "needsReview": true,
+        "gradable": true,
+        "status": "review",
+        "related": [],
+        "matchStatus": "unique",
+        "reviewAudit": [
+          {
+            "date": "2026-12-21",
+            "category": "needs-confirmation",
+            "reason": "题干“人类经历了……，是工业文明发展到一定阶段的产物”缺少后半句主语，疑似两句话拼接；原ABCD无法仅据现有题干确认。",
+            "evidence": []
+          }
+        ],
+        "scoringRevision": "1.1.1",
+        "provisionalScoring": true
+      }
+    },
+    {
+      "id": "qe01dc6f5fc93",
+      "sourceAnswer": [
+        "C"
+      ],
+      "before": {
+        "sourceId": "s07",
+        "chapter": "c03",
+        "originalChapter": "第三讲  坚持党的全面领导",
+        "kind": "single",
+        "number": "12",
+        "stem": "习近平总书记曾说:“泰山半腰有一段平路叫‘快活三里’,一些人爬累了,喜欢在此歇脚,然而,挑山工一般不在此久留,因为休息时间长了,腿就会‘发懒’,再上‘十八盘’就更困难了。”这对党的建设的启示是:()",
+        "options": [
+          {
+            "label": "A",
+            "text": "要以钉钉子精神担当尽责一国两制"
+          },
+          {
+            "label": "B",
+            "text": "要全面提高领导能力和执政水平"
+          },
+          {
+            "label": "C",
+            "text": "作风建设永远在路上,人民民主必须常抓不懈"
+          },
+          {
+            "label": "D",
+            "text": "应当以马克思主义科学理论武装头脑"
+          }
+        ],
+        "answer": [
+          "C"
+        ],
+        "explanation": "",
+        "answerMode": "source",
+        "answerRef": {
+          "sourceId": "s05",
+          "page": 1
+        },
+        "page": 1,
+        "endPage": 1,
+        "priority": false,
+        "notes": [],
+        "originHint": null,
+        "id": "qe01dc6f5fc93",
+        "occurrences": [
+          {
+            "sourceId": "s07",
+            "chapter": "c03",
+            "originalChapter": "第三讲  坚持党的全面领导",
+            "kind": "single",
+            "number": "12",
+            "stem": "习近平总书记曾说:“泰山半腰有一段平路叫‘快活三里’,一些人爬累了,喜欢在此歇脚,然而,挑山工一般不在此久留,因为休息时间长了,腿就会‘发懒’,再上‘十八盘’就更困难了。”这对党的建设的启示是:()",
+            "options": [
+              {
+                "label": "A",
+                "text": "要以钉钉子精神担当尽责一国两制"
+              },
+              {
+                "label": "B",
+                "text": "要全面提高领导能力和执政水平"
+              },
+              {
+                "label": "C",
+                "text": "作风建设永远在路上,人民民主必须常抓不懈"
+              },
+              {
+                "label": "D",
+                "text": "应当以马克思主义科学理论武装头脑"
+              }
+            ],
+            "answer": [
+              "C"
+            ],
+            "explanation": "",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s05",
+              "page": 1
+            },
+            "page": 1,
+            "endPage": 1,
+            "priority": false,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "第三讲  坚持党的全面领导"
+          }
+        ],
+        "chapters": [
+          "c03"
+        ],
+        "conflict": false,
+        "needsReview": true,
+        "gradable": false,
+        "status": "review",
+        "related": [],
+        "matchStatus": "unique",
+        "reviewAudit": [
+          {
+            "date": "2026-12-21",
+            "category": "needs-confirmation",
+            "reason": "A尾部混入“一国两制”，C将作风建设语境接成“人民民主必须常抓不懈”，存在选项污染。保留原C供核对，不按猜测改写题干。",
+            "evidence": []
+          }
+        ],
+        "scoringRevision": "1.1.0"
+      },
+      "after": {
+        "sourceId": "s07",
+        "chapter": "c03",
+        "originalChapter": "第三讲  坚持党的全面领导",
+        "kind": "single",
+        "number": "12",
+        "stem": "习近平总书记曾说:“泰山半腰有一段平路叫‘快活三里’,一些人爬累了,喜欢在此歇脚,然而,挑山工一般不在此久留,因为休息时间长了,腿就会‘发懒’,再上‘十八盘’就更困难了。”这对党的建设的启示是:()",
+        "options": [
+          {
+            "label": "A",
+            "text": "要以钉钉子精神担当尽责一国两制"
+          },
+          {
+            "label": "B",
+            "text": "要全面提高领导能力和执政水平"
+          },
+          {
+            "label": "C",
+            "text": "作风建设永远在路上,人民民主必须常抓不懈"
+          },
+          {
+            "label": "D",
+            "text": "应当以马克思主义科学理论武装头脑"
+          }
+        ],
+        "answer": [
+          "C"
+        ],
+        "explanation": "",
+        "answerMode": "source",
+        "answerRef": {
+          "sourceId": "s05",
+          "page": 1
+        },
+        "page": 1,
+        "endPage": 1,
+        "priority": false,
+        "notes": [],
+        "originHint": null,
+        "id": "qe01dc6f5fc93",
+        "occurrences": [
+          {
+            "sourceId": "s07",
+            "chapter": "c03",
+            "originalChapter": "第三讲  坚持党的全面领导",
+            "kind": "single",
+            "number": "12",
+            "stem": "习近平总书记曾说:“泰山半腰有一段平路叫‘快活三里’,一些人爬累了,喜欢在此歇脚,然而,挑山工一般不在此久留,因为休息时间长了,腿就会‘发懒’,再上‘十八盘’就更困难了。”这对党的建设的启示是:()",
+            "options": [
+              {
+                "label": "A",
+                "text": "要以钉钉子精神担当尽责一国两制"
+              },
+              {
+                "label": "B",
+                "text": "要全面提高领导能力和执政水平"
+              },
+              {
+                "label": "C",
+                "text": "作风建设永远在路上,人民民主必须常抓不懈"
+              },
+              {
+                "label": "D",
+                "text": "应当以马克思主义科学理论武装头脑"
+              }
+            ],
+            "answer": [
+              "C"
+            ],
+            "explanation": "",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s05",
+              "page": 1
+            },
+            "page": 1,
+            "endPage": 1,
+            "priority": false,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "第三讲  坚持党的全面领导"
+          }
+        ],
+        "chapters": [
+          "c03"
+        ],
+        "conflict": false,
+        "needsReview": true,
+        "gradable": true,
+        "status": "review",
+        "related": [],
+        "matchStatus": "unique",
+        "reviewAudit": [
+          {
+            "date": "2026-12-21",
+            "category": "needs-confirmation",
+            "reason": "A尾部混入“一国两制”，C将作风建设语境接成“人民民主必须常抓不懈”，存在选项污染。保留原C供核对，不按猜测改写题干。",
+            "evidence": []
+          }
+        ],
+        "scoringRevision": "1.1.1",
+        "provisionalScoring": true
+      }
+    },
+    {
+      "id": "q75507dba3f63",
+      "sourceAnswer": [
+        "F"
+      ],
+      "before": {
+        "sourceId": "s07",
+        "chapter": "c03",
+        "originalChapter": "第三讲  坚持党的全面领导",
+        "kind": "boolean",
+        "number": "2",
+        "stem": "党的领导是充分发挥中国特色社会主义制度优势的重要保障。",
+        "options": [
+          {
+            "label": "T",
+            "text": "正确"
+          },
+          {
+            "label": "F",
+            "text": "错误"
+          }
+        ],
+        "answer": [
+          "F"
+        ],
+        "explanation": "",
+        "answerMode": "source",
+        "answerRef": {
+          "sourceId": "s05",
+          "page": 1
+        },
+        "page": 1,
+        "endPage": 1,
+        "priority": false,
+        "notes": [],
+        "originHint": null,
+        "id": "q75507dba3f63",
+        "occurrences": [
+          {
+            "sourceId": "s07",
+            "chapter": "c03",
+            "originalChapter": "第三讲  坚持党的全面领导",
+            "kind": "boolean",
+            "number": "2",
+            "stem": "党的领导是充分发挥中国特色社会主义制度优势的重要保障。",
+            "options": [
+              {
+                "label": "T",
+                "text": "正确"
+              },
+              {
+                "label": "F",
+                "text": "错误"
+              }
+            ],
+            "answer": [
+              "F"
+            ],
+            "explanation": "",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s05",
+              "page": 1
+            },
+            "page": 1,
+            "endPage": 1,
+            "priority": false,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "第三讲  坚持党的全面领导"
+          }
+        ],
+        "chapters": [
+          "c03"
+        ],
+        "conflict": false,
+        "needsReview": true,
+        "gradable": false,
+        "status": "review",
+        "related": [],
+        "matchStatus": "unique",
+        "reviewAudit": [
+          {
+            "date": "2026-12-21",
+            "category": "needs-confirmation",
+            "reason": "原标错误；规范表达常为党的领导是发挥制度优势的根本保证，但“重要保障”在语义上不当然错误，不能仅因不是原句就机械判错。",
+            "evidence": []
+          }
+        ],
+        "scoringRevision": "1.1.0"
+      },
+      "after": {
+        "sourceId": "s07",
+        "chapter": "c03",
+        "originalChapter": "第三讲  坚持党的全面领导",
+        "kind": "boolean",
+        "number": "2",
+        "stem": "党的领导是充分发挥中国特色社会主义制度优势的重要保障。",
+        "options": [
+          {
+            "label": "T",
+            "text": "正确"
+          },
+          {
+            "label": "F",
+            "text": "错误"
+          }
+        ],
+        "answer": [
+          "F"
+        ],
+        "explanation": "",
+        "answerMode": "source",
+        "answerRef": {
+          "sourceId": "s05",
+          "page": 1
+        },
+        "page": 1,
+        "endPage": 1,
+        "priority": false,
+        "notes": [],
+        "originHint": null,
+        "id": "q75507dba3f63",
+        "occurrences": [
+          {
+            "sourceId": "s07",
+            "chapter": "c03",
+            "originalChapter": "第三讲  坚持党的全面领导",
+            "kind": "boolean",
+            "number": "2",
+            "stem": "党的领导是充分发挥中国特色社会主义制度优势的重要保障。",
+            "options": [
+              {
+                "label": "T",
+                "text": "正确"
+              },
+              {
+                "label": "F",
+                "text": "错误"
+              }
+            ],
+            "answer": [
+              "F"
+            ],
+            "explanation": "",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s05",
+              "page": 1
+            },
+            "page": 1,
+            "endPage": 1,
+            "priority": false,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "第三讲  坚持党的全面领导"
+          }
+        ],
+        "chapters": [
+          "c03"
+        ],
+        "conflict": false,
+        "needsReview": true,
+        "gradable": true,
+        "status": "review",
+        "related": [],
+        "matchStatus": "unique",
+        "reviewAudit": [
+          {
+            "date": "2026-12-21",
+            "category": "needs-confirmation",
+            "reason": "原标错误；规范表达常为党的领导是发挥制度优势的根本保证，但“重要保障”在语义上不当然错误，不能仅因不是原句就机械判错。",
+            "evidence": []
+          }
+        ],
+        "scoringRevision": "1.1.1",
+        "provisionalScoring": true
+      }
+    },
+    {
+      "id": "q114711343482",
+      "sourceAnswer": [
+        "B"
+      ],
+      "before": {
+        "sourceId": "s17",
+        "chapter": "c05",
+        "originalChapter": "2022期末自测题5《习近平新时代中国特色社会主义思想概论》（五）",
+        "kind": "single",
+        "number": "8",
+        "stem": "截至2022年7月,得到了全球()个国家和国际组织的积极支持和参与。",
+        "options": [
+          {
+            "label": "A",
+            "text": "151"
+          },
+          {
+            "label": "B",
+            "text": "181"
+          },
+          {
+            "label": "C",
+            "text": "162"
+          },
+          {
+            "label": "D",
+            "text": "172"
+          }
+        ],
+        "answer": [
+          "B"
+        ],
+        "explanation": "",
+        "answerMode": "source",
+        "answerRef": {
+          "sourceId": "s17",
+          "page": 2
+        },
+        "page": 2,
+        "endPage": 2,
+        "priority": false,
+        "notes": [],
+        "originHint": null,
+        "id": "q114711343482",
+        "occurrences": [
+          {
+            "sourceId": "s17",
+            "chapter": "intro",
+            "originalChapter": "2022期末自测题5《习近平新时代中国特色社会主义思想概论》（五）",
+            "kind": "single",
+            "number": "8",
+            "stem": "截至2022年7月,得到了全球()个国家和国际组织的积极支持和参与。",
+            "options": [
+              {
+                "label": "A",
+                "text": "151"
+              },
+              {
+                "label": "B",
+                "text": "181"
+              },
+              {
+                "label": "C",
+                "text": "162"
+              },
+              {
+                "label": "D",
+                "text": "172"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "explanation": "",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s17",
+              "page": 2
+            },
+            "page": 2,
+            "endPage": 2,
+            "priority": false,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "2022期末自测题5《习近平新时代中国特色社会主义思想概论》（五）"
+          }
+        ],
+        "chapters": [
+          "c05"
+        ],
+        "conflict": false,
+        "needsReview": true,
+        "gradable": false,
+        "status": "review",
+        "related": [],
+        "matchStatus": "unique",
+        "reviewAudit": [
+          {
+            "date": "2026-12-21",
+            "category": "needs-confirmation",
+            "reason": "题干缺少主语且数量依赖2022年7月的特定统计口径。上下文可能涉及共建“一带一路”，但仅凭相邻题不能确认181的对象和口径。",
+            "evidence": []
+          }
+        ],
+        "scoringRevision": "1.1.0"
+      },
+      "after": {
+        "sourceId": "s17",
+        "chapter": "c05",
+        "originalChapter": "2022期末自测题5《习近平新时代中国特色社会主义思想概论》（五）",
+        "kind": "single",
+        "number": "8",
+        "stem": "截至2022年7月,得到了全球()个国家和国际组织的积极支持和参与。",
+        "options": [
+          {
+            "label": "A",
+            "text": "151"
+          },
+          {
+            "label": "B",
+            "text": "181"
+          },
+          {
+            "label": "C",
+            "text": "162"
+          },
+          {
+            "label": "D",
+            "text": "172"
+          }
+        ],
+        "answer": [
+          "B"
+        ],
+        "explanation": "",
+        "answerMode": "source",
+        "answerRef": {
+          "sourceId": "s17",
+          "page": 2
+        },
+        "page": 2,
+        "endPage": 2,
+        "priority": false,
+        "notes": [],
+        "originHint": null,
+        "id": "q114711343482",
+        "occurrences": [
+          {
+            "sourceId": "s17",
+            "chapter": "intro",
+            "originalChapter": "2022期末自测题5《习近平新时代中国特色社会主义思想概论》（五）",
+            "kind": "single",
+            "number": "8",
+            "stem": "截至2022年7月,得到了全球()个国家和国际组织的积极支持和参与。",
+            "options": [
+              {
+                "label": "A",
+                "text": "151"
+              },
+              {
+                "label": "B",
+                "text": "181"
+              },
+              {
+                "label": "C",
+                "text": "162"
+              },
+              {
+                "label": "D",
+                "text": "172"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "explanation": "",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s17",
+              "page": 2
+            },
+            "page": 2,
+            "endPage": 2,
+            "priority": false,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "2022期末自测题5《习近平新时代中国特色社会主义思想概论》（五）"
+          }
+        ],
+        "chapters": [
+          "c05"
+        ],
+        "conflict": false,
+        "needsReview": true,
+        "gradable": true,
+        "status": "review",
+        "related": [],
+        "matchStatus": "unique",
+        "reviewAudit": [
+          {
+            "date": "2026-12-21",
+            "category": "needs-confirmation",
+            "reason": "题干缺少主语且数量依赖2022年7月的特定统计口径。上下文可能涉及共建“一带一路”，但仅凭相邻题不能确认181的对象和口径。",
+            "evidence": []
+          }
+        ],
+        "scoringRevision": "1.1.1",
+        "provisionalScoring": true
+      }
+    },
+    {
+      "id": "q27b6ba513d79",
+      "sourceAnswer": [
+        "D"
+      ],
+      "before": {
+        "sourceId": "s22",
+        "chapter": "c06",
+        "originalChapter": "第六章 推动高质量发展",
+        "kind": "single",
+        "number": "9",
+        "stem": "()是非公有制经济的主要经济组织形式,是推进中国式现代化的生力军,是高质量发展的重要基础",
+        "options": [
+          {
+            "label": "A",
+            "text": "混合所有制经济"
+          },
+          {
+            "label": "B",
+            "text": "国营经济"
+          },
+          {
+            "label": "C",
+            "text": "外资经济"
+          },
+          {
+            "label": "D",
+            "text": "民营经济"
+          }
+        ],
+        "answer": [
+          "D"
+        ],
+        "explanation": "",
+        "answerMode": "source",
+        "answerRef": {
+          "sourceId": "s22",
+          "page": 18
+        },
+        "page": 18,
+        "endPage": 18,
+        "priority": false,
+        "notes": [],
+        "originHint": null,
+        "id": "q27b6ba513d79",
+        "occurrences": [
+          {
+            "sourceId": "s22",
+            "chapter": "c06",
+            "originalChapter": "第六章 推动高质量发展",
+            "kind": "single",
+            "number": "9",
+            "stem": "()是非公有制经济的主要经济组织形式,是推进中国式现代化的生力军,是高质量发展的重要基础",
+            "options": [
+              {
+                "label": "A",
+                "text": "混合所有制经济"
+              },
+              {
+                "label": "B",
+                "text": "国营经济"
+              },
+              {
+                "label": "C",
+                "text": "外资经济"
+              },
+              {
+                "label": "D",
+                "text": "民营经济"
+              }
+            ],
+            "answer": [
+              "D"
+            ],
+            "explanation": "",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s22",
+              "page": 18
+            },
+            "page": 18,
+            "endPage": 18,
+            "priority": false,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "第六章 推动高质量发展"
+          }
+        ],
+        "chapters": [
+          "c06"
+        ],
+        "conflict": false,
+        "needsReview": true,
+        "gradable": false,
+        "status": "review",
+        "related": [],
+        "matchStatus": "unique",
+        "reviewAudit": [
+          {
+            "date": "2026-12-21",
+            "category": "needs-confirmation",
+            "reason": "题干“非公有制经济的主要经济组织形式、中国式现代化的生力军”通常指民营企业；选项只有民营经济等概念，没有民营企业，保留原D待核。",
+            "evidence": []
+          }
+        ],
+        "scoringRevision": "1.1.0"
+      },
+      "after": {
+        "sourceId": "s22",
+        "chapter": "c06",
+        "originalChapter": "第六章 推动高质量发展",
+        "kind": "single",
+        "number": "9",
+        "stem": "()是非公有制经济的主要经济组织形式,是推进中国式现代化的生力军,是高质量发展的重要基础",
+        "options": [
+          {
+            "label": "A",
+            "text": "混合所有制经济"
+          },
+          {
+            "label": "B",
+            "text": "国营经济"
+          },
+          {
+            "label": "C",
+            "text": "外资经济"
+          },
+          {
+            "label": "D",
+            "text": "民营经济"
+          }
+        ],
+        "answer": [
+          "D"
+        ],
+        "explanation": "",
+        "answerMode": "source",
+        "answerRef": {
+          "sourceId": "s22",
+          "page": 18
+        },
+        "page": 18,
+        "endPage": 18,
+        "priority": false,
+        "notes": [],
+        "originHint": null,
+        "id": "q27b6ba513d79",
+        "occurrences": [
+          {
+            "sourceId": "s22",
+            "chapter": "c06",
+            "originalChapter": "第六章 推动高质量发展",
+            "kind": "single",
+            "number": "9",
+            "stem": "()是非公有制经济的主要经济组织形式,是推进中国式现代化的生力军,是高质量发展的重要基础",
+            "options": [
+              {
+                "label": "A",
+                "text": "混合所有制经济"
+              },
+              {
+                "label": "B",
+                "text": "国营经济"
+              },
+              {
+                "label": "C",
+                "text": "外资经济"
+              },
+              {
+                "label": "D",
+                "text": "民营经济"
+              }
+            ],
+            "answer": [
+              "D"
+            ],
+            "explanation": "",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s22",
+              "page": 18
+            },
+            "page": 18,
+            "endPage": 18,
+            "priority": false,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "第六章 推动高质量发展"
+          }
+        ],
+        "chapters": [
+          "c06"
+        ],
+        "conflict": false,
+        "needsReview": true,
+        "gradable": true,
+        "status": "review",
+        "related": [],
+        "matchStatus": "unique",
+        "reviewAudit": [
+          {
+            "date": "2026-12-21",
+            "category": "needs-confirmation",
+            "reason": "题干“非公有制经济的主要经济组织形式、中国式现代化的生力军”通常指民营企业；选项只有民营经济等概念，没有民营企业，保留原D待核。",
+            "evidence": []
+          }
+        ],
+        "scoringRevision": "1.1.1",
+        "provisionalScoring": true
+      }
+    },
+    {
+      "id": "qf5ded4b2383f",
+      "sourceAnswer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "before": {
+        "sourceId": "s20",
+        "chapter": "c09",
+        "originalChapter": "统筹处理全面依法治国的重大关系",
+        "kind": "multiple",
+        "number": "14",
+        "stem": "正确处理依法治国和依规治党的关系,要做到()。",
+        "options": [
+          {
+            "label": "A",
+            "text": "发挥依法治国和依规治党的互补性作用,确保党依据宪法法律和党内法规治国理政"
+          },
+          {
+            "label": "B",
+            "text": "正确处理党的政策和国家法律的关系,两者都是人民根本意志的反映"
+          },
+          {
+            "label": "C",
+            "text": "党的政策是国家法律的先导和指引"
+          },
+          {
+            "label": "D",
+            "text": "通过法律保障党的政策有效实施"
+          }
+        ],
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "explanation": "依规治党与依法治国相统一,体现党的领导与法治建设的有机结合。\n知识点:\n统筹处理全面依法治国的重大关系AI讲解",
+        "answerMode": "source",
+        "answerRef": {
+          "sourceId": "s20",
+          "page": 219
+        },
+        "page": 219,
+        "endPage": 220,
+        "priority": false,
+        "notes": [],
+        "originHint": null,
+        "id": "qf5ded4b2383f",
+        "occurrences": [
+          {
+            "sourceId": "s20",
+            "chapter": "c09",
+            "originalChapter": "统筹处理全面依法治国的重大关系",
+            "kind": "multiple",
+            "number": "14",
+            "stem": "正确处理依法治国和依规治党的关系,要做到()。",
+            "options": [
+              {
+                "label": "A",
+                "text": "发挥依法治国和依规治党的互补性作用,确保党依据宪法法律和党内法规治国理政"
+              },
+              {
+                "label": "B",
+                "text": "正确处理党的政策和国家法律的关系,两者都是人民根本意志的反映"
+              },
+              {
+                "label": "C",
+                "text": "党的政策是国家法律的先导和指引"
+              },
+              {
+                "label": "D",
+                "text": "通过法律保障党的政策有效实施"
+              }
+            ],
+            "answer": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ],
+            "explanation": "依规治党与依法治国相统一,体现党的领导与法治建设的有机结合。\n知识点:\n 统筹处理全面依法治国的重大关系\nAI讲解",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s20",
+              "page": 219
+            },
+            "page": 219,
+            "endPage": 220,
+            "priority": false,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "统筹处理全面依法治国的重大关系"
+          },
+          {
+            "sourceId": "s35",
+            "chapter": "c10",
+            "originalChapter": "习思第十章题库",
+            "kind": "multiple",
+            "number": "23",
+            "stem": "正确处理依法治国和依规治党的关系,要做到()。",
+            "options": [
+              {
+                "label": "A",
+                "text": "发挥依法治国和依规治党的互补性作用,确保党依据宪法法律和党内法规治国理政"
+              },
+              {
+                "label": "B",
+                "text": "正确处理党的政策和国家法律的关系,两者都是人民根本意志的反映"
+              },
+              {
+                "label": "C",
+                "text": "党的政策是国家法律的先导和指引"
+              },
+              {
+                "label": "D",
+                "text": "通过法律保障党的政策有效实施"
+              }
+            ],
+            "answer": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ],
+            "explanation": "统筹处理全面依法治国的重大关系",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s35",
+              "page": 9
+            },
+            "page": 9,
+            "endPage": 9,
+            "priority": false,
+            "notes": [],
+            "originHint": "(学习通10.1)",
+            "sourceChapter": "习思第十章题库"
+          }
+        ],
+        "chapters": [
+          "c09"
+        ],
+        "conflict": false,
+        "needsReview": true,
+        "gradable": false,
+        "status": "review",
+        "related": [
+          {
+            "id": "q9033af8f2127",
+            "score": 1.0,
+            "type": "same-stem"
+          }
+        ],
+        "matchStatus": "exact",
+        "reviewAudit": [
+          {
+            "date": "2026-12-21",
+            "category": "needs-confirmation",
+            "reason": "A将“依据宪法法律治国理政”和“依据党内法规管党治党”混写为共同依据治国理政；原ABCD与同包更完整同类题的措辞不同，暂停自动评分。",
+            "evidence": []
+          }
+        ],
+        "scoringRevision": "1.1.0"
+      },
+      "after": {
+        "sourceId": "s20",
+        "chapter": "c09",
+        "originalChapter": "统筹处理全面依法治国的重大关系",
+        "kind": "multiple",
+        "number": "14",
+        "stem": "正确处理依法治国和依规治党的关系,要做到()。",
+        "options": [
+          {
+            "label": "A",
+            "text": "发挥依法治国和依规治党的互补性作用,确保党依据宪法法律和党内法规治国理政"
+          },
+          {
+            "label": "B",
+            "text": "正确处理党的政策和国家法律的关系,两者都是人民根本意志的反映"
+          },
+          {
+            "label": "C",
+            "text": "党的政策是国家法律的先导和指引"
+          },
+          {
+            "label": "D",
+            "text": "通过法律保障党的政策有效实施"
+          }
+        ],
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "explanation": "依规治党与依法治国相统一,体现党的领导与法治建设的有机结合。\n知识点:\n统筹处理全面依法治国的重大关系AI讲解",
+        "answerMode": "source",
+        "answerRef": {
+          "sourceId": "s20",
+          "page": 219
+        },
+        "page": 219,
+        "endPage": 220,
+        "priority": false,
+        "notes": [],
+        "originHint": null,
+        "id": "qf5ded4b2383f",
+        "occurrences": [
+          {
+            "sourceId": "s20",
+            "chapter": "c09",
+            "originalChapter": "统筹处理全面依法治国的重大关系",
+            "kind": "multiple",
+            "number": "14",
+            "stem": "正确处理依法治国和依规治党的关系,要做到()。",
+            "options": [
+              {
+                "label": "A",
+                "text": "发挥依法治国和依规治党的互补性作用,确保党依据宪法法律和党内法规治国理政"
+              },
+              {
+                "label": "B",
+                "text": "正确处理党的政策和国家法律的关系,两者都是人民根本意志的反映"
+              },
+              {
+                "label": "C",
+                "text": "党的政策是国家法律的先导和指引"
+              },
+              {
+                "label": "D",
+                "text": "通过法律保障党的政策有效实施"
+              }
+            ],
+            "answer": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ],
+            "explanation": "依规治党与依法治国相统一,体现党的领导与法治建设的有机结合。\n知识点:\n 统筹处理全面依法治国的重大关系\nAI讲解",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s20",
+              "page": 219
+            },
+            "page": 219,
+            "endPage": 220,
+            "priority": false,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "统筹处理全面依法治国的重大关系"
+          },
+          {
+            "sourceId": "s35",
+            "chapter": "c10",
+            "originalChapter": "习思第十章题库",
+            "kind": "multiple",
+            "number": "23",
+            "stem": "正确处理依法治国和依规治党的关系,要做到()。",
+            "options": [
+              {
+                "label": "A",
+                "text": "发挥依法治国和依规治党的互补性作用,确保党依据宪法法律和党内法规治国理政"
+              },
+              {
+                "label": "B",
+                "text": "正确处理党的政策和国家法律的关系,两者都是人民根本意志的反映"
+              },
+              {
+                "label": "C",
+                "text": "党的政策是国家法律的先导和指引"
+              },
+              {
+                "label": "D",
+                "text": "通过法律保障党的政策有效实施"
+              }
+            ],
+            "answer": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ],
+            "explanation": "统筹处理全面依法治国的重大关系",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s35",
+              "page": 9
+            },
+            "page": 9,
+            "endPage": 9,
+            "priority": false,
+            "notes": [],
+            "originHint": "(学习通10.1)",
+            "sourceChapter": "习思第十章题库"
+          }
+        ],
+        "chapters": [
+          "c09"
+        ],
+        "conflict": false,
+        "needsReview": true,
+        "gradable": true,
+        "status": "review",
+        "related": [
+          {
+            "id": "q9033af8f2127",
+            "score": 1.0,
+            "type": "same-stem"
+          }
+        ],
+        "matchStatus": "exact",
+        "reviewAudit": [
+          {
+            "date": "2026-12-21",
+            "category": "needs-confirmation",
+            "reason": "A将“依据宪法法律治国理政”和“依据党内法规管党治党”混写为共同依据治国理政；原ABCD与同包更完整同类题的措辞不同，原答案尚未确认。",
+            "evidence": []
+          }
+        ],
+        "scoringRevision": "1.1.1",
+        "provisionalScoring": true
+      }
+    },
+    {
+      "id": "qc3eac5ef4f3d",
+      "sourceAnswer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "before": {
+        "sourceId": "s26",
+        "chapter": "c07",
+        "originalChapter": "习思第七章题库",
+        "kind": "multiple",
+        "number": "7",
+        "stem": "建设教育强国是()。",
+        "options": [
+          {
+            "label": "A",
+            "text": "全面建成社会主义现代化强国的战略先导"
+          },
+          {
+            "label": "B",
+            "text": "是实现高水平科技自立自强的重要支撑"
+          },
+          {
+            "label": "C",
+            "text": "是以中国式现代化全面推进中华民族伟大复兴的基础工程"
+          },
+          {
+            "label": "D",
+            "text": "是促进全体人民共同富裕的有效途径"
+          }
+        ],
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "explanation": "无",
+        "answerMode": "source",
+        "answerRef": {
+          "sourceId": "s26",
+          "page": 5
+        },
+        "page": 5,
+        "endPage": 5,
+        "priority": false,
+        "notes": [],
+        "originHint": null,
+        "id": "qc3eac5ef4f3d",
+        "occurrences": [
+          {
+            "sourceId": "s26",
+            "chapter": "c07",
+            "originalChapter": "习思第七章题库",
+            "kind": "multiple",
+            "number": "7",
+            "stem": "建设教育强国是()。",
+            "options": [
+              {
+                "label": "A",
+                "text": "全面建成社会主义现代化强国的战略先导"
+              },
+              {
+                "label": "B",
+                "text": "是实现高水平科技自立自强的重要支撑"
+              },
+              {
+                "label": "C",
+                "text": "是以中国式现代化全面推进中华民族伟大复兴的基础工程"
+              },
+              {
+                "label": "D",
+                "text": "是促进全体人民共同富裕的有效途径(注:原题选项可能缺失,但根据PDF答案含ABCD,此处按原答案)"
+              }
+            ],
+            "answer": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ],
+            "explanation": "无",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s26",
+              "page": 5
+            },
+            "page": 5,
+            "endPage": 5,
+            "priority": false,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "习思第七章题库"
+          }
+        ],
+        "chapters": [
+          "c07"
+        ],
+        "conflict": false,
+        "needsReview": true,
+        "gradable": false,
+        "status": "review",
+        "related": [],
+        "matchStatus": "unique",
+        "reviewAudit": [
+          {
+            "date": "2026-12-21",
+            "category": "needs-confirmation",
+            "reason": "原PDF自身承认D选项为编者补入，而非原题可核实选项。现仅移走选项中的答案提示，保留原ABCD供参考，不当作已证实考题。",
+            "evidence": []
+          }
+        ],
+        "scoringRevision": "1.1.0"
+      },
+      "after": {
+        "sourceId": "s26",
+        "chapter": "c07",
+        "originalChapter": "习思第七章题库",
+        "kind": "multiple",
+        "number": "7",
+        "stem": "建设教育强国是()。",
+        "options": [
+          {
+            "label": "A",
+            "text": "全面建成社会主义现代化强国的战略先导"
+          },
+          {
+            "label": "B",
+            "text": "是实现高水平科技自立自强的重要支撑"
+          },
+          {
+            "label": "C",
+            "text": "是以中国式现代化全面推进中华民族伟大复兴的基础工程"
+          },
+          {
+            "label": "D",
+            "text": "是促进全体人民共同富裕的有效途径"
+          }
+        ],
+        "answer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "explanation": "无",
+        "answerMode": "source",
+        "answerRef": {
+          "sourceId": "s26",
+          "page": 5
+        },
+        "page": 5,
+        "endPage": 5,
+        "priority": false,
+        "notes": [],
+        "originHint": null,
+        "id": "qc3eac5ef4f3d",
+        "occurrences": [
+          {
+            "sourceId": "s26",
+            "chapter": "c07",
+            "originalChapter": "习思第七章题库",
+            "kind": "multiple",
+            "number": "7",
+            "stem": "建设教育强国是()。",
+            "options": [
+              {
+                "label": "A",
+                "text": "全面建成社会主义现代化强国的战略先导"
+              },
+              {
+                "label": "B",
+                "text": "是实现高水平科技自立自强的重要支撑"
+              },
+              {
+                "label": "C",
+                "text": "是以中国式现代化全面推进中华民族伟大复兴的基础工程"
+              },
+              {
+                "label": "D",
+                "text": "是促进全体人民共同富裕的有效途径(注:原题选项可能缺失,但根据PDF答案含ABCD,此处按原答案)"
+              }
+            ],
+            "answer": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ],
+            "explanation": "无",
+            "answerMode": "source",
+            "answerRef": {
+              "sourceId": "s26",
+              "page": 5
+            },
+            "page": 5,
+            "endPage": 5,
+            "priority": false,
+            "notes": [],
+            "originHint": null,
+            "sourceChapter": "习思第七章题库"
+          }
+        ],
+        "chapters": [
+          "c07"
+        ],
+        "conflict": false,
+        "needsReview": true,
+        "gradable": true,
+        "status": "review",
+        "related": [],
+        "matchStatus": "unique",
+        "reviewAudit": [
+          {
+            "date": "2026-12-21",
+            "category": "needs-confirmation",
+            "reason": "原PDF自身承认D选项为编者补入，而非原题可核实选项。现仅移走选项中的答案提示，保留原ABCD供参考，不当作已证实考题。",
+            "evidence": []
+          }
+        ],
+        "scoringRevision": "1.1.1",
+        "provisionalScoring": true
+      }
+    }
+  ]
+}

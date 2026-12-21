@@ -1,0 +1,1478 @@
+{
+  "version": "1.1.1",
+  "date": "2026-12-21",
+  "policy": "13道存疑客观题保留原答案，临时原答判分；不代表答案正确性确认。",
+  "sourceIntegrity": {
+    "version": "1.1.1",
+    "date": "2026-12-21",
+    "passed": 19,
+    "checks": [
+      "原压缩包 SHA-256 与整理前一致",
+      "压缩包全部非目录条目均已登记",
+      "全部50份阅读副本与压缩包字节一致；重点来源标记正确",
+      "两个参考网站已记录的6个核心文件未改动",
+      "稳定题目ID无重号",
+      "章节定义无重号",
+      "网站data.js与最终题库JSON一致",
+      "13道原答案不变，保留存疑标记，前后快照与1.1.0题库一致",
+      "其他1426道题目对象完全不变",
+      "1439题题干、题型、选项标签及答案结构有效",
+      "所有既有原始出处保持不变；改键、改字、待核标记均有前后快照台账",
+      "所有习题出处、原题号及PDF页码均有效",
+      "答案引用有效，同题换序答案按选项内容一致",
+      "重点题与其他题互斥且覆盖全部题目，归类均来自原文件夹",
+      "原始去重键无新增未说明重复；修订后4组等价题保留ID并互相关联",
+      "主观/填空仍自评，13道存疑客观题原答案暂判且待核对标记保留",
+      "全部来源已分类，题量与可检索原文页数一致",
+      "完整同题、近似关系清单中的题目均可追溯",
+      "网站展示统计与逐题、逐来源重算结果完全一致"
+    ],
+    "stats": {
+      "occurrences": 2726,
+      "unique": 1439,
+      "priority": 365,
+      "supplementary": 1074,
+      "duplicateGroups": 512,
+      "duplicatesRemoved": 1287,
+      "relatedPairs": 363,
+      "sourceFiles": 50,
+      "questionFiles": 45,
+      "coloredAnswersRecovered": 47,
+      "pending": 0,
+      "review": 13,
+      "gradable": 1199,
+      "subjective": 164,
+      "fill": 76,
+      "provisionalScoring": 13
+    },
+    "kinds": {
+      "single": 637,
+      "multiple": 363,
+      "boolean": 199,
+      "short": 147,
+      "fill": 76,
+      "essay": 17
+    },
+    "answerModes": {
+      "source": 1276,
+      "matched": 104,
+      "reviewed": 11,
+      "cross-reference": 1,
+      "source-color": 47
+    },
+    "warnings": []
+  },
+  "core": {
+    "checks": 33,
+    "passed": 33
+  },
+  "local": {
+    "browser": {
+      "passed": 27,
+      "checks": [
+        "desktop home layout",
+        "reference fonts and 1.9 line height",
+        "priority separated and pagination",
+        "other bank excludes priority duplicates",
+        "chapter and type filters",
+        "random queue and resume after reload",
+        "wrong answer enters review, note and bookmark persist",
+        "two-correct mastery and subsequent error reset",
+        "multiselect omission, extra, and exact-set scoring",
+        "boolean scoring",
+        "short answer and separate self-assessment",
+        "fill answer and separate self-assessment",
+        "all 13 questionable keys provisionally source-graded with visible uncertainty",
+        "matching search, source-bank filter, and comparison reveal",
+        "50 local sources, full-text search, source practice",
+        "export and latest-record merge without double counting",
+        "clear requires explicit confirmation",
+        "unreadable saved data preserved until explicit reset",
+        "file:// fully offline load and practice",
+        "375px home layout",
+        "375px bank and filters",
+        "375px question and answer",
+        "375px review tabs",
+        "375px source cards",
+        "375px settings",
+        "mobile drawer navigation",
+        "zero browser errors and zero third-party requests"
+      ],
+      "errors": [],
+      "externalRequests": []
+    },
+    "instant-feedback": {
+      "passed": 16,
+      "checks": [
+        "default enabled, new single choice needs no submit button",
+        "single answer immediately graded, locked and accessible focus retained",
+        "repeated events, keyboard and switches never double count a graded answer",
+        "immediate wrong answer enters review",
+        "boolean choice immediately graded",
+        "number shortcut works and two correct reviews still mark mastered",
+        "disabled mode allows changed selection, reload and explicit submission",
+        "both switch locations share settings, enabling never retroactively submits",
+        "multiple choices still require explicit submit while instant mode enabled",
+        "all 13 questionable questions retain source keys; singles/boolean instant, multiples submit with warning",
+        "backup exports setting, merge retains local setting, replace restores backup",
+        "old backups preserve records and safely default setting to enabled",
+        "clearing learning records keeps setting and preferences-only backup can import",
+        "320px switch, question, feedback and settings do not overflow",
+        "375px switch, question, feedback and settings do not overflow",
+        "zero console and browser errors"
+      ],
+      "errors": []
+    },
+    "review-migration": {
+      "checks": [
+        "changed key invalidates old green result, retains original selection",
+        "records, notes, bookmark, and old history preserved; revised question relearned",
+        "old result invalidated; retained original selection submitted under temporary source scoring with warning",
+        "unchanged questions keep old submitted state",
+        "new revision result survives reload without invalidating again",
+        "legacy cumulative scoring warning shown",
+        "old backup import applies same revision protection",
+        "four corrected keys and all 13 ambiguous questions have consistent scoring metadata"
+      ],
+      "passed": 8
+    },
+    "provisional-scoring": {
+      "version": "1.1.1",
+      "base": "http://127.0.0.1:4175/",
+      "passed": 32,
+      "checks": [
+        "exactly 13 unchanged original keys, review flags retained, no authoritative confirmation",
+        "qe01dc6f5fc93: instant correct/wrong, reasons, reload, one count only",
+        "qe01dc6f5fc93: manual correct/wrong, reasons, reload, one count only",
+        "q75507dba3f63: instant correct/wrong, reasons, reload, one count only",
+        "q75507dba3f63: manual correct/wrong, reasons, reload, one count only",
+        "q35e625574730: instant correct/wrong, reasons, reload, one count only",
+        "q35e625574730: manual correct/wrong, reasons, reload, one count only",
+        "qa06925e68380: instant correct/wrong, reasons, reload, one count only",
+        "qa06925e68380: manual correct/wrong, reasons, reload, one count only",
+        "q114711343482: instant correct/wrong, reasons, reload, one count only",
+        "q114711343482: manual correct/wrong, reasons, reload, one count only",
+        "q2828b1742e0d: instant correct/wrong, reasons, reload, one count only",
+        "q2828b1742e0d: manual correct/wrong, reasons, reload, one count only",
+        "q5f3b3c281423: instant correct/wrong, reasons, reload, one count only",
+        "q5f3b3c281423: manual correct/wrong, reasons, reload, one count only",
+        "q1bcff362dca7: instant correct/wrong, reasons, reload, one count only",
+        "q1bcff362dca7: manual correct/wrong, reasons, reload, one count only",
+        "q27b6ba513d79: instant correct/wrong, reasons, reload, one count only",
+        "q27b6ba513d79: manual correct/wrong, reasons, reload, one count only",
+        "q3b88a1d74e7c: instant correct/wrong, reasons, reload, one count only",
+        "q3b88a1d74e7c: manual correct/wrong, reasons, reload, one count only",
+        "qc3eac5ef4f3d: instant correct/wrong, reasons, reload, one count only",
+        "qc3eac5ef4f3d: manual correct/wrong, reasons, reload, one count only",
+        "qf5ded4b2383f: instant correct/wrong, reasons, reload, one count only",
+        "qf5ded4b2383f: manual correct/wrong, reasons, reload, one count only",
+        "q1be018adce19: instant correct/wrong, reasons, reload, one count only",
+        "q1be018adce19: manual correct/wrong, reasons, reload, one count only",
+        "home and settings correctly qualify accuracy including provisional results",
+        "wrong-review mastery and completion summary still work with provisional qualification",
+        "comparison reveal also retains visible uncertainty without mobile overflow",
+        "1.1.0 self-assessment imports safely: preserved notes/history, fresh source-scored result",
+        "zero browser console/page errors"
+      ],
+      "errors": [],
+      "sourceKeys": {
+        "q3b88a1d74e7c": "A",
+        "q1be018adce19": "C",
+        "q5f3b3c281423": "A",
+        "q1bcff362dca7": "D",
+        "qa06925e68380": "D",
+        "q2828b1742e0d": "D",
+        "q35e625574730": "ABCD",
+        "qe01dc6f5fc93": "C",
+        "q75507dba3f63": "F",
+        "q114711343482": "B",
+        "q27b6ba513d79": "D",
+        "qf5ded4b2383f": "ABCD",
+        "qc3eac5ef4f3d": "ABCD"
+      },
+      "scoringCases": 52,
+      "isolatedTestContext": true
+    },
+    "mobile-review": {
+      "date": "2026-12-21",
+      "base": "http://127.0.0.1:4175/",
+      "engine": "Microsoft Edge 159.0.4402.72",
+      "physicalDevice": false,
+      "checks": [
+        "320x740 all routes, long questions, fonts, controls, dialog, review",
+        "360x800 all routes, long questions, fonts, controls, dialog, review",
+        "375x812 all routes, long questions, fonts, controls, dialog, review",
+        "390x844 all routes, long questions, fonts, controls, dialog, review",
+        "414x896 all routes, long questions, fonts, controls, dialog, review",
+        "430x932 all routes, long questions, fonts, controls, dialog, review",
+        "768x1024 all routes, long questions, fonts, controls, dialog, review",
+        "844x390 all routes, long questions, fonts, controls, dialog, review",
+        "932x430 all routes, long questions, fonts, controls, dialog, review",
+        "WebKit 390x844 routes, local font, long answers, drawer and modal",
+        "WebKit 844x390 routes, local font, long answers, drawer and modal",
+        "no mobile browser console/page errors"
+      ],
+      "errors": [],
+      "fonts": [
+        {
+          "width": 390,
+          "loaded": {
+            "kai": true,
+            "times": true,
+            "family": "\"Times New Roman\", \"Study Times\", \"Study Kai\", KaiTi, \"Kaiti SC\", STKaiti, 楷体, serif"
+          },
+          "chinese": [
+            {
+              "familyName": "LXGW WenKai",
+              "postScriptName": "LXGWWenKai-Regular",
+              "isCustomFont": true,
+              "glyphCount": 6
+            }
+          ],
+          "latin": [
+            {
+              "familyName": "Times New Roman",
+              "postScriptName": "TimesNewRomanPSMT",
+              "isCustomFont": false,
+              "glyphCount": 6
+            }
+          ],
+          "latinWithoutNativeTimes": [
+            {
+              "familyName": "Tinos",
+              "postScriptName": "Tinos-Regular",
+              "isCustomFont": true,
+              "glyphCount": 6
+            }
+          ]
+        }
+      ],
+      "measurements": [
+        {
+          "label": "320x740 home",
+          "viewport": 320,
+          "scroll": 320,
+          "bad": []
+        },
+        {
+          "label": "320x740 bank/priority",
+          "viewport": 320,
+          "scroll": 320,
+          "bad": []
+        },
+        {
+          "label": "320x740 bank/other",
+          "viewport": 320,
+          "scroll": 320,
+          "bad": []
+        },
+        {
+          "label": "320x740 review",
+          "viewport": 320,
+          "scroll": 320,
+          "bad": []
+        },
+        {
+          "label": "320x740 matches",
+          "viewport": 320,
+          "scroll": 320,
+          "bad": []
+        },
+        {
+          "label": "320x740 sources",
+          "viewport": 320,
+          "scroll": 320,
+          "bad": []
+        },
+        {
+          "label": "320x740 settings",
+          "viewport": 320,
+          "scroll": 320,
+          "bad": []
+        },
+        {
+          "label": "320 long single before",
+          "viewport": 320,
+          "scroll": 320,
+          "bad": []
+        },
+        {
+          "label": "320 font and touch",
+          "stem": "19px",
+          "option": "17px",
+          "body": "16px",
+          "line": "32.3px",
+          "touch": []
+        },
+        {
+          "label": "320 long single after",
+          "viewport": 320,
+          "scroll": 320,
+          "bad": []
+        },
+        {
+          "label": "320 long multiple before",
+          "viewport": 320,
+          "scroll": 320,
+          "bad": []
+        },
+        {
+          "label": "320 long multiple after",
+          "viewport": 320,
+          "scroll": 320,
+          "bad": []
+        },
+        {
+          "label": "320 longest subjective answer",
+          "viewport": 320,
+          "scroll": 320,
+          "bad": []
+        },
+        {
+          "label": "320 revised answer and evidence",
+          "viewport": 320,
+          "scroll": 320,
+          "bad": []
+        },
+        {
+          "label": "320 provisional warning and reason",
+          "viewport": 320,
+          "scroll": 320,
+          "bad": []
+        },
+        {
+          "label": "320 populated review",
+          "viewport": 320,
+          "scroll": 320,
+          "bad": []
+        },
+        {
+          "label": "320 compare modal",
+          "viewport": 320,
+          "scroll": 320,
+          "bad": []
+        },
+        {
+          "label": "320 revealed modal",
+          "viewport": 320,
+          "scroll": 320,
+          "bad": []
+        },
+        {
+          "label": "320 original source",
+          "viewport": 320,
+          "scroll": 320,
+          "bad": []
+        },
+        {
+          "label": "360x800 home",
+          "viewport": 360,
+          "scroll": 360,
+          "bad": []
+        },
+        {
+          "label": "360x800 bank/priority",
+          "viewport": 360,
+          "scroll": 360,
+          "bad": []
+        },
+        {
+          "label": "360x800 bank/other",
+          "viewport": 360,
+          "scroll": 360,
+          "bad": []
+        },
+        {
+          "label": "360x800 review",
+          "viewport": 360,
+          "scroll": 360,
+          "bad": []
+        },
+        {
+          "label": "360x800 matches",
+          "viewport": 360,
+          "scroll": 360,
+          "bad": []
+        },
+        {
+          "label": "360x800 sources",
+          "viewport": 360,
+          "scroll": 360,
+          "bad": []
+        },
+        {
+          "label": "360x800 settings",
+          "viewport": 360,
+          "scroll": 360,
+          "bad": []
+        },
+        {
+          "label": "360 long single before",
+          "viewport": 360,
+          "scroll": 360,
+          "bad": []
+        },
+        {
+          "label": "360 font and touch",
+          "stem": "19px",
+          "option": "17px",
+          "body": "16px",
+          "line": "32.3px",
+          "touch": []
+        },
+        {
+          "label": "360 long single after",
+          "viewport": 360,
+          "scroll": 360,
+          "bad": []
+        },
+        {
+          "label": "360 long multiple before",
+          "viewport": 360,
+          "scroll": 360,
+          "bad": []
+        },
+        {
+          "label": "360 long multiple after",
+          "viewport": 360,
+          "scroll": 360,
+          "bad": []
+        },
+        {
+          "label": "360 longest subjective answer",
+          "viewport": 360,
+          "scroll": 360,
+          "bad": []
+        },
+        {
+          "label": "360 revised answer and evidence",
+          "viewport": 360,
+          "scroll": 360,
+          "bad": []
+        },
+        {
+          "label": "360 provisional warning and reason",
+          "viewport": 360,
+          "scroll": 360,
+          "bad": []
+        },
+        {
+          "label": "360 populated review",
+          "viewport": 360,
+          "scroll": 360,
+          "bad": []
+        },
+        {
+          "label": "360 compare modal",
+          "viewport": 360,
+          "scroll": 360,
+          "bad": []
+        },
+        {
+          "label": "360 revealed modal",
+          "viewport": 360,
+          "scroll": 360,
+          "bad": []
+        },
+        {
+          "label": "360 original source",
+          "viewport": 360,
+          "scroll": 360,
+          "bad": []
+        },
+        {
+          "label": "375x812 home",
+          "viewport": 375,
+          "scroll": 375,
+          "bad": []
+        },
+        {
+          "label": "375x812 bank/priority",
+          "viewport": 375,
+          "scroll": 375,
+          "bad": []
+        },
+        {
+          "label": "375x812 bank/other",
+          "viewport": 375,
+          "scroll": 375,
+          "bad": []
+        },
+        {
+          "label": "375x812 review",
+          "viewport": 375,
+          "scroll": 375,
+          "bad": []
+        },
+        {
+          "label": "375x812 matches",
+          "viewport": 375,
+          "scroll": 375,
+          "bad": []
+        },
+        {
+          "label": "375x812 sources",
+          "viewport": 375,
+          "scroll": 375,
+          "bad": []
+        },
+        {
+          "label": "375x812 settings",
+          "viewport": 375,
+          "scroll": 375,
+          "bad": []
+        },
+        {
+          "label": "375 long single before",
+          "viewport": 375,
+          "scroll": 375,
+          "bad": []
+        },
+        {
+          "label": "375 font and touch",
+          "stem": "19px",
+          "option": "17px",
+          "body": "16px",
+          "line": "32.3px",
+          "touch": []
+        },
+        {
+          "label": "375 long single after",
+          "viewport": 375,
+          "scroll": 375,
+          "bad": []
+        },
+        {
+          "label": "375 long multiple before",
+          "viewport": 375,
+          "scroll": 375,
+          "bad": []
+        },
+        {
+          "label": "375 long multiple after",
+          "viewport": 375,
+          "scroll": 375,
+          "bad": []
+        },
+        {
+          "label": "375 longest subjective answer",
+          "viewport": 375,
+          "scroll": 375,
+          "bad": []
+        },
+        {
+          "label": "375 revised answer and evidence",
+          "viewport": 375,
+          "scroll": 375,
+          "bad": []
+        },
+        {
+          "label": "375 provisional warning and reason",
+          "viewport": 375,
+          "scroll": 375,
+          "bad": []
+        },
+        {
+          "label": "375 populated review",
+          "viewport": 375,
+          "scroll": 375,
+          "bad": []
+        },
+        {
+          "label": "375 compare modal",
+          "viewport": 375,
+          "scroll": 375,
+          "bad": []
+        },
+        {
+          "label": "375 revealed modal",
+          "viewport": 375,
+          "scroll": 375,
+          "bad": []
+        },
+        {
+          "label": "375 original source",
+          "viewport": 375,
+          "scroll": 375,
+          "bad": []
+        },
+        {
+          "label": "390x844 home",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "390x844 bank/priority",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "390x844 bank/other",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "390x844 review",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "390x844 matches",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "390x844 sources",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "390x844 settings",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "390 long single before",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "390 font and touch",
+          "stem": "19px",
+          "option": "17px",
+          "body": "16px",
+          "line": "32.3px",
+          "touch": []
+        },
+        {
+          "label": "390 long single after",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "390 long multiple before",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "390 long multiple after",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "390 longest subjective answer",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "390 revised answer and evidence",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "390 text only 200 percent simulation",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "390 provisional warning and reason",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "390 populated review",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "390 compare modal",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "390 revealed modal",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "390 original source",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "414x896 home",
+          "viewport": 414,
+          "scroll": 414,
+          "bad": []
+        },
+        {
+          "label": "414x896 bank/priority",
+          "viewport": 414,
+          "scroll": 414,
+          "bad": []
+        },
+        {
+          "label": "414x896 bank/other",
+          "viewport": 414,
+          "scroll": 414,
+          "bad": []
+        },
+        {
+          "label": "414x896 review",
+          "viewport": 414,
+          "scroll": 414,
+          "bad": []
+        },
+        {
+          "label": "414x896 matches",
+          "viewport": 414,
+          "scroll": 414,
+          "bad": []
+        },
+        {
+          "label": "414x896 sources",
+          "viewport": 414,
+          "scroll": 414,
+          "bad": []
+        },
+        {
+          "label": "414x896 settings",
+          "viewport": 414,
+          "scroll": 414,
+          "bad": []
+        },
+        {
+          "label": "414 long single before",
+          "viewport": 414,
+          "scroll": 414,
+          "bad": []
+        },
+        {
+          "label": "414 font and touch",
+          "stem": "19px",
+          "option": "17px",
+          "body": "16px",
+          "line": "32.3px",
+          "touch": []
+        },
+        {
+          "label": "414 long single after",
+          "viewport": 414,
+          "scroll": 414,
+          "bad": []
+        },
+        {
+          "label": "414 long multiple before",
+          "viewport": 414,
+          "scroll": 414,
+          "bad": []
+        },
+        {
+          "label": "414 long multiple after",
+          "viewport": 414,
+          "scroll": 414,
+          "bad": []
+        },
+        {
+          "label": "414 longest subjective answer",
+          "viewport": 414,
+          "scroll": 414,
+          "bad": []
+        },
+        {
+          "label": "414 revised answer and evidence",
+          "viewport": 414,
+          "scroll": 414,
+          "bad": []
+        },
+        {
+          "label": "414 provisional warning and reason",
+          "viewport": 414,
+          "scroll": 414,
+          "bad": []
+        },
+        {
+          "label": "414 populated review",
+          "viewport": 414,
+          "scroll": 414,
+          "bad": []
+        },
+        {
+          "label": "414 compare modal",
+          "viewport": 414,
+          "scroll": 414,
+          "bad": []
+        },
+        {
+          "label": "414 revealed modal",
+          "viewport": 414,
+          "scroll": 414,
+          "bad": []
+        },
+        {
+          "label": "414 original source",
+          "viewport": 414,
+          "scroll": 414,
+          "bad": []
+        },
+        {
+          "label": "430x932 home",
+          "viewport": 430,
+          "scroll": 430,
+          "bad": []
+        },
+        {
+          "label": "430x932 bank/priority",
+          "viewport": 430,
+          "scroll": 430,
+          "bad": []
+        },
+        {
+          "label": "430x932 bank/other",
+          "viewport": 430,
+          "scroll": 430,
+          "bad": []
+        },
+        {
+          "label": "430x932 review",
+          "viewport": 430,
+          "scroll": 430,
+          "bad": []
+        },
+        {
+          "label": "430x932 matches",
+          "viewport": 430,
+          "scroll": 430,
+          "bad": []
+        },
+        {
+          "label": "430x932 sources",
+          "viewport": 430,
+          "scroll": 430,
+          "bad": []
+        },
+        {
+          "label": "430x932 settings",
+          "viewport": 430,
+          "scroll": 430,
+          "bad": []
+        },
+        {
+          "label": "430 long single before",
+          "viewport": 430,
+          "scroll": 430,
+          "bad": []
+        },
+        {
+          "label": "430 font and touch",
+          "stem": "19px",
+          "option": "17px",
+          "body": "16px",
+          "line": "32.3px",
+          "touch": []
+        },
+        {
+          "label": "430 long single after",
+          "viewport": 430,
+          "scroll": 430,
+          "bad": []
+        },
+        {
+          "label": "430 long multiple before",
+          "viewport": 430,
+          "scroll": 430,
+          "bad": []
+        },
+        {
+          "label": "430 long multiple after",
+          "viewport": 430,
+          "scroll": 430,
+          "bad": []
+        },
+        {
+          "label": "430 longest subjective answer",
+          "viewport": 430,
+          "scroll": 430,
+          "bad": []
+        },
+        {
+          "label": "430 revised answer and evidence",
+          "viewport": 430,
+          "scroll": 430,
+          "bad": []
+        },
+        {
+          "label": "430 provisional warning and reason",
+          "viewport": 430,
+          "scroll": 430,
+          "bad": []
+        },
+        {
+          "label": "430 populated review",
+          "viewport": 430,
+          "scroll": 430,
+          "bad": []
+        },
+        {
+          "label": "430 compare modal",
+          "viewport": 430,
+          "scroll": 430,
+          "bad": []
+        },
+        {
+          "label": "430 revealed modal",
+          "viewport": 430,
+          "scroll": 430,
+          "bad": []
+        },
+        {
+          "label": "430 original source",
+          "viewport": 430,
+          "scroll": 430,
+          "bad": []
+        },
+        {
+          "label": "768x1024 home",
+          "viewport": 768,
+          "scroll": 768,
+          "bad": []
+        },
+        {
+          "label": "768x1024 bank/priority",
+          "viewport": 768,
+          "scroll": 768,
+          "bad": []
+        },
+        {
+          "label": "768x1024 bank/other",
+          "viewport": 768,
+          "scroll": 768,
+          "bad": []
+        },
+        {
+          "label": "768x1024 review",
+          "viewport": 768,
+          "scroll": 768,
+          "bad": []
+        },
+        {
+          "label": "768x1024 matches",
+          "viewport": 768,
+          "scroll": 768,
+          "bad": []
+        },
+        {
+          "label": "768x1024 sources",
+          "viewport": 768,
+          "scroll": 768,
+          "bad": []
+        },
+        {
+          "label": "768x1024 settings",
+          "viewport": 768,
+          "scroll": 768,
+          "bad": []
+        },
+        {
+          "label": "768 long single before",
+          "viewport": 768,
+          "scroll": 768,
+          "bad": []
+        },
+        {
+          "label": "768 font and touch",
+          "stem": "20px",
+          "option": "17px",
+          "body": "16px",
+          "line": "30.6px",
+          "touch": []
+        },
+        {
+          "label": "768 long single after",
+          "viewport": 768,
+          "scroll": 768,
+          "bad": []
+        },
+        {
+          "label": "768 long multiple before",
+          "viewport": 768,
+          "scroll": 768,
+          "bad": []
+        },
+        {
+          "label": "768 long multiple after",
+          "viewport": 768,
+          "scroll": 768,
+          "bad": []
+        },
+        {
+          "label": "768 longest subjective answer",
+          "viewport": 768,
+          "scroll": 768,
+          "bad": []
+        },
+        {
+          "label": "768 revised answer and evidence",
+          "viewport": 768,
+          "scroll": 768,
+          "bad": []
+        },
+        {
+          "label": "768 provisional warning and reason",
+          "viewport": 768,
+          "scroll": 768,
+          "bad": []
+        },
+        {
+          "label": "768 populated review",
+          "viewport": 768,
+          "scroll": 768,
+          "bad": []
+        },
+        {
+          "label": "768 compare modal",
+          "viewport": 768,
+          "scroll": 768,
+          "bad": []
+        },
+        {
+          "label": "768 revealed modal",
+          "viewport": 768,
+          "scroll": 768,
+          "bad": []
+        },
+        {
+          "label": "768 original source",
+          "viewport": 768,
+          "scroll": 768,
+          "bad": []
+        },
+        {
+          "label": "844x390 home",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        },
+        {
+          "label": "844x390 bank/priority",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        },
+        {
+          "label": "844x390 bank/other",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        },
+        {
+          "label": "844x390 review",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        },
+        {
+          "label": "844x390 matches",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        },
+        {
+          "label": "844x390 sources",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        },
+        {
+          "label": "844x390 settings",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        },
+        {
+          "label": "844 long single before",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        },
+        {
+          "label": "844 font and touch",
+          "stem": "20px",
+          "option": "17px",
+          "body": "16px",
+          "line": "30.6px",
+          "touch": []
+        },
+        {
+          "label": "844 long single after",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        },
+        {
+          "label": "844 long multiple before",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        },
+        {
+          "label": "844 long multiple after",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        },
+        {
+          "label": "844 longest subjective answer",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        },
+        {
+          "label": "844 revised answer and evidence",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        },
+        {
+          "label": "844 provisional warning and reason",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        },
+        {
+          "label": "844 populated review",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        },
+        {
+          "label": "844 compare modal",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        },
+        {
+          "label": "844 revealed modal",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        },
+        {
+          "label": "844 original source",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        },
+        {
+          "label": "932x430 home",
+          "viewport": 932,
+          "scroll": 932,
+          "bad": []
+        },
+        {
+          "label": "932x430 bank/priority",
+          "viewport": 932,
+          "scroll": 932,
+          "bad": []
+        },
+        {
+          "label": "932x430 bank/other",
+          "viewport": 932,
+          "scroll": 932,
+          "bad": []
+        },
+        {
+          "label": "932x430 review",
+          "viewport": 932,
+          "scroll": 932,
+          "bad": []
+        },
+        {
+          "label": "932x430 matches",
+          "viewport": 932,
+          "scroll": 932,
+          "bad": []
+        },
+        {
+          "label": "932x430 sources",
+          "viewport": 932,
+          "scroll": 932,
+          "bad": []
+        },
+        {
+          "label": "932x430 settings",
+          "viewport": 932,
+          "scroll": 932,
+          "bad": []
+        },
+        {
+          "label": "932 long single before",
+          "viewport": 932,
+          "scroll": 932,
+          "bad": []
+        },
+        {
+          "label": "932 font and touch",
+          "stem": "20px",
+          "option": "17px",
+          "body": "16px",
+          "line": "30.6px",
+          "touch": []
+        },
+        {
+          "label": "932 long single after",
+          "viewport": 932,
+          "scroll": 932,
+          "bad": []
+        },
+        {
+          "label": "932 long multiple before",
+          "viewport": 932,
+          "scroll": 932,
+          "bad": []
+        },
+        {
+          "label": "932 long multiple after",
+          "viewport": 932,
+          "scroll": 932,
+          "bad": []
+        },
+        {
+          "label": "932 longest subjective answer",
+          "viewport": 932,
+          "scroll": 932,
+          "bad": []
+        },
+        {
+          "label": "932 revised answer and evidence",
+          "viewport": 932,
+          "scroll": 932,
+          "bad": []
+        },
+        {
+          "label": "932 provisional warning and reason",
+          "viewport": 932,
+          "scroll": 932,
+          "bad": []
+        },
+        {
+          "label": "932 populated review",
+          "viewport": 932,
+          "scroll": 932,
+          "bad": []
+        },
+        {
+          "label": "932 compare modal",
+          "viewport": 932,
+          "scroll": 932,
+          "bad": []
+        },
+        {
+          "label": "932 revealed modal",
+          "viewport": 932,
+          "scroll": 932,
+          "bad": []
+        },
+        {
+          "label": "932 original source",
+          "viewport": 932,
+          "scroll": 932,
+          "bad": []
+        },
+        {
+          "label": "WebKit 390 home",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "WebKit 390 bank/priority",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "WebKit 390 bank/other",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "WebKit 390 review",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "WebKit 390 sources",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "WebKit 390 settings",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "WebKit 390 question 0",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "WebKit 390 question 1",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "WebKit 390 question 2",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "WebKit 390 question 3",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "WebKit 390 question 4",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "WebKit 390 modal",
+          "viewport": 390,
+          "scroll": 390,
+          "bad": []
+        },
+        {
+          "label": "WebKit 844 home",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        },
+        {
+          "label": "WebKit 844 bank/priority",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        },
+        {
+          "label": "WebKit 844 bank/other",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        },
+        {
+          "label": "WebKit 844 review",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        },
+        {
+          "label": "WebKit 844 sources",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        },
+        {
+          "label": "WebKit 844 settings",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        },
+        {
+          "label": "WebKit 844 question 0",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        },
+        {
+          "label": "WebKit 844 question 1",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        },
+        {
+          "label": "WebKit 844 question 2",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        },
+        {
+          "label": "WebKit 844 question 3",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        },
+        {
+          "label": "WebKit 844 question 4",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        },
+        {
+          "label": "WebKit 844 modal",
+          "viewport": 844,
+          "scroll": 844,
+          "bad": []
+        }
+      ],
+      "webkit": {
+        "tested": true,
+        "version": "26.5",
+        "physicalDevice": false
+      }
+    },
+    "render-sweep": {
+      "questionReferences": 1439,
+      "chapterRoutes": 18,
+      "sourcePages": 50,
+      "browser": "Microsoft Edge 159.0.4402.72",
+      "errors": [],
+      "isolatedTestContext": true
+    }
+  },
+  "testedFileSha256": {
+    "app.js": "6e4bcafe963c489830aae24c795b3527a005815dbee5264a7175cbfef78fc06f",
+    "core.js": "538b27cb257ff7713053c8f6686e7bb0a9b8ac81b164768f0f7e7346b197ce44",
+    "data.js": "0d87190fca433c5e140aa35ce0395d866362ca4f7727df97fb661b3705e1b012",
+    "index.html": "873d609b1cfc3f06ebcdd09d17d0ec39198db441f3455e9d744fd24ad24bef31",
+    "mobile.css": "564a9d9ba2badf833bc1c8cce8e32f3178463b086cdbb746cf6e8ba83ed9c5fe",
+    "styles.css": "74fa1a1eac2977418f738b505c8242f9250ac1ed33c707377204e48c9e64f76e"
+  },
+  "visualInspection": [
+    "320px与390px完整反馈页：提示、具体原因、出处无截断",
+    "390px并排对照弹窗：存疑提示可见"
+  ],
+  "scopeLimits": [
+    "浏览器模拟不是实体手机实测",
+    "临时按原资料答案判分，不是新的权威答案认证",
+    "全部测试用隔离浏览器，未覆盖用户日常学习记录"
+  ]
+}
