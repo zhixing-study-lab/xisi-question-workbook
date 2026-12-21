@@ -230,7 +230,7 @@ async function noOverflow(p,label) {
 
     const corruptContext=await browser.newContext();
     const cp=await corruptContext.newPage();observe(cp);
-    await cp.goto("http://127.0.0.1:4175/README.md");
+    await cp.goto(new URL("README.md", process.env.TEST_BASE||"http://127.0.0.1:4175/").href);
     await cp.evaluate(k=>localStorage.setItem(k,"{broken-backup"),KEY);
     await cp.goto((process.env.TEST_BASE||"http://127.0.0.1:4175/"));
     assert(await cp.locator("#storage-warning").isVisible());
